@@ -55,11 +55,11 @@
 ```markdown
 <!-- ADR Status labels (svg) -->
 
-[label-adr-proposed-img]: https://fakeimg.pl/80x40/0052cc/FFF/?text=Proposed&font_size=20
-[label-adr-accepted-img]: https://fakeimg.pl/80x40/0052cc/FFF/?text=Accepted&font_size=20
-[label-adr-rejected-img]: https://fakeimg.pl/80x40/0052cc/FFF/?text=Rejected&font_size=20
-[label-adr-deprecated-img]: https://fakeimg.pl/80x40/0052cc/FFF/?text=Deprecated&font_size=20
-[label-adr-superseded-img]: https://fakeimg.pl/80x40/0052cc/FFF/?text=Superseded&font_size=20
+[label-adr-proposed-img]: https://fakeimg.pl/160x40/0052cc/FFF/?text=Proposed&font_size=26
+[label-adr-accepted-img]: https://fakeimg.pl/160x40/0e8a16/FFF/?text=Accepted&font_size=26
+[label-adr-rejected-img]: https://fakeimg.pl/160x40/666/FFF/?text=Rejected&font_size=26
+[label-adr-deprecated-img]: https://fakeimg.pl/160x40/b60205/FFF/?text=Deprecated&font_size=26
+[label-adr-superseded-img]: https://fakeimg.pl/160x40/e99695/000/?text=Superseded&font_size=26
 ```
 
 <!-- ADR Status Images -->
