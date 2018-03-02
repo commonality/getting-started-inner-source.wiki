@@ -6,6 +6,7 @@
   * [1.1. Automation cheat-sheets](#11-automation-cheat-sheets)
   * [1.2. UX cheat-sheets](#12-ux-cheat-sheets)
 - [2. InnerSource resources](#2-innersource-resources)
+- [3. Metrics and analytics](#3-metrics-and-analytics)
 
 <!-- tocstop -->
 
@@ -47,6 +48,13 @@ Visit [Mozilla Science Lab's "Resources" page ![External link][icon-octicon-link
 - Open Communications
 - Open Data
 - Project Planning
+
+## 3. Metrics and analytics
+
+> <img align="left" alt="graph" height="30" width="30"
+     src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/graph.svg"> Measure individual, team, project, and organizational performance.
+
+- <https://github.com/coderstats/coderstats.net>
 
 [icon-octicon-link-external]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/link-external.svg
 [icon-octicon-home]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/home.svg
