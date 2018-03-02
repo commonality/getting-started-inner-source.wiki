@@ -14,6 +14,12 @@
 |:-------------:|:----------------------:|:---------------:|
 | ![ADR Status: Proposed][label-adr-proposed-img] | [Evolutionary Architecture ![External link][icon-octicon-link-external]][tw-tech-radar-evolutionary-architecture]<hr>[Architecture Decision Records ![External link][icon-octicon-link-external]][tw-tech-radar-adrs] | [![TechRadar: Techniques][label-techniques-img]][tw-tech-radar-techniques-url]<hr>![Adopt][label-tech-radar-techniques-adopt-img] |
 
+```markdown
+| ADR Status    | Capability - Category  | TechRadar: Ring  |
+|:-------------:|:----------------------:|:----------------:|
+| ![ADR Status: Proposed][label-adr-proposed-img] | [Evolutionary Architecture ![External link][icon-octicon-link-external]][tw-tech-radar-evolutionary-architecture]<hr>[Architecture Decision Records ![External link][icon-octicon-link-external]][tw-tech-radar-adrs] | [![TechRadar: Techniques][label-techniques-img]][tw-tech-radar-techniques-url]<hr>![Adopt][label-tech-radar-techniques-adopt-img] |
+```
+
 ### 1.1. Proposed
 
 ![ADR Status: Proposed][label-adr-proposed-img]
