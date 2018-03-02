@@ -37,9 +37,7 @@
 ## 2. InnerSource resources
 
 > <img align="left" alt="book" height="30" width="30"
-     src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/book.svg"> Find learning materials and resources to support your open science practice and grow your community, from handbooks to how-to guides. Filter by topic to browse the library.
->
-> Mozilla Science. (2018). Mozilla Science. Retrieved 1 March 2018, from <https://science.mozilla.org/resources>
+     src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/book.svg"> Learning materials and resources to support your software product and grow your community, from handbooks to how-to guides.
 
 Visit [Mozilla Science Lab's "Resources" page ![External link][icon-octicon-link-external]][mozilla-science-lab-resources-url] for structured exercises to help you create build docs and tools that support:
 
