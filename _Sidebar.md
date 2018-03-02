@@ -5,6 +5,7 @@
 > <img alt="Info" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/info.svg" height="16" width="16" align="bottom"> Icons, images, gists, code snippets, etc.
 
 1. [ADR status labels](ADR-status-labels)
+1. [GitHub repository status badges](GitHub-repository-status-badges)
 1. [Octicon cheatsheet](Octicon-cheatsheet)
    - [CDN ![External link][icon-octicon-link-external]](https://cdnjs.com/libraries/octicons "External link")&nbsp;&nbsp; 
    - [SVG grid ![External link][icon-octicon-link-external]](https://octicons.github.com/ "External link")
