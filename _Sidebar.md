@@ -13,7 +13,7 @@
 
 ---
 
-**[Resources](Resources)**
+### [Resources](Resources)
 
 > ![Telescope][icon-octicon-telescope] A link-farm of awesome, offsite language, framework, platform, technique, and tool resources.
 
