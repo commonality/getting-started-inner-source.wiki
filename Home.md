@@ -2,11 +2,21 @@
 
 <!-- toc -->
 
+<!-- TOC -->
+
+- [Table of contents](#table-of-contents)
 - [1. Cheat-sheets](#1-cheat-sheets)
-  * [1.1. Automation cheat-sheets](#11-automation-cheat-sheets)
-  * [1.2. UX cheat-sheets](#12-ux-cheat-sheets)
-- [2. InnerSource resources](#2-innersource-resources)
-- [3. Metrics and analytics](#3-metrics-and-analytics)
+  - [1.1. Automation cheat-sheets](#11-automation-cheat-sheets)
+  - [1.2. UX cheat-sheets](#12-ux-cheat-sheets)
+- [2. Configuration](#2-configuration)
+- [3. InnerSource resources](#3-innersource-resources)
+- [4. Metrics and analytics](#4-metrics-and-analytics)
+- [5. Security](#5-security)
+  - [5.1. Data leak prevention](#51-data-leak-prevention)
+    - [5.1.1. Manual removal](#511-manual-removal)
+    - [5.2.1. Automated removal](#521-automated-removal)
+
+<!-- /TOC -->
 
 <!-- tocstop -->
 
@@ -14,13 +24,11 @@
 
 ## 1. Cheat-sheets
 
-> <img align="bottom" alt="checklist" height="50" width="50"
-     src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/checklist.svg"> Quick reference guides for stuff you don't want to memorize.
+> <img align="bottom" alt="checklist" height="50" width="50" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/checklist.svg"> Quick reference guides for stuff you don't want to memorize.
 
 ### 1.1. Automation cheat-sheets
 
-> <img align="left" alt="mark-github" height="30" width="30"
-     src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gear.svg"> Let automation communicate for you!
+> <img align="left" alt="mark-github" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gear.svg"> Let automation communicate for you!
 
 [Automated issue and pull request generation ![External link][icon-octicon-link-external]][supported-query-parameters-url].
 
@@ -28,88 +36,97 @@
 
 > <img alt="Info" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-media.svg" height="30" width="30" align="left"> Improve developer experience with icons, images, and media.
 
-- [ADR status labels](ADR-status-labels)
-- [Octicon cheatsheet](Octicon-cheatsheet)<br>
-   - [CDN ![External link][icon-octicon-link-external]](https://cdnjs.com/libraries/octicons "External link")&nbsp;&nbsp;
-   - [SVG grid ![External link][icon-octicon-link-external]](https://octicons.github.com/ "External link")
-- [Project status badges](Project-status-badges)
-- [TechRadar labels](TechRadar-labels)
+* [ADR status labels](ADR-status-labels)
+* [Octicon cheatsheet](Octicon-cheatsheet)<br>
+  * [CDN ![External link][icon-octicon-link-external]](https://cdnjs.com/libraries/octicons "External link")&nbsp;&nbsp;
+  * [SVG grid ![External link][icon-octicon-link-external]](https://octicons.github.com/ "External link")
+* [Project status badges](Project-status-badges)
+* [TechRadar labels](TechRadar-labels)
 
 ## 2. Configuration
 
-- [The Twelve-Factor App: Config](https://12factor.net/config)
+* [The Twelve-Factor App: Config](https://12factor.net/config)
 
-   > ![quote][icon-octicon-quote] Store config in the environment
-   >
-   > Wiggins, A. (2018). The Twelve-Factor App . 12factor.net. Retrieved 8 March 2018, from <https://12factor.net/config>
+  > ![quote][icon-octicon-quote] Store config in the environment
+  >
+  > Wiggins, A. (2018). The Twelve-Factor App . 12factor.net. Retrieved 8 March 2018, from <https://12factor.net/config>
 
-- [`motdotla/dotenv`](https://github.com/motdotla/dotenv)
+* [`motdotla/dotenv`](https://github.com/motdotla/dotenv)
 
-   > Loads environment variables from `.env` for nodejs projects.
+  > Loads environment variables from `.env` for nodejs projects.
 
 ## 3. InnerSource resources
 
-> <img align="left" alt="book" height="30" width="30"
-     src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/book.svg"> Learning materials and resources to support your software product and grow your community, from handbooks to how-to guides.
+> <img align="left" alt="book" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/book.svg"> Learning materials and resources to support your software product and grow your community, from handbooks to how-to guides.
 
-Visit [Mozilla Science Lab's "Resources" page ![External link][icon-octicon-link-external]][mozilla-science-lab-resources-url] for structured exercises to help you create build docs and tools that support:
+Visit Mozilla Science Lab's "['Working Open' Project Guide" ![External link][icon-octicon-link-external]][mozilla-working-open-url] page for structured exercises to help you create build docs and tools that support:
 
-- Coding
-- Collaboration
-- Community Building
-- Open Communications
-- Open Data
-- Project Planning
+* [Why Open? ![External link][icon-octicon-link-external]](http://mozillascience.github.io/open-science-leadership-workshop/01.1-whyopen.html)
+  * [Working Open Basics ![External link][icon-octicon-link-external]](http://mozillascience.github.io/open-science-leadership-workshop/01.2-working_open.html)
+  * [Open at Mozilla ![External link][icon-octicon-link-external]](http://mozillascience.github.io/open-science-leadership-workshop/01.4-openatmozilla.html)
+* [Project Setup ![External link][icon-octicon-link-external]](http://mozillascience.github.io/leadership-training/02-setup.html)
+  * [Lowering Barriers ![External link][icon-octicon-link-external]](http://mozillascience.github.io/leadership-training/02.1-newcomers.html)
+  * [Roadmapping ![External link][icon-octicon-link-external]](http://mozillascience.github.io/leadership-training/02.2-roadmap.html)
+  * [Legal ![External link][icon-octicon-link-external]](http://mozillascience.github.io/leadership-training/02.3-legal.html)
+  * [Project Checklist ![External link][icon-octicon-link-external]](http://mozillascience.github.io/leadership-training/02.4-checklist.html)
+* [Working with Contributors ![External link][icon-octicon-link-external]](http://mozillascience.github.io/leadership-training/03-contributors.html)
+  * [Mechanics of Contributing ![External link][icon-octicon-link-external]](http://mozillascience.github.io/leadership-training/03.1-mechanics.html)
+  * [Engaging Contributors ![External link][icon-octicon-link-external]](http://mozillascience.github.io/leadership-training/03.2-engaging.html)
+  * [Developing Leaders ![External link][icon-octicon-link-external]](http://mozillascience.github.io/leadership-training/03.3-leaders.html)
+* [Getting Unstuck ![External link][icon-octicon-link-external]](http://mozillascience.github.io/leadership-training/04-getting_unstuck.html)
+  * [Where to Get Help ![External link][icon-octicon-link-external]](http://mozillascience.github.io/leadership-training/04.1-get_help.html)
+  * [Toxic Members ![External link][icon-octicon-link-external]](http://mozillascience.github.io/leadership-training/04.2-toxic_members.html)
+* [Maintaining Momentum ![External link][icon-octicon-link-external]](http://mozillascience.github.io/leadership-training/05-momentum.html)
+  * [Events ![External link][icon-octicon-link-external]](http://mozillascience.github.io/leadership-training/05.1-events.html)
+  * [Project Management ![External link][icon-octicon-link-external]](http://mozillascience.github.io/leadership-training/05.2-project_management.html)
+* [Further Reading ![External link][icon-octicon-link-external]](http://mozillascience.github.io/leadership-training/06-reading.html)
+* [Edit this Book ![External link][icon-octicon-link-external]](http://mozillascience.github.io/leadership-training/CONTRIBUTING.html)
 
 ## 4. Metrics and analytics
 
-> <img align="left" alt="graph" height="30" width="30"
-     src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/graph.svg"> Measure individual, team, project, and organizational performance.
+> <img align="left" alt="graph" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/graph.svg"> Measure individual, team, project, and organizational performance.
 
-- <https://github.com/coderstats/coderstats.net>
+* <https://github.com/coderstats/coderstats.net>
 
 ## 5. Security
 
 ### 5.1. Data leak prevention
 
-> <img align="left" alt="quote" height="30" width="30"
-src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/quote.svg">
-> Data loss prevention software detects potential data breaches/data ex-filtration
-> transmissions and prevents them by monitoring, detecting and blocking sensitive
-> data while in-use (endpoint actions), in-motion (network traffic), and at-rest
-> (data storage).
+> <img align="left" alt="quote" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/quote.svg">
+Data loss prevention software detects potential data breaches/data ex-filtration
+transmissions and prevents them by monitoring, detecting and blocking sensitive
+data while in-use (endpoint actions), in-motion (network traffic), and at-rest
+(data storage).
 >
-> Data loss prevention software. (2018). En.wikipedia.org. Retrieved 8 March 2018, 
+> Data loss prevention software. (2018). En.wikipedia.org. Retrieved 8 March 2018,
 > from <https://en.wikipedia.org/wiki/Data_loss_prevention_software>
 
 #### 5.1.1. Manual removal
 
-- "[Removing sensitive data from a repository](https://help.github.com/articles/removing-sensitive-data-from-a-repository/)".
+* "[Removing sensitive data from a repository](https://help.github.com/articles/removing-sensitive-data-from-a-repository/)".
 
-   > <img align="left" alt="quote" height="30" width="30"
-src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/quote.svg">
-   > If you commit sensitive data, such as a password or SSH key into a Git repository, you can
-   > remove it from the history. To entirely remove unwanted files from a repository's history
-   > you can use either the `git filter-branch` command or the [BFG Repo-Cleaner](http://rtyley.github.io/bfg-repo-cleaner/).
+  > <img align="left" alt="quote" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/quote.svg">
+If you commit sensitive data, such as a password or SSH key into a Git repository, you can
+remove it from the history. To entirely remove unwanted files from a repository's history
+you can use either the `git filter-branch` command or the [BFG Repo-Cleaner](http://rtyley.github.io/bfg-repo-cleaner/).
 
-- "[Removing files from a repository's history](https://help.github.com/articles/removing-files-from-a-repository-s-history)."
+* "[Removing files from a repository's history](https://help.github.com/articles/removing-files-from-a-repository-s-history)."
 
-   > <img align="left" alt="alert" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/alert.svg">
-   > <strong>Warning</strong>: These procedures will permanently remove files from the repository on your
-   > computer and GitHub. If the file is important, make a local backup copy in a directory
-   > outside of the repository.
+  > <img align="left" alt="alert" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/alert.svg">
+<strong>Warning</strong>: These procedures will permanently remove files from the repository on your computer and GitHub. If the file is important, make a local backup copy in a directory outside of the repository.
 
 #### 5.2.1. Automated removal
 
-- [`dxa4481/truffleHog`](https://github.com/dxa4481/truffleHog)
+* [`dxa4481/truffleHog`](https://github.com/dxa4481/truffleHog)
 
-   > Searches through git repositories for high entropy strings and secrets, digging deep into commit history 
+  > Searches through git repositories for high entropy strings and secrets, digging deep into commit history
 
 [icon-octicon-link-external]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/link-external.svg
 [icon-octicon-home]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/home.svg
 [icon-octicon-info]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/info.svg
 [icon-octicon-octoface]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/octoface.svg
 [mozilla-science-lab-resources-url]: https://science.mozilla.org/resources
+[mozilla-working-open-url]: http://mozillascience.github.io/open-science-leadership-workshop/index.html
 [supported-query-parameters-url]: https://help.github.com/articles/about-automation-for-issues-and-pull-requests-with-query-parameters/#supported-query-parameters
 
 <!-- ⛔️ Octicon img references ⛔️  -->
