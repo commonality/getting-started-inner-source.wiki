@@ -105,15 +105,16 @@ data while in-use (endpoint actions), in-motion (network traffic), and at-rest
 
 * "[Removing sensitive data from a repository](https://help.github.com/articles/removing-sensitive-data-from-a-repository/)".
 
-  > <img align="left" alt="quote" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/quote.svg">
-If you commit sensitive data, such as a password or SSH key into a Git repository, you can
-remove it from the history. To entirely remove unwanted files from a repository's history
-you can use either the `git filter-branch` command or the [BFG Repo-Cleaner](http://rtyley.github.io/bfg-repo-cleaner/).
+  > <img align="left" alt="quote" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/quote.svg"> 
+  > If you commit sensitive data, such as a password or SSH key into a Git repository, you can
+  > remove it from the history. To entirely remove unwanted files from a repository's history
+  > you can use either the `git filter-branch` command or the [BFG Repo-Cleaner](http://rtyley.github.io/bfg-repo-cleaner/).
 
 * "[Removing files from a repository's history](https://help.github.com/articles/removing-files-from-a-repository-s-history)."
 
   > <img align="left" alt="alert" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/alert.svg">
-<strong>Warning</strong>: These procedures will permanently remove files from the repository on your computer and GitHub. If the file is important, make a local backup copy in a directory outside of the repository.
+  > <strong>Warning</strong>: These procedures will permanently remove files from the repository on your computer and
+  > <GitHub. If the file is important, make a local backup copy in a directory outside of the repository.
 
 #### 5.2.1. Automated removal
 
