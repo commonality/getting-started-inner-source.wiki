@@ -1,5 +1,5 @@
 > <img align="bottom" alt="telescope" height="50" width="50"
-     src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/telescope.svg"> A link-farm of awesome, offsite language, framework, platform, technique, and tool resources.
+     src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/telescope.svg"> A constellation of awesome, offsite language, framework, platform, technique, and tool resources.
 
 ## Techniques
 
