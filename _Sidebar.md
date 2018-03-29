@@ -1,5 +1,11 @@
 <h2><a href="Home" title="commonality/getting-started-inner-source Wiki Home page"><img alt="Home" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/home.svg" height="30" width="30" align="bottom"> Wiki Home</a></h2>
 
+### Git
+
+> ![mark-github][icon-octicon-mark-github] CLI snippets for `git`
+
+[Git tips](Git-tips)
+
 ### UX Cheat-sheets
 
 > ![Info][icon-octicon-info] Icons, images, gists, code snippets, etc.
