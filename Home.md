@@ -37,6 +37,7 @@
 > <img alt="Info" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-media.svg" height="30" width="30" align="left"> Improve developer experience with icons, images, and media.
 
 * [ADR status labels](ADR-status-labels)
+* [Badges cheatsheet](Badges-cheatsheet)
 * [Octicon cheatsheet](Octicon-cheatsheet)<br>
   * [CDN ![External link][icon-octicon-link-external]](https://cdnjs.com/libraries/octicons "External link")&nbsp;&nbsp;
   * [SVG grid ![External link][icon-octicon-link-external]](https://octicons.github.com/ "External link")
