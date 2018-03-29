@@ -5,6 +5,7 @@
 > ![Info][icon-octicon-info] Icons, images, gists, code snippets, etc.
 
 1. [ADR status labels](ADR-status-labels)
+1. [Badges cheatsheet](Badges-cheatsheet)
 1. [Octicon cheatsheet](Octicon-cheatsheet)
    - [CDN ![External link][icon-octicon-link-external]](https://cdnjs.com/libraries/octicons "External link")&nbsp;&nbsp; 
    - [SVG grid ![External link][icon-octicon-link-external]](https://octicons.github.com/ "External link")
