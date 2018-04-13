@@ -5,6 +5,7 @@
 > ![terminal][icon-octicon-terminal] CLI snippets for `git`.
 
 * <a href="Git-tips"><img align="top" alt="Git logo" height="24" width="24" src="https://github.com/democracy-ia/govinfo-link-js/raw/master/.github/assets/img/icons8/git-logo.png">Git tips</a>
+* [Git notes](Git-notes)
 
 ### UX Cheat-sheets
 
