@@ -1,8 +1,8 @@
 <h2><a href="Home" title="commonality/getting-started-inner-source Wiki Home page"><img alt="Home" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/home.svg" height="30" width="30" align="bottom"> Wiki Home</a></h2>
 
-### Git
+### Git <img align="top" alt="Git logo" height="24" width="24" src="https://github.com/democracy-ia/govinfo-link-js/raw/master/.github/assets/img/icons8/git-logo.png">
 
-> <img align="top" alt="Git logo" height="24" width="24" src="https://github.com/democracy-ia/govinfo-link-js/raw/master/.github/assets/img/icons8/git-logo.png"> ![Terminal][icon-octicon-terminal] CLI snippets for `git`.
+> ![Terminal][icon-octicon-terminal] CLI snippets for `git`.
 
 * <a href="Git-tips">Git tips</a>
 * [Git notes](Git-notes)
