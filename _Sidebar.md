@@ -12,7 +12,7 @@
 > ![Info][icon-octicon-info] Icons, images, gists, code snippets, etc.
 
 1. [**Architecture Decision Record** status labels](ADR-status-labels)
-1. [_Octicon_ cheatsheet](Octicon-cheatsheet)
+1. [**Octicon** cheatsheet](Octicon-cheatsheet)
    - [CDN ![External link][icon-octicon-link-external]](https://cdnjs.com/libraries/octicons "External link")&nbsp;&nbsp; 
    - [SVG grid ![External link][icon-octicon-link-external]](https://octicons.github.com/ "External link")
 1. [**Project status** badges](Project-status-badges)
