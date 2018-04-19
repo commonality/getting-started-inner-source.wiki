@@ -75,7 +75,7 @@
 
 [:top: Back to TOC][toc]
 
-## Search hit counter
+### Search hit counter
 
 - _Definition:_
 
@@ -462,135 +462,135 @@
 
 [:top: Back to TOC][toc]
 
-* ## Repositories
+## Repositories
 
-  ### Code size (bytes)
+### Code size (bytes)
 
-  - _Definition:_
+- _Definition:_
 
-    > defn-tbd
+   > defn-tbd
 
-    _URL:_
+   _URL:_
 
-    > <https://img.shields.io/github/languages/code-size/badges/shields.svg>
+   > <https://img.shields.io/github/languages/code-size/badges/shields.svg>
 
-    _Badge:_
+   _Badge:_
 
-    > ![code size in bytes](https://img.shields.io/github/languages/code-size/badges/shields.svg?style=flat-square)
+   > ![code size in bytes](https://img.shields.io/github/languages/code-size/badges/shields.svg?style=flat-square)
 
-  [:top: Back to TOC][toc]
+[:top: Back to TOC][toc]
 
-  ### Commit activity the past week, 4 weeks, year
+### Commit activity the past week, 4 weeks, year
 
-  - _Definition:_
+- _Definition:_
 
-    > defn-tbd
+   > defn-tbd
 
-    _URL:_
+   _URL:_
 
-    > <https://img.shields.io/github/commit-activity/y/eslint/eslint.svg>
+   > <https://img.shields.io/github/commit-activity/y/eslint/eslint.svg>
 
-    _Badge:_
+   _Badge:_
 
-    > ![commit activity the past week, 4 weeks, year](https://img.shields.io/github/commit-activity/y/eslint/eslint.svg?style=flat-square)
+   > ![commit activity the past week, 4 weeks, year](https://img.shields.io/github/commit-activity/y/eslint/eslint.svg?style=flat-square)
 
-  [:top: Back to TOC][toc]
+[:top: Back to TOC][toc]
 
-  ### Last commit
+### Last commit
 
-  - _Definition:_
+- _Definition:_
 
-    > defn-tbd
+   > defn-tbd
 
-    _URL:_
+   _URL:_
 
-    > <https://img.shields.io/github/last-commit/google/skia.svg>
+   > <https://img.shields.io/github/last-commit/google/skia.svg>
 
-    _Badge:_
+   _Badge:_
 
-    > ![last commit](https://img.shields.io/github/last-commit/google/skia.svg?style=flat-square)
+   > ![last commit](https://img.shields.io/github/last-commit/google/skia.svg?style=flat-square)
 
-  [:top: Back to TOC][toc]
+[:top: Back to TOC][toc]
 
-  ### Last commit (to a topic branch)
+### Last commit (to a topic branch)
 
-  - _Definition:_
+- _Definition:_
 
-    > defn-tbd
+   > defn-tbd
 
-    _URL:_
+   _URL:_
 
-    > <https://img.shields.io/github/last-commit/google/skia/infra/config.svg>
+   > <https://img.shields.io/github/last-commit/google/skia/infra/config.svg>
 
-    _Badge:_
+   _Badge:_
 
-    > ![last commit (branch)](https://img.shields.io/github/last-commit/google/skia/infra/config.svg?style=flat-square)
+   > ![last commit (branch)](https://img.shields.io/github/last-commit/google/skia/infra/config.svg?style=flat-square)
 
-  [:top: Back to TOC][toc]
+[:top: Back to TOC][toc]
 
-  ### Language count
+### Language count
 
-  - _Definition:_
+- _Definition:_
 
-    > defn-tbd
+   > defn-tbd
 
-    _URL:_
+   _URL:_
 
-    > <https://img.shields.io/github/languages/count/badges/shields.svg>
+   > <https://img.shields.io/github/languages/count/badges/shields.svg>
 
-    _Badge:_
+   _Badge:_
 
-    > ![language count](https://img.shields.io/github/languages/count/badges/shields.svg?style=flat-square)
+   > ![language count](https://img.shields.io/github/languages/count/badges/shields.svg?style=flat-square)
 
-  [:top: Back to TOC][toc]
+[:top: Back to TOC][toc]
 
-  ### Top language
+### Top language
 
-  - _Definition:_
+- _Definition:_
 
-    > defn-tbd
+   > defn-tbd
 
-    _URL:_
+   _URL:_
 
-    > <https://img.shields.io/github/languages/top/badges/shields.svg>
+   > <https://img.shields.io/github/languages/top/badges/shields.svg>
 
-    _Badge:_
+   _Badge:_
 
-    > ![top language](https://img.shields.io/github/languages/top/badges/shields.svg?style=flat-square)
+   > ![top language](https://img.shields.io/github/languages/top/badges/shields.svg?style=flat-square)
 
-  [:top: Back to TOC][toc]
+[:top: Back to TOC][toc]
 
-  ### Repository size (bytes)
+### Repository size (bytes)
 
-  - _Definition:_
+- _Definition:_
 
-    > defn-tbd
+   > defn-tbd
 
-    _URL:_
+   _URL:_
 
-    > <https://img.shields.io/github/repo-size/badges/shields.svg>
+   > <https://img.shields.io/github/repo-size/badges/shields.svg>
 
-    _Badge:_
+   _Badge:_
 
-    > ![repo size in bytes](https://img.shields.io/github/repo-size/badges/shields.svg?style=flat-square)
+   > ![repo size in bytes](https://img.shields.io/github/repo-size/badges/shields.svg?style=flat-square)
 
-  [:top: Back to TOC][toc]
+[:top: Back to TOC][toc]
 
-  ### File size
+### File size
 
-  - _Definition:_
+- _Definition:_
 
-    > defn-tbd
+   > defn-tbd
 
-    _URL:_
+   _URL:_
 
-    > <https://img.shields.io/github/size/webcaetano/craft/build/phaser-craft.min.js.svg>
+   > <https://img.shields.io/github/size/webcaetano/craft/build/phaser-craft.min.js.svg>
 
-    _Badge:_
+   _Badge:_
 
-    > ![file size](https://img.shields.io/github/size/webcaetano/craft/build/phaser-craft.min.js.svg?style=flat-square)
+   > ![file size](https://img.shields.io/github/size/webcaetano/craft/build/phaser-craft.min.js.svg?style=flat-square)
 
-  [:top: Back to TOC][toc]
+[:top: Back to TOC][toc]
 
 <!-- ⛔️ LINK REFERENCES(Begin) ⛔️  -->
 
