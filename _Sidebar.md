@@ -1,23 +1,22 @@
 <h2><a href="Home" title="commonality/getting-started-inner-source Wiki Home page"><img alt="Home" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/home.svg" height="30" width="30" align="bottom"> Wiki Home</a></h2>
 
-### Git <img align="top" alt="Git logo" height="24" width="24" src="https://github.com/democracy-ia/govinfo-link-js/raw/master/.github/assets/img/icons8/git-logo.png">
+### Git <img align="bottom" alt="Git logo" height="24" width="24" src="https://github.com/democracy-ia/govinfo-link-js/raw/master/.github/assets/img/icons8/git-logo.png">
 
 > ![Terminal][icon-octicon-terminal] CLI snippets for `git`.
 
-* <a href="Git-tips">Git tips</a>
-* [Git notes](Git-notes)
+1. <a href="Git-tips">Git tips</a>
+1. [Git notes](Git-notes)
 
 ### UX Cheat-sheets
 
 > ![Info][icon-octicon-info] Icons, images, gists, code snippets, etc.
 
-1. [ADR status labels](ADR-status-labels)
-1. [Badges cheatsheet](Badges-cheatsheet)
-1. [Octicon cheatsheet](Octicon-cheatsheet)
+1. [**Architecture Decision Record** status labels](ADR-status-labels)
+1. [_Octicon_ cheatsheet](Octicon-cheatsheet)
    - [CDN ![External link][icon-octicon-link-external]](https://cdnjs.com/libraries/octicons "External link")&nbsp;&nbsp; 
    - [SVG grid ![External link][icon-octicon-link-external]](https://octicons.github.com/ "External link")
-1. [Project status badges](Project-status-badges)
-1. [TechRadar labels](TechRadar-labels)
+1. [**Project status** badges](Project-status-badges)
+1. [**TechRadar** labels](TechRadar-labels)
 
 ---
 
