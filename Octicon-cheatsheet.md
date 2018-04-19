@@ -1,184 +1,182 @@
-> <img alt="Checklist" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/checklist.svg" height="50" width="50" align="bottom"> A cheat-sheet for `image/svg+xml` [GitHub Octicons ![External link][icon-octicon-link-external]](https://octicons.github.com/).
+> <img alt="Checklist" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/checklist.svg" height="50" width="50" align="bottom"> A cheat-sheet for `image/svg+xml` [GitHub Octicons ![External link][octicon-link-external]](https://octicons.github.com/).
 
 ## Table of contents
 
 - [**Index of Octicons**](#index-of-octicons)
-  * <samp>[![alert][icon-octicon-alert] .alert](#alert)</samp>
-  * <samp>[![arrow-down][icon-octicon-arrow-down] .arrow-down](#arrow-down)</samp>
-  * <samp>[![arrow-left][icon-octicon-arrow-left] .arrow-left](#arrow-left)</samp>
-  * <samp>[![arrow-right][icon-octicon-arrow-right] .arrow-right](#arrow-right)</samp>
-  * <samp>[![arrow-small-down][icon-octicon-arrow-small-down] .arrow-small-down](#arrow-small-down)</samp>
-  * <samp>[![arrow-small-left][icon-octicon-arrow-small-left] .arrow-small-left](#arrow-small-left)</samp>
-  * <samp>[![arrow-small-right][icon-octicon-arrow-small-right] .arrow-small-right](#arrow-small-right)</samp>
-  * <samp>[![arrow-small-up][icon-octicon-arrow-small-up] .arrow-small-up](#arrow-small-up)</samp>
-  * <samp>[![arrow-up][icon-octicon-arrow-up] .arrow-up](#arrow-up)</samp>
-  * <samp>[![beaker][icon-octicon-beaker] .beaker](#beaker)</samp>
-  * <samp>[![bell][icon-octicon-bell] .bell](#bell)</samp>
-  * <samp>[![bold][icon-octicon-bold] .bold](#bold)</samp>
-  * <samp>[![book][icon-octicon-book] .book](#book)</samp>
-  * <samp>[![bookmark][icon-octicon-bookmark] .bookmark](#bookmark)</samp>
-  * <samp>[![briefcase][icon-octicon-briefcase] .briefcase](#briefcase)</samp>
-  * <samp>[![broadcast][icon-octicon-broadcast] .broadcast](#broadcast)</samp>
-  * <samp>[![browser][icon-octicon-browser] .browser](#browser)</samp>
-  * <samp>[![bug][icon-octicon-bug] .bug](#bug)</samp>
-  * <samp>[![calendar][icon-octicon-calendar] .calendar](#calendar)</samp>
-  * <samp>[![check][icon-octicon-check] .check](#check)</samp>
-  * <samp>[![checklist][icon-octicon-checklist] .checklist](#checklist)</samp>
-  * <samp>[![chevron-down][icon-octicon-chevron-down] .chevron-down](#chevron-down)</samp>
-  * <samp>[![chevron-left][icon-octicon-chevron-left] .chevron-left](#chevron-left)</samp>
-  * <samp>[![chevron-right][icon-octicon-chevron-right] .chevron-right](#chevron-right)</samp>
-  * <samp>[![chevron-up][icon-octicon-chevron-up] .chevron-up](#chevron-up)</samp>
-  * <samp>[![circle-slash][icon-octicon-circle-slash] .circle-slash](#circle-slash)</samp>
-  * <samp>[![circuit-board][icon-octicon-circuit-board] .circuit-board](#circuit-board)</samp>
-  * <samp>[![clippy][icon-octicon-clippy] .clippy](#clippy)</samp>
-  * <samp>[![clock][icon-octicon-clock] .clock](#clock)</samp>
-  * <samp>[![cloud-download][icon-octicon-cloud-download] .cloud-download](#cloud-download)</samp>
-  * <samp>[![cloud-upload][icon-octicon-cloud-upload] .cloud-upload](#cloud-upload)</samp>
-  * <samp>[![code][icon-octicon-code] .code](#code)</samp>
-  * <samp>[![comment-discussion][icon-octicon-comment-discussion] .comment-discussion](#comment-discussion)</samp>
-  * <samp>[![comment][icon-octicon-comment] .comment](#comment)</samp>
-  * <samp>[![credit-card][icon-octicon-credit-card] .credit-card](#credit-card)</samp>
-  * <samp>[![dash][icon-octicon-dash] .dash](#dash)</samp>
-  * <samp>[![dashboard][icon-octicon-dashboard] .dashboard](#dashboard)</samp>
-  * <samp>[![database][icon-octicon-database] .database](#database)</samp>
-  * <samp>[![desktop-download][icon-octicon-desktop-download] .desktop-download](#desktop-download)</samp>
-  * <samp>[![device-camera-video][icon-octicon-device-camera-video] .device-camera-video](#device-camera-video)</samp>
-  * <samp>[![device-camera][icon-octicon-device-camera] .device-camera](#device-camera)</samp>
-  * <samp>[![device-desktop][icon-octicon-device-desktop] .device-desktop](#device-desktop)</samp>
-  * <samp>[![device-mobile][icon-octicon-device-mobile] .device-mobile](#device-mobile)</samp>
-  * <samp>[![diff-added][icon-octicon-diff-added] .diff-added](#diff-added)</samp>
-  * <samp>[![diff-ignored][icon-octicon-diff-ignored] .diff-ignored](#diff-ignored)</samp>
-  * <samp>[![diff-modified][icon-octicon-diff-modified] .diff-modified](#diff-modified)</samp>
-  * <samp>[![diff-removed][icon-octicon-diff-removed] .diff-removed](#diff-removed)</samp>
-  * <samp>[![diff-renamed][icon-octicon-diff-renamed] .diff-renamed](#diff-renamed)</samp>
-  * <samp>[![diff][icon-octicon-diff] .diff](#diff)</samp>
-  * <samp>[![ellipses][icon-octicon-ellipses] .ellipses](#ellipses)</samp>
-  * <samp>[![ellipsis][icon-octicon-ellipsis] .ellipsis](#ellipsis)</samp>
-  * <samp>[![eye][icon-octicon-eye] .eye](#eye)</samp>
-  * <samp>[![file-binary][icon-octicon-file-binary] .file-binary](#file-binary)</samp>
-  * <samp>[![file-code][icon-octicon-file-code] .file-code](#file-code)</samp>
-  * <samp>[![file-directory][icon-octicon-file-directory] .file-directory](#file-directory)</samp>
-  * <samp>[![file-media][icon-octicon-file-media] .file-media](#file-media)</samp>
-  * <samp>[![file-pdf][icon-octicon-file-pdf] .file-pdf](#file-pdf)</samp>
-  * <samp>[![file-submodule][icon-octicon-file-submodule] .file-submodule](#file-submodule)</samp>
-  * <samp>[![file-symlink-directory][icon-octicon-file-symlink-directory] .file-symlink-directory](#file-symlink-directory)</samp>
-  * <samp>[![file-symlink-file][icon-octicon-file-symlink-file] .file-symlink-file](#file-symlink-file)</samp>
-  * <samp>[![file-text][icon-octicon-file-text] .file-text](#file-text)</samp>
-  * <samp>[![file-zip][icon-octicon-file-zip] .file-zip](#file-zip)</samp>
-  * <samp>[![file][icon-octicon-file] .file](#file)</samp>
-  * <samp>[![flame][icon-octicon-flame] .flame](#flame)</samp>
-  * <samp>[![fold][icon-octicon-fold] .fold](#fold)</samp>
-  * <samp>[![gear][icon-octicon-gear] .gear](#gear)</samp>
-  * <samp>[![gift][icon-octicon-gift] .gift](#gift)</samp>
-  * <samp>[![gist-secret][icon-octicon-gist-secret] .gist-secret](#gist-secret)</samp>
-  * <samp>[![gist][icon-octicon-gist] .gist](#gist)</samp>
-  * <samp>[![git-branch][icon-octicon-git-branch] .git-branch](#git-branch)</samp>
-  * <samp>[![git-commit][icon-octicon-git-commit] .git-commit](#git-commit)</samp>
-  * <samp>[![git-compare][icon-octicon-git-compare] .git-compare](#git-compare)</samp>
-  * <samp>[![git-merge][icon-octicon-git-merge] .git-merge](#git-merge)</samp>
-  * <samp>[![git-pull-request][icon-octicon-git-pull-request] .git-pull-request](#git-pull-request)</samp>
-  * <samp>[![globe][icon-octicon-globe] .globe](#globe)</samp>
-  * <samp>[![grabber][icon-octicon-grabber] .grabber](#grabber)</samp>
-  * <samp>[![graph][icon-octicon-graph] .graph](#graph)</samp>
-  * <samp>[![heart][icon-octicon-heart] .heart](#heart)</samp>
-  * <samp>[![history][icon-octicon-history] .history](#history)</samp>
-  * <samp>[![home][icon-octicon-home] .home](#home)</samp>
-  * <samp>[![horizontal-rule][icon-octicon-horizontal-rule] .horizontal-rule](#horizontal-rule)</samp>
-  * <samp>[![hubot][icon-octicon-hubot] .hubot](#hubot)</samp>
-  * <samp>[![inbox][icon-octicon-inbox] .inbox](#inbox)</samp>
-  * <samp>[![info][icon-octicon-info] .info](#info)</samp>
-  * <samp>[![issue-closed][icon-octicon-issue-closed] .issue-closed](#issue-closed)</samp>
-  * <samp>[![issue-opened][icon-octicon-issue-opened] .issue-opened](#issue-opened)</samp>
-  * <samp>[![issue-reopened][icon-octicon-issue-reopened] .issue-reopened](#issue-reopened)</samp>
-  * <samp>[![italic][icon-octicon-italic] .italic](#italic)</samp>
-  * <samp>[![jersey][icon-octicon-jersey] .jersey](#jersey)</samp>
-  * <samp>[![key][icon-octicon-key] .key](#key)</samp>
-  * <samp>[![keyboard][icon-octicon-keyboard] .keyboard](#keyboard)</samp>
-  * <samp>[![law][icon-octicon-law] .law](#law)</samp>
-  * <samp>[![light-bulb][icon-octicon-light-bulb] .light-bulb](#light-bulb)</samp>
-  * <samp>[![link-external][icon-octicon-link-external] .link-external](#link-external)</samp>
-  * <samp>[![link][icon-octicon-link] .link](#link)</samp>
-  * <samp>[![list-ordered][icon-octicon-list-ordered] .list-ordered](#list-ordered)</samp>
-  * <samp>[![list-unordered][icon-octicon-list-unordered] .list-unordered](#list-unordered)</samp>
-  * <samp>[![location][icon-octicon-location] .location](#location)</samp>
-  * <samp>[![lock][icon-octicon-lock] .lock](#lock)</samp>
-  * <samp>[![logo-gist][icon-octicon-logo-gist] .logo-gist](#logo-gist)</samp>
-  * <samp>[![logo-github][icon-octicon-logo-github] .logo-github](#logo-github)</samp>
-  * <samp>[![mail-read][icon-octicon-mail-read] .mail-read](#mail-read)</samp>
-  * <samp>[![mail-reply][icon-octicon-mail-reply] .mail-reply](#mail-reply)</samp>
-  * <samp>[![mail][icon-octicon-mail] .mail](#mail)</samp>
-  * <samp>[![mark-github][icon-octicon-mark-github] .mark-github](#mark-github)</samp>
-  * <samp>[![markdown][icon-octicon-markdown] .markdown](#markdown)</samp>
-  * <samp>[![megaphone][icon-octicon-megaphone] .megaphone](#megaphone)</samp>
-  * <samp>[![mention][icon-octicon-mention] .mention](#mention)</samp>
-  * <samp>[![milestone][icon-octicon-milestone] .milestone](#milestone)</samp>
-  * <samp>[![mirror][icon-octicon-mirror] .mirror](#mirror)</samp>
-  * <samp>[![mortar-board][icon-octicon-mortar-board] .mortar-board](#mortar-board)</samp>
-  * <samp>[![mute][icon-octicon-mute] .mute](#mute)</samp>
-  * <samp>[![no-newline][icon-octicon-no-newline] .no-newline](#no-newline)</samp>
-  * <samp>[![octoface][icon-octicon-octoface] .octoface](#octoface)</samp>
-  * <samp>[![organization][icon-octicon-organization] .organization](#organization)</samp>
-  * <samp>[![package][icon-octicon-package] .package](#package)</samp>
-  * <samp>[![paintcan][icon-octicon-paintcan] .paintcan](#paintcan)</samp>
-  * <samp>[![pencil][icon-octicon-pencil] .pencil](#pencil)</samp>
-  * <samp>[![person][icon-octicon-person] .person](#person)</samp>
-  * <samp>[![pin][icon-octicon-pin] .pin](#pin)</samp>
-  * <samp>[![plug][icon-octicon-plug] .plug](#plug)</samp>
-  * <samp>[![plus-small][icon-octicon-plus-small] .plus-small](#plus-small)</samp>
-  * <samp>[![plus][icon-octicon-plus] .plus](#plus)</samp>
-  * <samp>[![primitive-dot][icon-octicon-primitive-dot] .primitive-dot](#primitive-dot)</samp>
-  * <samp>[![primitive-square][icon-octicon-primitive-square] .primitive-square](#primitive-square)</samp>
-  * <samp>[![pulse][icon-octicon-pulse] .pulse](#pulse)</samp>
-  * <samp>[![question][icon-octicon-question] .question](#question)</samp>
-  * <samp>[![quote][icon-octicon-quote] .quote](#quote)</samp>
-  * <samp>[![radio-tower][icon-octicon-radio-tower] .radio-tower](#radio-tower)</samp>
-  * <samp>[![reply][icon-octicon-reply] .reply](#reply)</samp>
-  * <samp>[![repo-clone][icon-octicon-repo-clone] .repo-clone](#repo-clone)</samp>
-  * <samp>[![repo-force-push][icon-octicon-repo-force-push] .repo-force-push](#repo-force-push)</samp>
-  * <samp>[![repo-forked][icon-octicon-repo-forked] .repo-forked](#repo-forked)</samp>
-  * <samp>[![repo-pull][icon-octicon-repo-pull] .repo-pull](#repo-pull)</samp>
-  * <samp>[![repo-push][icon-octicon-repo-push] .repo-push](#repo-push)</samp>
-  * <samp>[![repo][icon-octicon-repo] .repo](#repo)</samp>
-  * <samp>[![rocket][icon-octicon-rocket] .rocket](#rocket)</samp>
-  * <samp>[![rss][icon-octicon-rss] .rss](#rss)</samp>
-  * <samp>[![ruby][icon-octicon-ruby] .ruby](#ruby)</samp>
-  * <samp>[![search][icon-octicon-search] .search](#search)</samp>
-  * <samp>[![server][icon-octicon-server] .server](#server)</samp>
-  * <samp>[![settings][icon-octicon-settings] .settings](#settings)</samp>
-  * <samp>[![shield][icon-octicon-shield] .shield](#shield)</samp>
-  * <samp>[![sign-in][icon-octicon-sign-in] .sign-in](#sign-in)</samp>
-  * <samp>[![sign-out][icon-octicon-sign-out] .sign-out](#sign-out)</samp>
-  * <samp>[![smiley][icon-octicon-smiley] .smiley](#smiley)</samp>
-  * <samp>[![squirrel][icon-octicon-squirrel] .squirrel](#squirrel)</samp>
-  * <samp>[![star][icon-octicon-star] .star](#star)</samp>
-  * <samp>[![stop][icon-octicon-stop] .stop](#stop)</samp>
-  * <samp>[![sync][icon-octicon-sync] .sync](#sync)</samp>
-  * <samp>[![tag][icon-octicon-tag] .tag](#tag)</samp>
-  * <samp>[![tasklist][icon-octicon-tasklist] .tasklist](#tasklist)</samp>
-  * <samp>[![telescope][icon-octicon-telescope] .telescope](#telescope)</samp>
-  * <samp>[![terminal][icon-octicon-terminal] .terminal](#terminal)</samp>
-  * <samp>[![text-size][icon-octicon-text-size] .text-size](#text-size)</samp>
-  * <samp>[![three-bars][icon-octicon-three-bars] .three-bars](#three-bars)</samp>
-  * <samp>[![thumbsdown][icon-octicon-thumbsdown] .thumbsdown](#thumbsdown)</samp>
-  * <samp>[![thumbsup][icon-octicon-thumbsup] .thumbsup](#thumbsup)</samp>
-  * <samp>[![tools][icon-octicon-tools] .tools](#tools)</samp>
-  * <samp>[![trashcan][icon-octicon-trashcan] .trashcan](#trashcan)</samp>
-  * <samp>[![triangle-down][icon-octicon-triangle-down] .triangle-down](#triangle-down)</samp>
-  * <samp>[![triangle-left][icon-octicon-triangle-left] .triangle-left](#triangle-left)</samp>
-  * <samp>[![triangle-right][icon-octicon-triangle-right] .triangle-right](#triangle-right)</samp>
-  * <samp>[![triangle-up][icon-octicon-triangle-up] .triangle-up](#triangle-up)</samp>
-  * <samp>[![unfold][icon-octicon-unfold] .unfold](#unfold)</samp>
-  * <samp>[![unmute][icon-octicon-unmute] .unmute](#unmute)</samp>
-  * <samp>[![unverified][icon-octicon-unverified] .unverified](#unverified)</samp>
-  * <samp>[![verified][icon-octicon-verified] .verified](#verified)</samp>
-  * <samp>[![versions][icon-octicon-versions] .versions](#versions)</samp>
-  * <samp>[![watch][icon-octicon-watch] .watch](#watch)</samp>
-  * <samp>[![x][icon-octicon-x] .x](#x)</samp>
+  * <samp>[![alert][octicon-alert] .alert](#alert)</samp>
+  * <samp>[![arrow-down][octicon-arrow-down] .arrow-down](#arrow-down)</samp>
+  * <samp>[![arrow-left][octicon-arrow-left] .arrow-left](#arrow-left)</samp>
+  * <samp>[![arrow-right][octicon-arrow-right] .arrow-right](#arrow-right)</samp>
+  * <samp>[![arrow-small-down][octicon-arrow-small-down] .arrow-small-down](#arrow-small-down)</samp>
+  * <samp>[![arrow-small-left][octicon-arrow-small-left] .arrow-small-left](#arrow-small-left)</samp>
+  * <samp>[![arrow-small-right][octicon-arrow-small-right] .arrow-small-right](#arrow-small-right)</samp>
+  * <samp>[![arrow-small-up][octicon-arrow-small-up] .arrow-small-up](#arrow-small-up)</samp>
+  * <samp>[![arrow-up][octicon-arrow-up] .arrow-up](#arrow-up)</samp>
+  * <samp>[![beaker][octicon-beaker] .beaker](#beaker)</samp>
+  * <samp>[![bell][octicon-bell] .bell](#bell)</samp>
+  * <samp>[![bold][octicon-bold] .bold](#bold)</samp>
+  * <samp>[![book][octicon-book] .book](#book)</samp>
+  * <samp>[![bookmark][octicon-bookmark] .bookmark](#bookmark)</samp>
+  * <samp>[![briefcase][octicon-briefcase] .briefcase](#briefcase)</samp>
+  * <samp>[![broadcast][octicon-broadcast] .broadcast](#broadcast)</samp>
+  * <samp>[![browser][octicon-browser] .browser](#browser)</samp>
+  * <samp>[![bug][octicon-bug] .bug](#bug)</samp>
+  * <samp>[![calendar][octicon-calendar] .calendar](#calendar)</samp>
+  * <samp>[![check][octicon-check] .check](#check)</samp>
+  * <samp>[![checklist][octicon-checklist] .checklist](#checklist)</samp>
+  * <samp>[![chevron-down][octicon-chevron-down] .chevron-down](#chevron-down)</samp>
+  * <samp>[![chevron-left][octicon-chevron-left] .chevron-left](#chevron-left)</samp>
+  * <samp>[![chevron-right][octicon-chevron-right] .chevron-right](#chevron-right)</samp>
+  * <samp>[![chevron-up][octicon-chevron-up] .chevron-up](#chevron-up)</samp>
+  * <samp>[![circle-slash][octicon-circle-slash] .circle-slash](#circle-slash)</samp>
+  * <samp>[![circuit-board][octicon-circuit-board] .circuit-board](#circuit-board)</samp>
+  * <samp>[![clippy][octicon-clippy] .clippy](#clippy)</samp>
+  * <samp>[![clock][octicon-clock] .clock](#clock)</samp>
+  * <samp>[![cloud-download][octicon-cloud-download] .cloud-download](#cloud-download)</samp>
+  * <samp>[![cloud-upload][octicon-cloud-upload] .cloud-upload](#cloud-upload)</samp>
+  * <samp>[![code][octicon-code] .code](#code)</samp>
+  * <samp>[![comment-discussion][octicon-comment-discussion] .comment-discussion](#comment-discussion)</samp>
+  * <samp>[![comment][octicon-comment] .comment](#comment)</samp>
+  * <samp>[![credit-card][octicon-credit-card] .credit-card](#credit-card)</samp>
+  * <samp>[![dash][octicon-dash] .dash](#dash)</samp>
+  * <samp>[![dashboard][octicon-dashboard] .dashboard](#dashboard)</samp>
+  * <samp>[![database][octicon-database] .database](#database)</samp>
+  * <samp>[![desktop-download][octicon-desktop-download] .desktop-download](#desktop-download)</samp>
+  * <samp>[![device-camera-video][octicon-device-camera-video] .device-camera-video](#device-camera-video)</samp>
+  * <samp>[![device-camera][octicon-device-camera] .device-camera](#device-camera)</samp>
+  * <samp>[![device-desktop][octicon-device-desktop] .device-desktop](#device-desktop)</samp>
+  * <samp>[![device-mobile][octicon-device-mobile] .device-mobile](#device-mobile)</samp>
+  * <samp>[![diff-added][octicon-diff-added] .diff-added](#diff-added)</samp>
+  * <samp>[![diff-ignored][octicon-diff-ignored] .diff-ignored](#diff-ignored)</samp>
+  * <samp>[![diff-modified][octicon-diff-modified] .diff-modified](#diff-modified)</samp>
+  * <samp>[![diff-removed][octicon-diff-removed] .diff-removed](#diff-removed)</samp>
+  * <samp>[![diff-renamed][octicon-diff-renamed] .diff-renamed](#diff-renamed)</samp>
+  * <samp>[![diff][octicon-diff] .diff](#diff)</samp>
+  * <samp>[![ellipses][octicon-ellipses] .ellipses](#ellipses)</samp>
+  * <samp>[![ellipsis][octicon-ellipsis] .ellipsis](#ellipsis)</samp>
+  * <samp>[![eye][octicon-eye] .eye](#eye)</samp>
+  * <samp>[![file-binary][octicon-file-binary] .file-binary](#file-binary)</samp>
+  * <samp>[![file-code][octicon-file-code] .file-code](#file-code)</samp>
+  * <samp>[![file-directory][octicon-file-directory] .file-directory](#file-directory)</samp>
+  * <samp>[![file-media][octicon-file-media] .file-media](#file-media)</samp>
+  * <samp>[![file-pdf][octicon-file-pdf] .file-pdf](#file-pdf)</samp>
+  * <samp>[![file-submodule][octicon-file-submodule] .file-submodule](#file-submodule)</samp>
+  * <samp>[![file-symlink-directory][octicon-file-symlink-directory] .file-symlink-directory](#file-symlink-directory)</samp>
+  * <samp>[![file-symlink-file][octicon-file-symlink-file] .file-symlink-file](#file-symlink-file)</samp>
+  * <samp>[![file-text][octicon-file-text] .file-text](#file-text)</samp>
+  * <samp>[![file-zip][octicon-file-zip] .file-zip](#file-zip)</samp>
+  * <samp>[![file][octicon-file] .file](#file)</samp>
+  * <samp>[![flame][octicon-flame] .flame](#flame)</samp>
+  * <samp>[![fold][octicon-fold] .fold](#fold)</samp>
+  * <samp>[![gear][octicon-gear] .gear](#gear)</samp>
+  * <samp>[![gift][octicon-gift] .gift](#gift)</samp>
+  * <samp>[![gist-secret][octicon-gist-secret] .gist-secret](#gist-secret)</samp>
+  * <samp>[![gist][octicon-gist] .gist](#gist)</samp>
+  * <samp>[![git-branch][octicon-git-branch] .git-branch](#git-branch)</samp>
+  * <samp>[![git-commit][octicon-git-commit] .git-commit](#git-commit)</samp>
+  * <samp>[![git-compare][octicon-git-compare] .git-compare](#git-compare)</samp>
+  * <samp>[![git-merge][octicon-git-merge] .git-merge](#git-merge)</samp>
+  * <samp>[![git-pull-request][octicon-git-pull-request] .git-pull-request](#git-pull-request)</samp>
+  * <samp>[![globe][octicon-globe] .globe](#globe)</samp>
+  * <samp>[![grabber][octicon-grabber] .grabber](#grabber)</samp>
+  * <samp>[![graph][octicon-graph] .graph](#graph)</samp>
+  * <samp>[![heart][octicon-heart] .heart](#heart)</samp>
+  * <samp>[![history][octicon-history] .history](#history)</samp>
+  * <samp>[![home][octicon-home] .home](#home)</samp>
+  * <samp>[![horizontal-rule][octicon-horizontal-rule] .horizontal-rule](#horizontal-rule)</samp>
+  * <samp>[![hubot][octicon-hubot] .hubot](#hubot)</samp>
+  * <samp>[![inbox][octicon-inbox] .inbox](#inbox)</samp>
+  * <samp>[![info][octicon-info] .info](#info)</samp>
+  * <samp>[![issue-closed][octicon-issue-closed] .issue-closed](#issue-closed)</samp>
+  * <samp>[![issue-opened][octicon-issue-opened] .issue-opened](#issue-opened)</samp>
+  * <samp>[![issue-reopened][octicon-issue-reopened] .issue-reopened](#issue-reopened)</samp>
+  * <samp>[![italic][octicon-italic] .italic](#italic)</samp>
+  * <samp>[![jersey][octicon-jersey] .jersey](#jersey)</samp>
+  * <samp>[![key][octicon-key] .key](#key)</samp>
+  * <samp>[![keyboard][octicon-keyboard] .keyboard](#keyboard)</samp>
+  * <samp>[![law][octicon-law] .law](#law)</samp>
+  * <samp>[![light-bulb][octicon-light-bulb] .light-bulb](#light-bulb)</samp>
+  * <samp>[![link-external][octicon-link-external] .link-external](#link-external)</samp>
+  * <samp>[![link][octicon-link] .link](#link)</samp>
+  * <samp>[![list-ordered][octicon-list-ordered] .list-ordered](#list-ordered)</samp>
+  * <samp>[![list-unordered][octicon-list-unordered] .list-unordered](#list-unordered)</samp>
+  * <samp>[![location][octicon-location] .location](#location)</samp>
+  * <samp>[![lock][octicon-lock] .lock](#lock)</samp>
+  * <samp>[![logo-gist][octicon-logo-gist] .logo-gist](#logo-gist)</samp>
+  * <samp>[![logo-github][octicon-logo-github] .logo-github](#logo-github)</samp>
+  * <samp>[![mail-read][octicon-mail-read] .mail-read](#mail-read)</samp>
+  * <samp>[![mail-reply][octicon-mail-reply] .mail-reply](#mail-reply)</samp>
+  * <samp>[![mail][octicon-mail] .mail](#mail)</samp>
+  * <samp>[![mark-github][octicon-mark-github] .mark-github](#mark-github)</samp>
+  * <samp>[![markdown][octicon-markdown] .markdown](#markdown)</samp>
+  * <samp>[![megaphone][octicon-megaphone] .megaphone](#megaphone)</samp>
+  * <samp>[![mention][octicon-mention] .mention](#mention)</samp>
+  * <samp>[![milestone][octicon-milestone] .milestone](#milestone)</samp>
+  * <samp>[![mirror][octicon-mirror] .mirror](#mirror)</samp>
+  * <samp>[![mortar-board][octicon-mortar-board] .mortar-board](#mortar-board)</samp>
+  * <samp>[![mute][octicon-mute] .mute](#mute)</samp>
+  * <samp>[![no-newline][octicon-no-newline] .no-newline](#no-newline)</samp>
+  * <samp>[![octoface][octicon-octoface] .octoface](#octoface)</samp>
+  * <samp>[![organization][octicon-organization] .organization](#organization)</samp>
+  * <samp>[![package][octicon-package] .package](#package)</samp>
+  * <samp>[![paintcan][octicon-paintcan] .paintcan](#paintcan)</samp>
+  * <samp>[![pencil][octicon-pencil] .pencil](#pencil)</samp>
+  * <samp>[![person][octicon-person] .person](#person)</samp>
+  * <samp>[![pin][octicon-pin] .pin](#pin)</samp>
+  * <samp>[![plug][octicon-plug] .plug](#plug)</samp>
+  * <samp>[![plus-small][octicon-plus-small] .plus-small](#plus-small)</samp>
+  * <samp>[![plus][octicon-plus] .plus](#plus)</samp>
+  * <samp>[![primitive-dot][octicon-primitive-dot] .primitive-dot](#primitive-dot)</samp>
+  * <samp>[![primitive-square][octicon-primitive-square] .primitive-square](#primitive-square)</samp>
+  * <samp>[![pulse][octicon-pulse] .pulse](#pulse)</samp>
+  * <samp>[![question][octicon-question] .question](#question)</samp>
+  * <samp>[![quote][octicon-quote] .quote](#quote)</samp>
+  * <samp>[![radio-tower][octicon-radio-tower] .radio-tower](#radio-tower)</samp>
+  * <samp>[![reply][octicon-reply] .reply](#reply)</samp>
+  * <samp>[![repo-clone][octicon-repo-clone] .repo-clone](#repo-clone)</samp>
+  * <samp>[![repo-force-push][octicon-repo-force-push] .repo-force-push](#repo-force-push)</samp>
+  * <samp>[![repo-forked][octicon-repo-forked] .repo-forked](#repo-forked)</samp>
+  * <samp>[![repo-pull][octicon-repo-pull] .repo-pull](#repo-pull)</samp>
+  * <samp>[![repo-push][octicon-repo-push] .repo-push](#repo-push)</samp>
+  * <samp>[![repo][octicon-repo] .repo](#repo)</samp>
+  * <samp>[![rocket][octicon-rocket] .rocket](#rocket)</samp>
+  * <samp>[![rss][octicon-rss] .rss](#rss)</samp>
+  * <samp>[![ruby][octicon-ruby] .ruby](#ruby)</samp>
+  * <samp>[![search][octicon-search] .search](#search)</samp>
+  * <samp>[![server][octicon-server] .server](#server)</samp>
+  * <samp>[![settings][octicon-settings] .settings](#settings)</samp>
+  * <samp>[![shield][octicon-shield] .shield](#shield)</samp>
+  * <samp>[![sign-in][octicon-sign-in] .sign-in](#sign-in)</samp>
+  * <samp>[![sign-out][octicon-sign-out] .sign-out](#sign-out)</samp>
+  * <samp>[![smiley][octicon-smiley] .smiley](#smiley)</samp>
+  * <samp>[![squirrel][octicon-squirrel] .squirrel](#squirrel)</samp>
+  * <samp>[![star][octicon-star] .star](#star)</samp>
+  * <samp>[![stop][octicon-stop] .stop](#stop)</samp>
+  * <samp>[![sync][octicon-sync] .sync](#sync)</samp>
+  * <samp>[![tag][octicon-tag] .tag](#tag)</samp>
+  * <samp>[![tasklist][octicon-tasklist] .tasklist](#tasklist)</samp>
+  * <samp>[![telescope][octicon-telescope] .telescope](#telescope)</samp>
+  * <samp>[![terminal][octicon-terminal] .terminal](#terminal)</samp>
+  * <samp>[![text-size][octicon-text-size] .text-size](#text-size)</samp>
+  * <samp>[![three-bars][octicon-three-bars] .three-bars](#three-bars)</samp>
+  * <samp>[![thumbsdown][octicon-thumbsdown] .thumbsdown](#thumbsdown)</samp>
+  * <samp>[![thumbsup][octicon-thumbsup] .thumbsup](#thumbsup)</samp>
+  * <samp>[![tools][octicon-tools] .tools](#tools)</samp>
+  * <samp>[![trashcan][octicon-trashcan] .trashcan](#trashcan)</samp>
+  * <samp>[![triangle-down][octicon-triangle-down] .triangle-down](#triangle-down)</samp>
+  * <samp>[![triangle-left][octicon-triangle-left] .triangle-left](#triangle-left)</samp>
+  * <samp>[![triangle-right][octicon-triangle-right] .triangle-right](#triangle-right)</samp>
+  * <samp>[![triangle-up][octicon-triangle-up] .triangle-up](#triangle-up)</samp>
+  * <samp>[![unfold][octicon-unfold] .unfold](#unfold)</samp>
+  * <samp>[![unmute][octicon-unmute] .unmute](#unmute)</samp>
+  * <samp>[![unverified][octicon-unverified] .unverified](#unverified)</samp>
+  * <samp>[![verified][octicon-verified] .verified](#verified)</samp>
+  * <samp>[![versions][octicon-versions] .versions](#versions)</samp>
+  * <samp>[![watch][octicon-watch] .watch](#watch)</samp>
+  * <samp>[![x][octicon-x] .x](#x)</samp>
 - [**Image references**](#image-references)
 
 ## **Index of Octicons**
-
-[:top: Back to TOC][toc]
 
 - ### alert
 
@@ -189,14 +187,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![alert][icon-octicon-alert]
+   > ![alert][octicon-alert]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="alert" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/alert.svg">
+   > <img align="left" alt="alert" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/alert.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -210,14 +207,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![arrow-down][icon-octicon-arrow-down]
+   > ![arrow-down][octicon-arrow-down]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="arrow-down" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-down.svg">
+   > <img align="left" alt="arrow-down" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-down.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -231,14 +227,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![arrow-left][icon-octicon-arrow-left]
+   > ![arrow-left][octicon-arrow-left]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="arrow-left" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-left.svg">
+   > <img align="left" alt="arrow-left" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-left.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -252,14 +247,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![arrow-right][icon-octicon-arrow-right]
+   > ![arrow-right][octicon-arrow-right]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="arrow-right" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-right.svg">
+   > <img align="left" alt="arrow-right" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-right.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -273,14 +267,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![arrow-small-down][icon-octicon-arrow-small-down]
+   > ![arrow-small-down][octicon-arrow-small-down]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="arrow-small-down" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-down.svg">
+   > <img align="left" alt="arrow-small-down" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-down.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -294,14 +287,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![arrow-small-left][icon-octicon-arrow-small-left]
+   > ![arrow-small-left][octicon-arrow-small-left]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="arrow-small-left" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-left.svg">
+   > <img align="left" alt="arrow-small-left" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-left.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -315,14 +307,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![arrow-small-right][icon-octicon-arrow-small-right]
+   > ![arrow-small-right][octicon-arrow-small-right]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="arrow-small-right" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-right.svg">
+   > <img align="left" alt="arrow-small-right" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-right.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -336,14 +327,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![arrow-small-up][icon-octicon-arrow-small-up]
+   > ![arrow-small-up][octicon-arrow-small-up]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="arrow-small-up" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-up.svg">
+   > <img align="left" alt="arrow-small-up" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-up.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -357,14 +347,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![arrow-up][icon-octicon-arrow-up]
+   > ![arrow-up][octicon-arrow-up]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="arrow-up" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-up.svg">
+   > <img align="left" alt="arrow-up" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-up.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -378,14 +367,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![beaker][icon-octicon-beaker]
+   > ![beaker][octicon-beaker]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="beaker" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/beaker.svg">
+   > <img align="left" alt="beaker" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/beaker.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -399,14 +387,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![bell][icon-octicon-bell]
+   > ![bell][octicon-bell]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="bell" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bell.svg">
+   > <img align="left" alt="bell" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bell.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -420,14 +407,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![bold][icon-octicon-bold]
+   > ![bold][octicon-bold]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="bold" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bold.svg">
+   > <img align="left" alt="bold" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bold.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -441,14 +427,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![book][icon-octicon-book]
+   > ![book][octicon-book]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="book" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/book.svg">
+   > <img align="left" alt="book" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/book.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -462,14 +447,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![bookmark][icon-octicon-bookmark]
+   > ![bookmark][octicon-bookmark]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="bookmark" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bookmark.svg">
+   > <img align="left" alt="bookmark" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bookmark.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -483,14 +467,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![briefcase][icon-octicon-briefcase]
+   > ![briefcase][octicon-briefcase]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="briefcase" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/briefcase.svg">
+   > <img align="left" alt="briefcase" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/briefcase.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -504,14 +487,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![broadcast][icon-octicon-broadcast]
+   > ![broadcast][octicon-broadcast]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="broadcast" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/broadcast.svg">
+   > <img align="left" alt="broadcast" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/broadcast.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -525,14 +507,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![browser][icon-octicon-browser]
+   > ![browser][octicon-browser]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="browser" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/browser.svg">
+   > <img align="left" alt="browser" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/browser.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -546,14 +527,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![bug][icon-octicon-bug]
+   > ![bug][octicon-bug]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="bug" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bug.svg">
+   > <img align="left" alt="bug" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bug.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -567,14 +547,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![calendar][icon-octicon-calendar]
+   > ![calendar][octicon-calendar]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="calendar" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/calendar.svg">
+   > <img align="left" alt="calendar" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/calendar.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -588,14 +567,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![check][icon-octicon-check]
+   > ![check][octicon-check]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="check" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/check.svg">
+   > <img align="left" alt="check" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/check.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -609,14 +587,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![checklist][icon-octicon-checklist]
+   > ![checklist][octicon-checklist]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="checklist" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/checklist.svg">
+   > <img align="left" alt="checklist" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/checklist.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -630,14 +607,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![chevron-down][icon-octicon-chevron-down]
+   > ![chevron-down][octicon-chevron-down]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="chevron-down" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-down.svg">
+   > <img align="left" alt="chevron-down" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-down.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -651,14 +627,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![chevron-left][icon-octicon-chevron-left]
+   > ![chevron-left][octicon-chevron-left]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="chevron-left" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-left.svg">
+   > <img align="left" alt="chevron-left" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-left.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -672,14 +647,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![chevron-right][icon-octicon-chevron-right]
+   > ![chevron-right][octicon-chevron-right]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="chevron-right" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-right.svg">
+   > <img align="left" alt="chevron-right" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-right.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -693,14 +667,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![chevron-up][icon-octicon-chevron-up]
+   > ![chevron-up][octicon-chevron-up]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="chevron-up" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-up.svg">
+   > <img align="left" alt="chevron-up" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-up.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -714,14 +687,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![circle-slash][icon-octicon-circle-slash]
+   > ![circle-slash][octicon-circle-slash]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="circle-slash" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/circle-slash.svg">
+   > <img align="left" alt="circle-slash" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/circle-slash.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -735,14 +707,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![circuit-board][icon-octicon-circuit-board]
+   > ![circuit-board][octicon-circuit-board]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="circuit-board" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/circuit-board.svg">
+   > <img align="left" alt="circuit-board" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/circuit-board.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -756,14 +727,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![clippy][icon-octicon-clippy]
+   > ![clippy][octicon-clippy]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="clippy" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/clippy.svg">
+   > <img align="left" alt="clippy" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/clippy.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -777,14 +747,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![clock][icon-octicon-clock]
+   > ![clock][octicon-clock]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="clock" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/clock.svg">
+   > <img align="left" alt="clock" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/clock.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -798,14 +767,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![cloud-download][icon-octicon-cloud-download]
+   > ![cloud-download][octicon-cloud-download]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="cloud-download" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/cloud-download.svg">
+   > <img align="left" alt="cloud-download" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/cloud-download.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -819,14 +787,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![cloud-upload][icon-octicon-cloud-upload]
+   > ![cloud-upload][octicon-cloud-upload]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="cloud-upload" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/cloud-upload.svg">
+   > <img align="left" alt="cloud-upload" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/cloud-upload.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -840,14 +807,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![code][icon-octicon-code]
+   > ![code][octicon-code]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="code" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/code.svg">
+   > <img align="left" alt="code" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/code.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -861,14 +827,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![comment-discussion][icon-octicon-comment-discussion]
+   > ![comment-discussion][octicon-comment-discussion]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="comment-discussion" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/comment-discussion.svg">
+   > <img align="left" alt="comment-discussion" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/comment-discussion.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -882,14 +847,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![comment][icon-octicon-comment]
+   > ![comment][octicon-comment]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="comment" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/comment.svg">
+   > <img align="left" alt="comment" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/comment.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -903,14 +867,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![credit-card][icon-octicon-credit-card]
+   > ![credit-card][octicon-credit-card]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="credit-card" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/credit-card.svg">
+   > <img align="left" alt="credit-card" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/credit-card.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -924,14 +887,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![dash][icon-octicon-dash]
+   > ![dash][octicon-dash]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="dash" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/dash.svg">
+   > <img align="left" alt="dash" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/dash.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -945,14 +907,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![dashboard][icon-octicon-dashboard]
+   > ![dashboard][octicon-dashboard]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="dashboard" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/dashboard.svg">
+   > <img align="left" alt="dashboard" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/dashboard.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -966,14 +927,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![database][icon-octicon-database]
+   > ![database][octicon-database]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="database" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/database.svg">
+   > <img align="left" alt="database" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/database.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -987,14 +947,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![desktop-download][icon-octicon-desktop-download]
+   > ![desktop-download][octicon-desktop-download]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="desktop-download" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/desktop-download.svg">
+   > <img align="left" alt="desktop-download" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/desktop-download.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1008,14 +967,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![device-camera-video][icon-octicon-device-camera-video]
+   > ![device-camera-video][octicon-device-camera-video]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="device-camera-video" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-camera-video.svg">
+   > <img align="left" alt="device-camera-video" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-camera-video.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1029,14 +987,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![device-camera][icon-octicon-device-camera]
+   > ![device-camera][octicon-device-camera]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="device-camera" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-camera.svg">
+   > <img align="left" alt="device-camera" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-camera.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1050,14 +1007,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![device-desktop][icon-octicon-device-desktop]
+   > ![device-desktop][octicon-device-desktop]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="device-desktop" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-desktop.svg">
+   > <img align="left" alt="device-desktop" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-desktop.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1071,14 +1027,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![device-mobile][icon-octicon-device-mobile]
+   > ![device-mobile][octicon-device-mobile]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="device-mobile" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-mobile.svg">
+   > <img align="left" alt="device-mobile" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-mobile.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1092,14 +1047,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![diff-added][icon-octicon-diff-added]
+   > ![diff-added][octicon-diff-added]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="diff-added" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-added.svg">
+   > <img align="left" alt="diff-added" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-added.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1113,14 +1067,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![diff-ignored][icon-octicon-diff-ignored]
+   > ![diff-ignored][octicon-diff-ignored]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="diff-ignored" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-ignored.svg">
+   > <img align="left" alt="diff-ignored" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-ignored.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1134,14 +1087,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![diff-modified][icon-octicon-diff-modified]
+   > ![diff-modified][octicon-diff-modified]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="diff-modified" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-modified.svg">
+   > <img align="left" alt="diff-modified" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-modified.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1155,14 +1107,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![diff-removed][icon-octicon-diff-removed]
+   > ![diff-removed][octicon-diff-removed]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="diff-removed" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-removed.svg">
+   > <img align="left" alt="diff-removed" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-removed.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1176,14 +1127,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![diff-renamed][icon-octicon-diff-renamed]
+   > ![diff-renamed][octicon-diff-renamed]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="diff-renamed" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-renamed.svg">
+   > <img align="left" alt="diff-renamed" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-renamed.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1197,14 +1147,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![diff][icon-octicon-diff]
+   > ![diff][octicon-diff]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="diff" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff.svg">
+   > <img align="left" alt="diff" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1218,14 +1167,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![ellipses][icon-octicon-ellipses]
+   > ![ellipses][octicon-ellipses]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="ellipses" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/ellipses.svg">
+   > <img align="left" alt="ellipses" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/ellipses.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1239,14 +1187,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![ellipsis][icon-octicon-ellipsis]
+   > ![ellipsis][octicon-ellipsis]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="ellipsis" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/ellipsis.svg">
+   > <img align="left" alt="ellipsis" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/ellipsis.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1260,14 +1207,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![eye][icon-octicon-eye]
+   > ![eye][octicon-eye]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="eye" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/eye.svg">
+   > <img align="left" alt="eye" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/eye.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1281,14 +1227,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![file-binary][icon-octicon-file-binary]
+   > ![file-binary][octicon-file-binary]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="file-binary" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-binary.svg">
+   > <img align="left" alt="file-binary" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-binary.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1302,14 +1247,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![file-code][icon-octicon-file-code]
+   > ![file-code][octicon-file-code]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="file-code" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-code.svg">
+   > <img align="left" alt="file-code" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-code.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1323,14 +1267,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![file-directory][icon-octicon-file-directory]
+   > ![file-directory][octicon-file-directory]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="file-directory" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-directory.svg">
+   > <img align="left" alt="file-directory" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-directory.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1344,14 +1287,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![file-media][icon-octicon-file-media]
+   > ![file-media][octicon-file-media]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="file-media" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-media.svg">
+   > <img align="left" alt="file-media" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-media.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1365,14 +1307,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![file-pdf][icon-octicon-file-pdf]
+   > ![file-pdf][octicon-file-pdf]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="file-pdf" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-pdf.svg">
+   > <img align="left" alt="file-pdf" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-pdf.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1386,14 +1327,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![file-submodule][icon-octicon-file-submodule]
+   > ![file-submodule][octicon-file-submodule]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="file-submodule" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-submodule.svg">
+   > <img align="left" alt="file-submodule" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-submodule.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1407,14 +1347,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![file-symlink-directory][icon-octicon-file-symlink-directory]
+   > ![file-symlink-directory][octicon-file-symlink-directory]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="file-symlink-directory" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-symlink-directory.svg">
+   > <img align="left" alt="file-symlink-directory" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-symlink-directory.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1428,14 +1367,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![file-symlink-file][icon-octicon-file-symlink-file]
+   > ![file-symlink-file][octicon-file-symlink-file]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="file-symlink-file" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-symlink-file.svg">
+   > <img align="left" alt="file-symlink-file" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-symlink-file.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1449,14 +1387,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![file-text][icon-octicon-file-text]
+   > ![file-text][octicon-file-text]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="file-text" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-text.svg">
+   > <img align="left" alt="file-text" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-text.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1470,14 +1407,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![file-zip][icon-octicon-file-zip]
+   > ![file-zip][octicon-file-zip]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="file-zip" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-zip.svg">
+   > <img align="left" alt="file-zip" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-zip.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1491,14 +1427,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![file][icon-octicon-file]
+   > ![file][octicon-file]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="file" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file.svg">
+   > <img align="left" alt="file" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1512,14 +1447,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![flame][icon-octicon-flame]
+   > ![flame][octicon-flame]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="flame" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/flame.svg">
+   > <img align="left" alt="flame" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/flame.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1533,14 +1467,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![fold][icon-octicon-fold]
+   > ![fold][octicon-fold]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="fold" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/fold.svg">
+   > <img align="left" alt="fold" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/fold.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1554,14 +1487,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![gear][icon-octicon-gear]
+   > ![gear][octicon-gear]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="gear" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gear.svg">
+   > <img align="left" alt="gear" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gear.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1575,14 +1507,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![gift][icon-octicon-gift]
+   > ![gift][octicon-gift]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="gift" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gift.svg">
+   > <img align="left" alt="gift" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gift.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1596,14 +1527,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![gist-secret][icon-octicon-gist-secret]
+   > ![gist-secret][octicon-gist-secret]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="gist-secret" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gist-secret.svg">
+   > <img align="left" alt="gist-secret" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gist-secret.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1617,14 +1547,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![gist][icon-octicon-gist]
+   > ![gist][octicon-gist]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="gist" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gist.svg">
+   > <img align="left" alt="gist" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gist.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1638,14 +1567,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![git-branch][icon-octicon-git-branch]
+   > ![git-branch][octicon-git-branch]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="git-branch" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-branch.svg">
+   > <img align="left" alt="git-branch" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-branch.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1659,14 +1587,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![git-commit][icon-octicon-git-commit]
+   > ![git-commit][octicon-git-commit]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="git-commit" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-commit.svg">
+   > <img align="left" alt="git-commit" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-commit.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1680,14 +1607,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![git-compare][icon-octicon-git-compare]
+   > ![git-compare][octicon-git-compare]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="git-compare" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-compare.svg">
+   > <img align="left" alt="git-compare" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-compare.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1701,14 +1627,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![git-merge][icon-octicon-git-merge]
+   > ![git-merge][octicon-git-merge]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="git-merge" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-merge.svg">
+   > <img align="left" alt="git-merge" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-merge.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1722,14 +1647,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![git-pull-request][icon-octicon-git-pull-request]
+   > ![git-pull-request][octicon-git-pull-request]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="git-pull-request" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-pull-request.svg">
+   > <img align="left" alt="git-pull-request" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-pull-request.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1743,14 +1667,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![globe][icon-octicon-globe]
+   > ![globe][octicon-globe]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="globe" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/globe.svg">
+   > <img align="left" alt="globe" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/globe.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1764,14 +1687,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![grabber][icon-octicon-grabber]
+   > ![grabber][octicon-grabber]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="grabber" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/grabber.svg">
+   > <img align="left" alt="grabber" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/grabber.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1785,14 +1707,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![graph][icon-octicon-graph]
+   > ![graph][octicon-graph]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="graph" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/graph.svg">
+   > <img align="left" alt="graph" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/graph.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1806,14 +1727,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![heart][icon-octicon-heart]
+   > ![heart][octicon-heart]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="heart" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/heart.svg">
+   > <img align="left" alt="heart" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/heart.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1827,14 +1747,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![history][icon-octicon-history]
+   > ![history][octicon-history]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="history" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/history.svg">
+   > <img align="left" alt="history" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/history.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1848,14 +1767,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![home][icon-octicon-home]
+   > ![home][octicon-home]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="home" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/home.svg">
+   > <img align="left" alt="home" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/home.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1869,14 +1787,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![horizontal-rule][icon-octicon-horizontal-rule]
+   > ![horizontal-rule][octicon-horizontal-rule]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="horizontal-rule" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/horizontal-rule.svg">
+   > <img align="left" alt="horizontal-rule" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/horizontal-rule.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1890,14 +1807,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![hubot][icon-octicon-hubot]
+   > ![hubot][octicon-hubot]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="hubot" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/hubot.svg">
+   > <img align="left" alt="hubot" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/hubot.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1911,14 +1827,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![inbox][icon-octicon-inbox]
+   > ![inbox][octicon-inbox]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="inbox" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/inbox.svg">
+   > <img align="left" alt="inbox" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/inbox.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1932,14 +1847,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![info][icon-octicon-info]
+   > ![info][octicon-info]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="info" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/info.svg">
+   > <img align="left" alt="info" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/info.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1953,14 +1867,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![issue-closed][icon-octicon-issue-closed]
+   > ![issue-closed][octicon-issue-closed]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="issue-closed" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/issue-closed.svg">
+   > <img align="left" alt="issue-closed" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/issue-closed.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1974,14 +1887,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![issue-opened][icon-octicon-issue-opened]
+   > ![issue-opened][octicon-issue-opened]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="issue-opened" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/issue-opened.svg">
+   > <img align="left" alt="issue-opened" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/issue-opened.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -1995,14 +1907,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![issue-reopened][icon-octicon-issue-reopened]
+   > ![issue-reopened][octicon-issue-reopened]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="issue-reopened" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/issue-reopened.svg">
+   > <img align="left" alt="issue-reopened" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/issue-reopened.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2016,14 +1927,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![italic][icon-octicon-italic]
+   > ![italic][octicon-italic]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="italic" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/italic.svg">
+   > <img align="left" alt="italic" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/italic.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2037,14 +1947,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![jersey][icon-octicon-jersey]
+   > ![jersey][octicon-jersey]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="jersey" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/jersey.svg">
+   > <img align="left" alt="jersey" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/jersey.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2058,14 +1967,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![key][icon-octicon-key]
+   > ![key][octicon-key]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="key" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/key.svg">
+   > <img align="left" alt="key" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/key.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2079,14 +1987,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![keyboard][icon-octicon-keyboard]
+   > ![keyboard][octicon-keyboard]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="keyboard" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/keyboard.svg">
+   > <img align="left" alt="keyboard" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/keyboard.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2100,14 +2007,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![law][icon-octicon-law]
+   > ![law][octicon-law]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="law" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/law.svg">
+   > <img align="left" alt="law" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/law.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2121,14 +2027,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![light-bulb][icon-octicon-light-bulb]
+   > ![light-bulb][octicon-light-bulb]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="light-bulb" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/light-bulb.svg">
+   > <img align="left" alt="light-bulb" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/light-bulb.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2142,14 +2047,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![link-external][icon-octicon-link-external]
+   > ![link-external][octicon-link-external]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="link-external" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/link-external.svg">
+   > <img align="left" alt="link-external" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/link-external.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2163,14 +2067,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![link][icon-octicon-link]
+   > ![link][octicon-link]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="link" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/link.svg">
+   > <img align="left" alt="link" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/link.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2184,14 +2087,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![list-ordered][icon-octicon-list-ordered]
+   > ![list-ordered][octicon-list-ordered]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="list-ordered" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/list-ordered.svg">
+   > <img align="left" alt="list-ordered" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/list-ordered.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2205,14 +2107,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![list-unordered][icon-octicon-list-unordered]
+   > ![list-unordered][octicon-list-unordered]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="list-unordered" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/list-unordered.svg">
+   > <img align="left" alt="list-unordered" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/list-unordered.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2226,14 +2127,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![location][icon-octicon-location]
+   > ![location][octicon-location]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="location" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/location.svg">
+   > <img align="left" alt="location" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/location.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2247,14 +2147,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![lock][icon-octicon-lock]
+   > ![lock][octicon-lock]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="lock" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/lock.svg">
+   > <img align="left" alt="lock" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/lock.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2268,14 +2167,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![logo-gist][icon-octicon-logo-gist]
+   > ![logo-gist][octicon-logo-gist]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="logo-gist" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/logo-gist.svg">
+   > <img align="left" alt="logo-gist" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/logo-gist.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2289,14 +2187,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![logo-github][icon-octicon-logo-github]
+   > ![logo-github][octicon-logo-github]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="logo-github" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/logo-github.svg">
+   > <img align="left" alt="logo-github" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/logo-github.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2310,14 +2207,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![mail-read][icon-octicon-mail-read]
+   > ![mail-read][octicon-mail-read]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="mail-read" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mail-read.svg">
+   > <img align="left" alt="mail-read" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mail-read.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2331,14 +2227,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![mail-reply][icon-octicon-mail-reply]
+   > ![mail-reply][octicon-mail-reply]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="mail-reply" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mail-reply.svg">
+   > <img align="left" alt="mail-reply" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mail-reply.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2352,14 +2247,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![mail][icon-octicon-mail]
+   > ![mail][octicon-mail]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="mail" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mail.svg">
+   > <img align="left" alt="mail" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mail.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2373,14 +2267,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![mark-github][icon-octicon-mark-github]
+   > ![mark-github][octicon-mark-github]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="mark-github" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mark-github.svg">
+   > <img align="left" alt="mark-github" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mark-github.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2394,14 +2287,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![markdown][icon-octicon-markdown]
+   > ![markdown][octicon-markdown]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="markdown" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/markdown.svg">
+   > <img align="left" alt="markdown" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/markdown.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2415,14 +2307,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![megaphone][icon-octicon-megaphone]
+   > ![megaphone][octicon-megaphone]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="megaphone" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/megaphone.svg">
+   > <img align="left" alt="megaphone" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/megaphone.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2436,14 +2327,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![mention][icon-octicon-mention]
+   > ![mention][octicon-mention]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="mention" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mention.svg">
+   > <img align="left" alt="mention" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mention.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2457,14 +2347,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![milestone][icon-octicon-milestone]
+   > ![milestone][octicon-milestone]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="milestone" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/milestone.svg">
+   > <img align="left" alt="milestone" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/milestone.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2478,14 +2367,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![mirror][icon-octicon-mirror]
+   > ![mirror][octicon-mirror]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="mirror" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mirror.svg">
+   > <img align="left" alt="mirror" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mirror.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2499,14 +2387,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![mortar-board][icon-octicon-mortar-board]
+   > ![mortar-board][octicon-mortar-board]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="mortar-board" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mortar-board.svg">
+   > <img align="left" alt="mortar-board" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mortar-board.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2520,14 +2407,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![mute][icon-octicon-mute]
+   > ![mute][octicon-mute]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="mute" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mute.svg">
+   > <img align="left" alt="mute" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mute.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2541,14 +2427,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![no-newline][icon-octicon-no-newline]
+   > ![no-newline][octicon-no-newline]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="no-newline" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/no-newline.svg">
+   > <img align="left" alt="no-newline" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/no-newline.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2562,14 +2447,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![octoface][icon-octicon-octoface]
+   > ![octoface][octicon-octoface]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="octoface" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/octoface.svg">
+   > <img align="left" alt="octoface" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/octoface.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2583,14 +2467,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![organization][icon-octicon-organization]
+   > ![organization][octicon-organization]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="organization" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/organization.svg">
+   > <img align="left" alt="organization" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/organization.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2604,14 +2487,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![package][icon-octicon-package]
+   > ![package][octicon-package]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="package" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/package.svg">
+   > <img align="left" alt="package" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/package.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2625,14 +2507,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![paintcan][icon-octicon-paintcan]
+   > ![paintcan][octicon-paintcan]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="paintcan" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/paintcan.svg">
+   > <img align="left" alt="paintcan" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/paintcan.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2646,14 +2527,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![pencil][icon-octicon-pencil]
+   > ![pencil][octicon-pencil]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="pencil" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/pencil.svg">
+   > <img align="left" alt="pencil" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/pencil.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2667,14 +2547,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![person][icon-octicon-person]
+   > ![person][octicon-person]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="person" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/person.svg">
+   > <img align="left" alt="person" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/person.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2688,14 +2567,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![pin][icon-octicon-pin]
+   > ![pin][octicon-pin]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="pin" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/pin.svg">
+   > <img align="left" alt="pin" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/pin.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2709,14 +2587,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![plug][icon-octicon-plug]
+   > ![plug][octicon-plug]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="plug" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/plug.svg">
+   > <img align="left" alt="plug" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/plug.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2730,14 +2607,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![plus-small][icon-octicon-plus-small]
+   > ![plus-small][octicon-plus-small]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="plus-small" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/plus-small.svg">
+   > <img align="left" alt="plus-small" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/plus-small.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2751,14 +2627,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![plus][icon-octicon-plus]
+   > ![plus][octicon-plus]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="plus" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/plus.svg">
+   > <img align="left" alt="plus" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/plus.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2772,14 +2647,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![primitive-dot][icon-octicon-primitive-dot]
+   > ![primitive-dot][octicon-primitive-dot]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="primitive-dot" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/primitive-dot.svg">
+   > <img align="left" alt="primitive-dot" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/primitive-dot.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2793,14 +2667,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![primitive-square][icon-octicon-primitive-square]
+   > ![primitive-square][octicon-primitive-square]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="primitive-square" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/primitive-square.svg">
+   > <img align="left" alt="primitive-square" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/primitive-square.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2814,14 +2687,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![pulse][icon-octicon-pulse]
+   > ![pulse][octicon-pulse]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="pulse" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/pulse.svg">
+   > <img align="left" alt="pulse" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/pulse.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2835,14 +2707,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![question][icon-octicon-question]
+   > ![question][octicon-question]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="question" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/question.svg">
+   > <img align="left" alt="question" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/question.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2856,14 +2727,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![quote][icon-octicon-quote]
+   > ![quote][octicon-quote]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="quote" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/quote.svg">
+   > <img align="left" alt="quote" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/quote.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2877,14 +2747,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![radio-tower][icon-octicon-radio-tower]
+   > ![radio-tower][octicon-radio-tower]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="radio-tower" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/radio-tower.svg">
+   > <img align="left" alt="radio-tower" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/radio-tower.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2898,14 +2767,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![reply][icon-octicon-reply]
+   > ![reply][octicon-reply]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="reply" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/reply.svg">
+   > <img align="left" alt="reply" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/reply.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2919,14 +2787,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![repo-clone][icon-octicon-repo-clone]
+   > ![repo-clone][octicon-repo-clone]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="repo-clone" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-clone.svg">
+   > <img align="left" alt="repo-clone" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-clone.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2940,14 +2807,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![repo-force-push][icon-octicon-repo-force-push]
+   > ![repo-force-push][octicon-repo-force-push]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="repo-force-push" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-force-push.svg">
+   > <img align="left" alt="repo-force-push" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-force-push.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2961,14 +2827,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![repo-forked][icon-octicon-repo-forked]
+   > ![repo-forked][octicon-repo-forked]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="repo-forked" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-forked.svg">
+   > <img align="left" alt="repo-forked" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-forked.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -2982,14 +2847,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![repo-pull][icon-octicon-repo-pull]
+   > ![repo-pull][octicon-repo-pull]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="repo-pull" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-pull.svg">
+   > <img align="left" alt="repo-pull" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-pull.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3003,14 +2867,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![repo-push][icon-octicon-repo-push]
+   > ![repo-push][octicon-repo-push]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="repo-push" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-push.svg">
+   > <img align="left" alt="repo-push" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-push.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3024,14 +2887,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![repo][icon-octicon-repo]
+   > ![repo][octicon-repo]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="repo" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo.svg">
+   > <img align="left" alt="repo" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3045,14 +2907,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![rocket][icon-octicon-rocket]
+   > ![rocket][octicon-rocket]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="rocket" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/rocket.svg">
+   > <img align="left" alt="rocket" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/rocket.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3066,14 +2927,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![rss][icon-octicon-rss]
+   > ![rss][octicon-rss]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="rss" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/rss.svg">
+   > <img align="left" alt="rss" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/rss.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3087,14 +2947,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![ruby][icon-octicon-ruby]
+   > ![ruby][octicon-ruby]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="ruby" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/ruby.svg">
+   > <img align="left" alt="ruby" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/ruby.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3108,14 +2967,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![search][icon-octicon-search]
+   > ![search][octicon-search]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="search" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/search.svg">
+   > <img align="left" alt="search" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/search.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3129,14 +2987,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![server][icon-octicon-server]
+   > ![server][octicon-server]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="server" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/server.svg">
+   > <img align="left" alt="server" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/server.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3150,14 +3007,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![settings][icon-octicon-settings]
+   > ![settings][octicon-settings]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="settings" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/settings.svg">
+   > <img align="left" alt="settings" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/settings.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3171,14 +3027,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![shield][icon-octicon-shield]
+   > ![shield][octicon-shield]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="shield" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/shield.svg">
+   > <img align="left" alt="shield" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/shield.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3192,14 +3047,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![sign-in][icon-octicon-sign-in]
+   > ![sign-in][octicon-sign-in]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="sign-in" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/sign-in.svg">
+   > <img align="left" alt="sign-in" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/sign-in.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3213,14 +3067,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![sign-out][icon-octicon-sign-out]
+   > ![sign-out][octicon-sign-out]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="sign-out" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/sign-out.svg">
+   > <img align="left" alt="sign-out" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/sign-out.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3234,14 +3087,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![smiley][icon-octicon-smiley]
+   > ![smiley][octicon-smiley]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="smiley" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/smiley.svg">
+   > <img align="left" alt="smiley" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/smiley.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3255,14 +3107,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![squirrel][icon-octicon-squirrel]
+   > ![squirrel][octicon-squirrel]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="squirrel" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/squirrel.svg">
+   > <img align="left" alt="squirrel" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/squirrel.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3276,14 +3127,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![star][icon-octicon-star]
+   > ![star][octicon-star]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="star" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/star.svg">
+   > <img align="left" alt="star" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/star.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3297,14 +3147,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![stop][icon-octicon-stop]
+   > ![stop][octicon-stop]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="stop" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/stop.svg">
+   > <img align="left" alt="stop" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/stop.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3318,14 +3167,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![sync][icon-octicon-sync]
+   > ![sync][octicon-sync]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="sync" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/sync.svg">
+   > <img align="left" alt="sync" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/sync.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3339,14 +3187,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![tag][icon-octicon-tag]
+   > ![tag][octicon-tag]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="tag" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/tag.svg">
+   > <img align="left" alt="tag" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/tag.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3360,14 +3207,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![tasklist][icon-octicon-tasklist]
+   > ![tasklist][octicon-tasklist]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="tasklist" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/tasklist.svg">
+   > <img align="left" alt="tasklist" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/tasklist.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3381,14 +3227,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![telescope][icon-octicon-telescope]
+   > ![telescope][octicon-telescope]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="telescope" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/telescope.svg">
+   > <img align="left" alt="telescope" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/telescope.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3402,14 +3247,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![terminal][icon-octicon-terminal]
+   > ![terminal][octicon-terminal]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="terminal" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/terminal.svg">
+   > <img align="left" alt="terminal" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/terminal.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3423,14 +3267,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![text-size][icon-octicon-text-size]
+   > ![text-size][octicon-text-size]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="text-size" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/text-size.svg">
+   > <img align="left" alt="text-size" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/text-size.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3444,14 +3287,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![three-bars][icon-octicon-three-bars]
+   > ![three-bars][octicon-three-bars]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="three-bars" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/three-bars.svg">
+   > <img align="left" alt="three-bars" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/three-bars.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3465,14 +3307,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![thumbsdown][icon-octicon-thumbsdown]
+   > ![thumbsdown][octicon-thumbsdown]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="thumbsdown" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/thumbsdown.svg">
+   > <img align="left" alt="thumbsdown" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/thumbsdown.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3486,14 +3327,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![thumbsup][icon-octicon-thumbsup]
+   > ![thumbsup][octicon-thumbsup]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="thumbsup" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/thumbsup.svg">
+   > <img align="left" alt="thumbsup" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/thumbsup.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3507,14 +3347,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![tools][icon-octicon-tools]
+   > ![tools][octicon-tools]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="tools" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/tools.svg">
+   > <img align="left" alt="tools" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/tools.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3528,14 +3367,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![trashcan][icon-octicon-trashcan]
+   > ![trashcan][octicon-trashcan]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="trashcan" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/trashcan.svg">
+   > <img align="left" alt="trashcan" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/trashcan.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3549,14 +3387,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![triangle-down][icon-octicon-triangle-down]
+   > ![triangle-down][octicon-triangle-down]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="triangle-down" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-down.svg">
+   > <img align="left" alt="triangle-down" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-down.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3570,14 +3407,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![triangle-left][icon-octicon-triangle-left]
+   > ![triangle-left][octicon-triangle-left]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="triangle-left" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-left.svg">
+   > <img align="left" alt="triangle-left" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-left.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3591,14 +3427,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![triangle-right][icon-octicon-triangle-right]
+   > ![triangle-right][octicon-triangle-right]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="triangle-right" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-right.svg">
+   > <img align="left" alt="triangle-right" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-right.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3612,14 +3447,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![triangle-up][icon-octicon-triangle-up]
+   > ![triangle-up][octicon-triangle-up]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="triangle-up" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-up.svg">
+   > <img align="left" alt="triangle-up" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-up.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3633,14 +3467,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![unfold][icon-octicon-unfold]
+   > ![unfold][octicon-unfold]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="unfold" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/unfold.svg">
+   > <img align="left" alt="unfold" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/unfold.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3654,14 +3487,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![unmute][icon-octicon-unmute]
+   > ![unmute][octicon-unmute]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="unmute" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/unmute.svg">
+   > <img align="left" alt="unmute" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/unmute.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3675,14 +3507,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![unverified][icon-octicon-unverified]
+   > ![unverified][octicon-unverified]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="unverified" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/unverified.svg">
+   > <img align="left" alt="unverified" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/unverified.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3696,14 +3527,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![verified][icon-octicon-verified]
+   > ![verified][octicon-verified]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="verified" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/verified.svg">
+   > <img align="left" alt="verified" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/verified.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3717,14 +3547,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![versions][icon-octicon-versions]
+   > ![versions][octicon-versions]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="versions" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/versions.svg">
+   > <img align="left" alt="versions" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/versions.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3738,14 +3567,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![watch][icon-octicon-watch]
+   > ![watch][octicon-watch]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="watch" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/watch.svg">
+   > <img align="left" alt="watch" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/watch.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3759,14 +3587,13 @@
    _Markdown:_
 
    > ```markdown
-   > ![x][icon-octicon-x]
+   > ![x][octicon-x]
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="x" height="30" width="30"
-   >      src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/x.svg">
+   > <img align="left" alt="x" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/x.svg">
    > ```
 
 [:top: Back to TOC][toc]
@@ -3778,352 +3605,352 @@
 ```markdown
 <!-- ⛔️ Octicon img references ⛔️  -->
 
-[icon-octicon-alert]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/alert.svg
-[icon-octicon-arrow-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-down.svg
-[icon-octicon-arrow-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-left.svg
-[icon-octicon-arrow-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-right.svg
-[icon-octicon-arrow-small-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-down.svg
-[icon-octicon-arrow-small-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-left.svg
-[icon-octicon-arrow-small-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-right.svg
-[icon-octicon-arrow-small-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-up.svg
-[icon-octicon-arrow-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-up.svg
-[icon-octicon-beaker]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/beaker.svg
-[icon-octicon-bell]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bell.svg
-[icon-octicon-bold]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bold.svg
-[icon-octicon-book]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/book.svg
-[icon-octicon-bookmark]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bookmark.svg
-[icon-octicon-briefcase]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/briefcase.svg
-[icon-octicon-broadcast]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/broadcast.svg
-[icon-octicon-browser]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/browser.svg
-[icon-octicon-bug]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bug.svg
-[icon-octicon-calendar]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/calendar.svg
-[icon-octicon-check]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/check.svg
-[icon-octicon-checklist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/checklist.svg
-[icon-octicon-chevron-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-down.svg
-[icon-octicon-chevron-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-left.svg
-[icon-octicon-chevron-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-right.svg
-[icon-octicon-chevron-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-up.svg
-[icon-octicon-circle-slash]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/circle-slash.svg
-[icon-octicon-circuit-board]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/circuit-board.svg
-[icon-octicon-clippy]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/clippy.svg
-[icon-octicon-clock]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/clock.svg
-[icon-octicon-cloud-download]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/cloud-download.svg
-[icon-octicon-cloud-upload]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/cloud-upload.svg
-[icon-octicon-code]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/code.svg
-[icon-octicon-comment-discussion]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/comment-discussion.svg
-[icon-octicon-comment]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/comment.svg
-[icon-octicon-credit-card]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/credit-card.svg
-[icon-octicon-dash]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/dash.svg
-[icon-octicon-dashboard]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/dashboard.svg
-[icon-octicon-database]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/database.svg
-[icon-octicon-desktop-download]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/desktop-download.svg
-[icon-octicon-device-camera-video]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-camera-video.svg
-[icon-octicon-device-camera]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-camera.svg
-[icon-octicon-device-desktop]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-desktop.svg
-[icon-octicon-device-mobile]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-mobile.svg
-[icon-octicon-diff-added]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-added.svg
-[icon-octicon-diff-ignored]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-ignored.svg
-[icon-octicon-diff-modified]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-modified.svg
-[icon-octicon-diff-removed]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-removed.svg
-[icon-octicon-diff-renamed]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-renamed.svg
-[icon-octicon-diff]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff.svg
-[icon-octicon-ellipses]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/ellipses.svg
-[icon-octicon-ellipsis]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/ellipsis.svg
-[icon-octicon-eye]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/eye.svg
-[icon-octicon-file-binary]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-binary.svg
-[icon-octicon-file-code]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-code.svg
-[icon-octicon-file-directory]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-directory.svg
-[icon-octicon-file-media]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-media.svg
-[icon-octicon-file-pdf]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-pdf.svg
-[icon-octicon-file-submodule]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-submodule.svg
-[icon-octicon-file-symlink-directory]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-symlink-directory.svg
-[icon-octicon-file-symlink-file]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-symlink-file.svg
-[icon-octicon-file-text]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-text.svg
-[icon-octicon-file-zip]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-zip.svg
-[icon-octicon-file]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file.svg
-[icon-octicon-flame]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/flame.svg
-[icon-octicon-fold]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/fold.svg
-[icon-octicon-gear]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gear.svg
-[icon-octicon-gift]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gift.svg
-[icon-octicon-gist-secret]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gist-secret.svg
-[icon-octicon-gist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gist.svg
-[icon-octicon-git-branch]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-branch.svg
-[icon-octicon-git-commit]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-commit.svg
-[icon-octicon-git-compare]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-compare.svg
-[icon-octicon-git-merge]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-merge.svg
-[icon-octicon-git-pull-request]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-pull-request.svg
-[icon-octicon-globe]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/globe.svg
-[icon-octicon-grabber]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/grabber.svg
-[icon-octicon-graph]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/graph.svg
-[icon-octicon-heart]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/heart.svg
-[icon-octicon-history]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/history.svg
-[icon-octicon-home]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/home.svg
-[icon-octicon-horizontal-rule]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/horizontal-rule.svg
-[icon-octicon-hubot]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/hubot.svg
-[icon-octicon-inbox]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/inbox.svg
-[icon-octicon-info]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/info.svg
-[icon-octicon-issue-closed]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/issue-closed.svg
-[icon-octicon-issue-opened]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/issue-opened.svg
-[icon-octicon-issue-reopened]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/issue-reopened.svg
-[icon-octicon-italic]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/italic.svg
-[icon-octicon-jersey]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/jersey.svg
-[icon-octicon-key]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/key.svg
-[icon-octicon-keyboard]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/keyboard.svg
-[icon-octicon-law]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/law.svg
-[icon-octicon-light-bulb]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/light-bulb.svg
-[icon-octicon-link-external]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/link-external.svg
-[icon-octicon-link]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/link.svg
-[icon-octicon-list-ordered]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/list-ordered.svg
-[icon-octicon-list-unordered]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/list-unordered.svg
-[icon-octicon-location]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/location.svg
-[icon-octicon-lock]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/lock.svg
-[icon-octicon-logo-gist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/logo-gist.svg
-[icon-octicon-logo-github]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/logo-github.svg
-[icon-octicon-mail-read]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mail-read.svg
-[icon-octicon-mail-reply]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mail-reply.svg
-[icon-octicon-mail]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mail.svg
-[icon-octicon-mark-github]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mark-github.svg
-[icon-octicon-markdown]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/markdown.svg
-[icon-octicon-megaphone]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/megaphone.svg
-[icon-octicon-mention]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mention.svg
-[icon-octicon-milestone]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/milestone.svg
-[icon-octicon-mirror]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mirror.svg
-[icon-octicon-mortar-board]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mortar-board.svg
-[icon-octicon-mute]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mute.svg
-[icon-octicon-no-newline]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/no-newline.svg
-[icon-octicon-octoface]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/octoface.svg
-[icon-octicon-organization]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/organization.svg
-[icon-octicon-package]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/package.svg
-[icon-octicon-paintcan]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/paintcan.svg
-[icon-octicon-pencil]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/pencil.svg
-[icon-octicon-person]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/person.svg
-[icon-octicon-pin]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/pin.svg
-[icon-octicon-plug]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/plug.svg
-[icon-octicon-plus-small]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/plus-small.svg
-[icon-octicon-plus]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/plus.svg
-[icon-octicon-primitive-dot]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/primitive-dot.svg
-[icon-octicon-primitive-square]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/primitive-square.svg
-[icon-octicon-pulse]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/pulse.svg
-[icon-octicon-question]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/question.svg
-[icon-octicon-quote]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/quote.svg
-[icon-octicon-radio-tower]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/radio-tower.svg
-[icon-octicon-reply]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/reply.svg
-[icon-octicon-repo-clone]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-clone.svg
-[icon-octicon-repo-force-push]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-force-push.svg
-[icon-octicon-repo-forked]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-forked.svg
-[icon-octicon-repo-pull]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-pull.svg
-[icon-octicon-repo-push]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-push.svg
-[icon-octicon-repo]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo.svg
-[icon-octicon-rocket]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/rocket.svg
-[icon-octicon-rss]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/rss.svg
-[icon-octicon-ruby]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/ruby.svg
-[icon-octicon-search]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/search.svg
-[icon-octicon-server]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/server.svg
-[icon-octicon-settings]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/settings.svg
-[icon-octicon-shield]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/shield.svg
-[icon-octicon-sign-in]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/sign-in.svg
-[icon-octicon-sign-out]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/sign-out.svg
-[icon-octicon-smiley]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/smiley.svg
-[icon-octicon-squirrel]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/squirrel.svg
-[icon-octicon-star]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/star.svg
-[icon-octicon-stop]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/stop.svg
-[icon-octicon-sync]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/sync.svg
-[icon-octicon-tag]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/tag.svg
-[icon-octicon-tasklist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/tasklist.svg
-[icon-octicon-telescope]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/telescope.svg
-[icon-octicon-terminal]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/terminal.svg
-[icon-octicon-text-size]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/text-size.svg
-[icon-octicon-three-bars]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/three-bars.svg
-[icon-octicon-thumbsdown]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/thumbsdown.svg
-[icon-octicon-thumbsup]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/thumbsup.svg
-[icon-octicon-tools]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/tools.svg
-[icon-octicon-trashcan]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/trashcan.svg
-[icon-octicon-triangle-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-down.svg
-[icon-octicon-triangle-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-left.svg
-[icon-octicon-triangle-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-right.svg
-[icon-octicon-triangle-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-up.svg
-[icon-octicon-unfold]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/unfold.svg
-[icon-octicon-unmute]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/unmute.svg
-[icon-octicon-unverified]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/unverified.svg
-[icon-octicon-verified]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/verified.svg
-[icon-octicon-versions]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/versions.svg
-[icon-octicon-watch]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/watch.svg
-[icon-octicon-x]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/x.svg
+[octicon-alert]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/alert.svg
+[octicon-arrow-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-down.svg
+[octicon-arrow-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-left.svg
+[octicon-arrow-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-right.svg
+[octicon-arrow-small-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-down.svg
+[octicon-arrow-small-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-left.svg
+[octicon-arrow-small-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-right.svg
+[octicon-arrow-small-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-up.svg
+[octicon-arrow-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-up.svg
+[octicon-beaker]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/beaker.svg
+[octicon-bell]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bell.svg
+[octicon-bold]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bold.svg
+[octicon-book]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/book.svg
+[octicon-bookmark]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bookmark.svg
+[octicon-briefcase]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/briefcase.svg
+[octicon-broadcast]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/broadcast.svg
+[octicon-browser]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/browser.svg
+[octicon-bug]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bug.svg
+[octicon-calendar]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/calendar.svg
+[octicon-check]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/check.svg
+[octicon-checklist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/checklist.svg
+[octicon-chevron-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-down.svg
+[octicon-chevron-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-left.svg
+[octicon-chevron-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-right.svg
+[octicon-chevron-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-up.svg
+[octicon-circle-slash]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/circle-slash.svg
+[octicon-circuit-board]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/circuit-board.svg
+[octicon-clippy]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/clippy.svg
+[octicon-clock]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/clock.svg
+[octicon-cloud-download]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/cloud-download.svg
+[octicon-cloud-upload]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/cloud-upload.svg
+[octicon-code]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/code.svg
+[octicon-comment-discussion]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/comment-discussion.svg
+[octicon-comment]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/comment.svg
+[octicon-credit-card]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/credit-card.svg
+[octicon-dash]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/dash.svg
+[octicon-dashboard]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/dashboard.svg
+[octicon-database]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/database.svg
+[octicon-desktop-download]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/desktop-download.svg
+[octicon-device-camera-video]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-camera-video.svg
+[octicon-device-camera]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-camera.svg
+[octicon-device-desktop]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-desktop.svg
+[octicon-device-mobile]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-mobile.svg
+[octicon-diff-added]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-added.svg
+[octicon-diff-ignored]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-ignored.svg
+[octicon-diff-modified]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-modified.svg
+[octicon-diff-removed]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-removed.svg
+[octicon-diff-renamed]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-renamed.svg
+[octicon-diff]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff.svg
+[octicon-ellipses]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/ellipses.svg
+[octicon-ellipsis]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/ellipsis.svg
+[octicon-eye]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/eye.svg
+[octicon-file-binary]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-binary.svg
+[octicon-file-code]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-code.svg
+[octicon-file-directory]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-directory.svg
+[octicon-file-media]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-media.svg
+[octicon-file-pdf]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-pdf.svg
+[octicon-file-submodule]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-submodule.svg
+[octicon-file-symlink-directory]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-symlink-directory.svg
+[octicon-file-symlink-file]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-symlink-file.svg
+[octicon-file-text]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-text.svg
+[octicon-file-zip]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-zip.svg
+[octicon-file]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file.svg
+[octicon-flame]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/flame.svg
+[octicon-fold]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/fold.svg
+[octicon-gear]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gear.svg
+[octicon-gift]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gift.svg
+[octicon-gist-secret]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gist-secret.svg
+[octicon-gist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gist.svg
+[octicon-git-branch]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-branch.svg
+[octicon-git-commit]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-commit.svg
+[octicon-git-compare]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-compare.svg
+[octicon-git-merge]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-merge.svg
+[octicon-git-pull-request]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-pull-request.svg
+[octicon-globe]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/globe.svg
+[octicon-grabber]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/grabber.svg
+[octicon-graph]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/graph.svg
+[octicon-heart]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/heart.svg
+[octicon-history]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/history.svg
+[octicon-home]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/home.svg
+[octicon-horizontal-rule]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/horizontal-rule.svg
+[octicon-hubot]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/hubot.svg
+[octicon-inbox]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/inbox.svg
+[octicon-info]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/info.svg
+[octicon-issue-closed]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/issue-closed.svg
+[octicon-issue-opened]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/issue-opened.svg
+[octicon-issue-reopened]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/issue-reopened.svg
+[octicon-italic]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/italic.svg
+[octicon-jersey]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/jersey.svg
+[octicon-key]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/key.svg
+[octicon-keyboard]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/keyboard.svg
+[octicon-law]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/law.svg
+[octicon-light-bulb]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/light-bulb.svg
+[octicon-link-external]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/link-external.svg
+[octicon-link]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/link.svg
+[octicon-list-ordered]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/list-ordered.svg
+[octicon-list-unordered]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/list-unordered.svg
+[octicon-location]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/location.svg
+[octicon-lock]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/lock.svg
+[octicon-logo-gist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/logo-gist.svg
+[octicon-logo-github]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/logo-github.svg
+[octicon-mail-read]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mail-read.svg
+[octicon-mail-reply]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mail-reply.svg
+[octicon-mail]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mail.svg
+[octicon-mark-github]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mark-github.svg
+[octicon-markdown]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/markdown.svg
+[octicon-megaphone]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/megaphone.svg
+[octicon-mention]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mention.svg
+[octicon-milestone]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/milestone.svg
+[octicon-mirror]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mirror.svg
+[octicon-mortar-board]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mortar-board.svg
+[octicon-mute]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mute.svg
+[octicon-no-newline]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/no-newline.svg
+[octicon-octoface]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/octoface.svg
+[octicon-organization]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/organization.svg
+[octicon-package]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/package.svg
+[octicon-paintcan]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/paintcan.svg
+[octicon-pencil]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/pencil.svg
+[octicon-person]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/person.svg
+[octicon-pin]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/pin.svg
+[octicon-plug]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/plug.svg
+[octicon-plus-small]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/plus-small.svg
+[octicon-plus]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/plus.svg
+[octicon-primitive-dot]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/primitive-dot.svg
+[octicon-primitive-square]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/primitive-square.svg
+[octicon-pulse]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/pulse.svg
+[octicon-question]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/question.svg
+[octicon-quote]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/quote.svg
+[octicon-radio-tower]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/radio-tower.svg
+[octicon-reply]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/reply.svg
+[octicon-repo-clone]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-clone.svg
+[octicon-repo-force-push]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-force-push.svg
+[octicon-repo-forked]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-forked.svg
+[octicon-repo-pull]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-pull.svg
+[octicon-repo-push]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-push.svg
+[octicon-repo]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo.svg
+[octicon-rocket]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/rocket.svg
+[octicon-rss]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/rss.svg
+[octicon-ruby]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/ruby.svg
+[octicon-search]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/search.svg
+[octicon-server]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/server.svg
+[octicon-settings]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/settings.svg
+[octicon-shield]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/shield.svg
+[octicon-sign-in]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/sign-in.svg
+[octicon-sign-out]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/sign-out.svg
+[octicon-smiley]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/smiley.svg
+[octicon-squirrel]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/squirrel.svg
+[octicon-star]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/star.svg
+[octicon-stop]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/stop.svg
+[octicon-sync]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/sync.svg
+[octicon-tag]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/tag.svg
+[octicon-tasklist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/tasklist.svg
+[octicon-telescope]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/telescope.svg
+[octicon-terminal]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/terminal.svg
+[octicon-text-size]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/text-size.svg
+[octicon-three-bars]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/three-bars.svg
+[octicon-thumbsdown]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/thumbsdown.svg
+[octicon-thumbsup]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/thumbsup.svg
+[octicon-tools]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/tools.svg
+[octicon-trashcan]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/trashcan.svg
+[octicon-triangle-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-down.svg
+[octicon-triangle-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-left.svg
+[octicon-triangle-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-right.svg
+[octicon-triangle-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-up.svg
+[octicon-unfold]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/unfold.svg
+[octicon-unmute]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/unmute.svg
+[octicon-unverified]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/unverified.svg
+[octicon-verified]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/verified.svg
+[octicon-versions]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/versions.svg
+[octicon-watch]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/watch.svg
+[octicon-x]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/x.svg
 ```
 
 <!-- ⛔️ LINK REFERENCES(Begin) ⛔️  -->
 
-[icon-octicon-alert]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/alert.svg
-[icon-octicon-arrow-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-down.svg
-[icon-octicon-arrow-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-left.svg
-[icon-octicon-arrow-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-right.svg
-[icon-octicon-arrow-small-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-down.svg
-[icon-octicon-arrow-small-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-left.svg
-[icon-octicon-arrow-small-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-right.svg
-[icon-octicon-arrow-small-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-up.svg
-[icon-octicon-arrow-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-up.svg
-[icon-octicon-beaker]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/beaker.svg
-[icon-octicon-bell]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bell.svg
-[icon-octicon-bold]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bold.svg
-[icon-octicon-book]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/book.svg
-[icon-octicon-bookmark]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bookmark.svg
-[icon-octicon-briefcase]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/briefcase.svg
-[icon-octicon-broadcast]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/broadcast.svg
-[icon-octicon-browser]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/browser.svg
-[icon-octicon-bug]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bug.svg
-[icon-octicon-calendar]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/calendar.svg
-[icon-octicon-check]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/check.svg
-[icon-octicon-checklist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/checklist.svg
-[icon-octicon-chevron-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-down.svg
-[icon-octicon-chevron-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-left.svg
-[icon-octicon-chevron-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-right.svg
-[icon-octicon-chevron-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-up.svg
-[icon-octicon-circle-slash]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/circle-slash.svg
-[icon-octicon-circuit-board]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/circuit-board.svg
-[icon-octicon-clippy]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/clippy.svg
-[icon-octicon-clock]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/clock.svg
-[icon-octicon-cloud-download]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/cloud-download.svg
-[icon-octicon-cloud-upload]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/cloud-upload.svg
-[icon-octicon-code]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/code.svg
-[icon-octicon-comment-discussion]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/comment-discussion.svg
-[icon-octicon-comment]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/comment.svg
-[icon-octicon-credit-card]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/credit-card.svg
-[icon-octicon-dash]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/dash.svg
-[icon-octicon-dashboard]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/dashboard.svg
-[icon-octicon-database]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/database.svg
-[icon-octicon-desktop-download]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/desktop-download.svg
-[icon-octicon-device-camera-video]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-camera-video.svg
-[icon-octicon-device-camera]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-camera.svg
-[icon-octicon-device-desktop]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-desktop.svg
-[icon-octicon-device-mobile]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-mobile.svg
-[icon-octicon-diff-added]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-added.svg
-[icon-octicon-diff-ignored]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-ignored.svg
-[icon-octicon-diff-modified]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-modified.svg
-[icon-octicon-diff-removed]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-removed.svg
-[icon-octicon-diff-renamed]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-renamed.svg
-[icon-octicon-diff]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff.svg
-[icon-octicon-ellipses]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/ellipses.svg
-[icon-octicon-ellipsis]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/ellipsis.svg
-[icon-octicon-eye]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/eye.svg
-[icon-octicon-file-binary]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-binary.svg
-[icon-octicon-file-code]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-code.svg
-[icon-octicon-file-directory]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-directory.svg
-[icon-octicon-file-media]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-media.svg
-[icon-octicon-file-pdf]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-pdf.svg
-[icon-octicon-file-submodule]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-submodule.svg
-[icon-octicon-file-symlink-directory]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-symlink-directory.svg
-[icon-octicon-file-symlink-file]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-symlink-file.svg
-[icon-octicon-file-text]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-text.svg
-[icon-octicon-file-zip]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-zip.svg
-[icon-octicon-file]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file.svg
-[icon-octicon-flame]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/flame.svg
-[icon-octicon-fold]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/fold.svg
-[icon-octicon-gear]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gear.svg
-[icon-octicon-gift]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gift.svg
-[icon-octicon-gist-secret]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gist-secret.svg
-[icon-octicon-gist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gist.svg
-[icon-octicon-git-branch]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-branch.svg
-[icon-octicon-git-commit]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-commit.svg
-[icon-octicon-git-compare]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-compare.svg
-[icon-octicon-git-merge]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-merge.svg
-[icon-octicon-git-pull-request]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-pull-request.svg
-[icon-octicon-globe]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/globe.svg
-[icon-octicon-grabber]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/grabber.svg
-[icon-octicon-graph]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/graph.svg
-[icon-octicon-heart]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/heart.svg
-[icon-octicon-history]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/history.svg
-[icon-octicon-home]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/home.svg
-[icon-octicon-horizontal-rule]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/horizontal-rule.svg
-[icon-octicon-hubot]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/hubot.svg
-[icon-octicon-inbox]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/inbox.svg
-[icon-octicon-info]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/info.svg
-[icon-octicon-issue-closed]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/issue-closed.svg
-[icon-octicon-issue-opened]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/issue-opened.svg
-[icon-octicon-issue-reopened]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/issue-reopened.svg
-[icon-octicon-italic]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/italic.svg
-[icon-octicon-jersey]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/jersey.svg
-[icon-octicon-key]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/key.svg
-[icon-octicon-keyboard]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/keyboard.svg
-[icon-octicon-law]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/law.svg
-[icon-octicon-light-bulb]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/light-bulb.svg
-[icon-octicon-link-external]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/link-external.svg
-[icon-octicon-link]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/link.svg
-[icon-octicon-list-ordered]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/list-ordered.svg
-[icon-octicon-list-unordered]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/list-unordered.svg
-[icon-octicon-location]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/location.svg
-[icon-octicon-lock]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/lock.svg
-[icon-octicon-logo-gist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/logo-gist.svg
-[icon-octicon-logo-github]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/logo-github.svg
-[icon-octicon-mail-read]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mail-read.svg
-[icon-octicon-mail-reply]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mail-reply.svg
-[icon-octicon-mail]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mail.svg
-[icon-octicon-mark-github]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mark-github.svg
-[icon-octicon-markdown]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/markdown.svg
-[icon-octicon-megaphone]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/megaphone.svg
-[icon-octicon-mention]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mention.svg
-[icon-octicon-milestone]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/milestone.svg
-[icon-octicon-mirror]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mirror.svg
-[icon-octicon-mortar-board]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mortar-board.svg
-[icon-octicon-mute]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mute.svg
-[icon-octicon-no-newline]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/no-newline.svg
-[icon-octicon-octoface]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/octoface.svg
-[icon-octicon-organization]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/organization.svg
-[icon-octicon-package]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/package.svg
-[icon-octicon-paintcan]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/paintcan.svg
-[icon-octicon-pencil]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/pencil.svg
-[icon-octicon-person]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/person.svg
-[icon-octicon-pin]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/pin.svg
-[icon-octicon-plug]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/plug.svg
-[icon-octicon-plus-small]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/plus-small.svg
-[icon-octicon-plus]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/plus.svg
-[icon-octicon-primitive-dot]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/primitive-dot.svg
-[icon-octicon-primitive-square]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/primitive-square.svg
-[icon-octicon-pulse]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/pulse.svg
-[icon-octicon-question]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/question.svg
-[icon-octicon-quote]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/quote.svg
-[icon-octicon-radio-tower]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/radio-tower.svg
-[icon-octicon-reply]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/reply.svg
-[icon-octicon-repo-clone]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-clone.svg
-[icon-octicon-repo-force-push]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-force-push.svg
-[icon-octicon-repo-forked]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-forked.svg
-[icon-octicon-repo-pull]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-pull.svg
-[icon-octicon-repo-push]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-push.svg
-[icon-octicon-repo]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo.svg
-[icon-octicon-rocket]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/rocket.svg
-[icon-octicon-rss]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/rss.svg
-[icon-octicon-ruby]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/ruby.svg
-[icon-octicon-search]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/search.svg
-[icon-octicon-server]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/server.svg
-[icon-octicon-settings]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/settings.svg
-[icon-octicon-shield]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/shield.svg
-[icon-octicon-sign-in]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/sign-in.svg
-[icon-octicon-sign-out]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/sign-out.svg
-[icon-octicon-smiley]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/smiley.svg
-[icon-octicon-squirrel]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/squirrel.svg
-[icon-octicon-star]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/star.svg
-[icon-octicon-stop]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/stop.svg
-[icon-octicon-sync]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/sync.svg
-[icon-octicon-tag]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/tag.svg
-[icon-octicon-tasklist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/tasklist.svg
-[icon-octicon-telescope]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/telescope.svg
-[icon-octicon-terminal]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/terminal.svg
-[icon-octicon-text-size]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/text-size.svg
-[icon-octicon-three-bars]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/three-bars.svg
-[icon-octicon-thumbsdown]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/thumbsdown.svg
-[icon-octicon-thumbsup]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/thumbsup.svg
-[icon-octicon-tools]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/tools.svg
-[icon-octicon-trashcan]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/trashcan.svg
-[icon-octicon-triangle-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-down.svg
-[icon-octicon-triangle-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-left.svg
-[icon-octicon-triangle-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-right.svg
-[icon-octicon-triangle-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-up.svg
-[icon-octicon-unfold]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/unfold.svg
-[icon-octicon-unmute]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/unmute.svg
-[icon-octicon-unverified]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/unverified.svg
-[icon-octicon-verified]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/verified.svg
-[icon-octicon-versions]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/versions.svg
-[icon-octicon-watch]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/watch.svg
-[icon-octicon-x]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/x.svg
+[octicon-alert]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/alert.svg
+[octicon-arrow-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-down.svg
+[octicon-arrow-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-left.svg
+[octicon-arrow-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-right.svg
+[octicon-arrow-small-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-down.svg
+[octicon-arrow-small-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-left.svg
+[octicon-arrow-small-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-right.svg
+[octicon-arrow-small-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-up.svg
+[octicon-arrow-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-up.svg
+[octicon-beaker]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/beaker.svg
+[octicon-bell]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bell.svg
+[octicon-bold]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bold.svg
+[octicon-book]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/book.svg
+[octicon-bookmark]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bookmark.svg
+[octicon-briefcase]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/briefcase.svg
+[octicon-broadcast]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/broadcast.svg
+[octicon-browser]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/browser.svg
+[octicon-bug]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bug.svg
+[octicon-calendar]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/calendar.svg
+[octicon-check]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/check.svg
+[octicon-checklist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/checklist.svg
+[octicon-chevron-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-down.svg
+[octicon-chevron-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-left.svg
+[octicon-chevron-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-right.svg
+[octicon-chevron-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-up.svg
+[octicon-circle-slash]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/circle-slash.svg
+[octicon-circuit-board]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/circuit-board.svg
+[octicon-clippy]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/clippy.svg
+[octicon-clock]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/clock.svg
+[octicon-cloud-download]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/cloud-download.svg
+[octicon-cloud-upload]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/cloud-upload.svg
+[octicon-code]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/code.svg
+[octicon-comment-discussion]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/comment-discussion.svg
+[octicon-comment]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/comment.svg
+[octicon-credit-card]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/credit-card.svg
+[octicon-dash]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/dash.svg
+[octicon-dashboard]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/dashboard.svg
+[octicon-database]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/database.svg
+[octicon-desktop-download]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/desktop-download.svg
+[octicon-device-camera-video]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-camera-video.svg
+[octicon-device-camera]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-camera.svg
+[octicon-device-desktop]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-desktop.svg
+[octicon-device-mobile]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-mobile.svg
+[octicon-diff-added]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-added.svg
+[octicon-diff-ignored]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-ignored.svg
+[octicon-diff-modified]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-modified.svg
+[octicon-diff-removed]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-removed.svg
+[octicon-diff-renamed]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-renamed.svg
+[octicon-diff]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff.svg
+[octicon-ellipses]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/ellipses.svg
+[octicon-ellipsis]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/ellipsis.svg
+[octicon-eye]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/eye.svg
+[octicon-file-binary]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-binary.svg
+[octicon-file-code]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-code.svg
+[octicon-file-directory]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-directory.svg
+[octicon-file-media]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-media.svg
+[octicon-file-pdf]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-pdf.svg
+[octicon-file-submodule]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-submodule.svg
+[octicon-file-symlink-directory]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-symlink-directory.svg
+[octicon-file-symlink-file]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-symlink-file.svg
+[octicon-file-text]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-text.svg
+[octicon-file-zip]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-zip.svg
+[octicon-file]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file.svg
+[octicon-flame]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/flame.svg
+[octicon-fold]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/fold.svg
+[octicon-gear]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gear.svg
+[octicon-gift]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gift.svg
+[octicon-gist-secret]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gist-secret.svg
+[octicon-gist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gist.svg
+[octicon-git-branch]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-branch.svg
+[octicon-git-commit]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-commit.svg
+[octicon-git-compare]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-compare.svg
+[octicon-git-merge]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-merge.svg
+[octicon-git-pull-request]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-pull-request.svg
+[octicon-globe]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/globe.svg
+[octicon-grabber]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/grabber.svg
+[octicon-graph]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/graph.svg
+[octicon-heart]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/heart.svg
+[octicon-history]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/history.svg
+[octicon-home]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/home.svg
+[octicon-horizontal-rule]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/horizontal-rule.svg
+[octicon-hubot]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/hubot.svg
+[octicon-inbox]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/inbox.svg
+[octicon-info]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/info.svg
+[octicon-issue-closed]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/issue-closed.svg
+[octicon-issue-opened]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/issue-opened.svg
+[octicon-issue-reopened]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/issue-reopened.svg
+[octicon-italic]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/italic.svg
+[octicon-jersey]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/jersey.svg
+[octicon-key]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/key.svg
+[octicon-keyboard]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/keyboard.svg
+[octicon-law]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/law.svg
+[octicon-light-bulb]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/light-bulb.svg
+[octicon-link-external]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/link-external.svg
+[octicon-link]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/link.svg
+[octicon-list-ordered]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/list-ordered.svg
+[octicon-list-unordered]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/list-unordered.svg
+[octicon-location]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/location.svg
+[octicon-lock]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/lock.svg
+[octicon-logo-gist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/logo-gist.svg
+[octicon-logo-github]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/logo-github.svg
+[octicon-mail-read]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mail-read.svg
+[octicon-mail-reply]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mail-reply.svg
+[octicon-mail]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mail.svg
+[octicon-mark-github]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mark-github.svg
+[octicon-markdown]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/markdown.svg
+[octicon-megaphone]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/megaphone.svg
+[octicon-mention]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mention.svg
+[octicon-milestone]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/milestone.svg
+[octicon-mirror]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mirror.svg
+[octicon-mortar-board]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mortar-board.svg
+[octicon-mute]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mute.svg
+[octicon-no-newline]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/no-newline.svg
+[octicon-octoface]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/octoface.svg
+[octicon-organization]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/organization.svg
+[octicon-package]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/package.svg
+[octicon-paintcan]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/paintcan.svg
+[octicon-pencil]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/pencil.svg
+[octicon-person]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/person.svg
+[octicon-pin]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/pin.svg
+[octicon-plug]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/plug.svg
+[octicon-plus-small]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/plus-small.svg
+[octicon-plus]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/plus.svg
+[octicon-primitive-dot]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/primitive-dot.svg
+[octicon-primitive-square]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/primitive-square.svg
+[octicon-pulse]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/pulse.svg
+[octicon-question]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/question.svg
+[octicon-quote]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/quote.svg
+[octicon-radio-tower]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/radio-tower.svg
+[octicon-reply]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/reply.svg
+[octicon-repo-clone]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-clone.svg
+[octicon-repo-force-push]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-force-push.svg
+[octicon-repo-forked]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-forked.svg
+[octicon-repo-pull]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-pull.svg
+[octicon-repo-push]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-push.svg
+[octicon-repo]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo.svg
+[octicon-rocket]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/rocket.svg
+[octicon-rss]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/rss.svg
+[octicon-ruby]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/ruby.svg
+[octicon-search]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/search.svg
+[octicon-server]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/server.svg
+[octicon-settings]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/settings.svg
+[octicon-shield]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/shield.svg
+[octicon-sign-in]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/sign-in.svg
+[octicon-sign-out]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/sign-out.svg
+[octicon-smiley]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/smiley.svg
+[octicon-squirrel]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/squirrel.svg
+[octicon-star]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/star.svg
+[octicon-stop]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/stop.svg
+[octicon-sync]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/sync.svg
+[octicon-tag]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/tag.svg
+[octicon-tasklist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/tasklist.svg
+[octicon-telescope]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/telescope.svg
+[octicon-terminal]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/terminal.svg
+[octicon-text-size]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/text-size.svg
+[octicon-three-bars]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/three-bars.svg
+[octicon-thumbsdown]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/thumbsdown.svg
+[octicon-thumbsup]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/thumbsup.svg
+[octicon-tools]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/tools.svg
+[octicon-trashcan]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/trashcan.svg
+[octicon-triangle-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-down.svg
+[octicon-triangle-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-left.svg
+[octicon-triangle-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-right.svg
+[octicon-triangle-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-up.svg
+[octicon-unfold]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/unfold.svg
+[octicon-unmute]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/unmute.svg
+[octicon-unverified]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/unverified.svg
+[octicon-verified]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/verified.svg
+[octicon-versions]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/versions.svg
+[octicon-watch]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/watch.svg
+[octicon-x]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/x.svg
 
 [toc]: #table-of-contents
 
