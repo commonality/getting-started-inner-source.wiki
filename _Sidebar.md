@@ -7,6 +7,10 @@
 1. <a href="Git-tips">Git tips</a>
 1. [Git notes](Git-notes)
 
+### [Repo status badges](Repo-status-badges)
+
+> ![verified][octicon-verified] Openly declare the health of your _product_, _project_, _community_, and _source code_ with these essential badges. (GitHub SaaS only.)
+
 ### UX Cheat-sheets
 
 > ![Info][icon-octicon-info] Icons, images, gists, code snippets, etc.
