@@ -11,6 +11,9 @@
 
 > ![verified][octicon-verified] Openly declare the health of your _product_, _project_, _community_, and _source code_ with these essential badges. (GitHub SaaS only.)
 
+1. [Badges by category](Badges-by-category):  even more badges, arranged for your pleasure.
+1. [Repo status badges 🌟 ](Repo-status-badges): a recommended suite of badges for your <samp>README</samp>, <samp>Project Dashboard</samp>, <samp>PULL_REQUEST_TEMPLATE</samp> (or <samp>merge_request_template</samp>), <samp>CONTRIBUTING</samp> guidelines, as well as the status checks behind them.
+
 ### UX Cheat-sheets
 
 > ![Info][octicon-info] Icons, images, gists, code snippets, etc.
@@ -19,7 +22,6 @@
 1. [**Octicon** cheatsheet](Octicon-cheatsheet)
    - [CDN ![External link][octicon-link-external]](https://cdnjs.com/libraries/octicons "External link")&nbsp;&nbsp; 
    - [SVG grid ![External link][octicon-link-external]](https://octicons.github.com/ "External link")
-1. [**Project status** badges](Project-status-badges)
 1. [**TechRadar** labels](TechRadar-labels)
 
 ---
