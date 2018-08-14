@@ -5,7 +5,7 @@
 * _[**2018 Developer Skills Report** ![external][octicon-link-external]](https://research.hackerrank.com/developer-skills/2018/) by HackerRank._ 
   <br><sub>(2018). _Research.hackerrank.com._ Retrieved 14 August 2018, from <https://research.hackerrank.com/developer-skills/2018/></sub>
 
-   > <img align="left" hspace="8" vspace="6" alt="quote" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.0.0/svg/quote.svg" height="30" width="30"> Insights based on 39,441 developers.
+   > <img align="left" hspace="8" vspace="6" alt="quote" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.0.0/svg/quote.svg" height="30" width="30"> What is the state of developer skills today? How can developers best keep their skills current? What are the most in-demand skills? Find out in the HackerRank’s 2018 Developer Skills Report. Insights are based on more than 39,000 developers.
 
 <br>
 
