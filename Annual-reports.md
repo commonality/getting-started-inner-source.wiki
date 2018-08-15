@@ -14,6 +14,13 @@
 
    > <img align="left" hspace="8" vspace="6" alt="quote" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.0.0/svg/quote.svg" height="30" width="30"> Software professionals collectively recognize the value of working in highly collaborative environments, and have experienced the benefits of doing so. While developers and managers are culturally aligned, workflow and tooling roadblocks delay delivery, preventing teams from reaching their maximum potential.
 
+<br>
+
+* _[**Stack Overflow Developer Survey 2018** ![external][octicon-link-external]](https://insights.stackoverflow.com/survey/2018/#methodology)_.
+  <br><sub>(2018). _Stack Overflow_. Retrieved 15 August 2018, from <https://insights.stackoverflow.com/survey/2018/#methodology></sub>
+
+   > <img align="left" hspace="8" vspace="6" alt="quote" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.0.0/svg/quote.svg" height="30" width="30"> This year, over 100,000 developers told us how they learn, build their careers, which tools they’re using, and what they want in a job.
+
 <!-- ⛔️ Octicon img references ⛔️  -->
 
 [octicon-alert]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/alert.svg
