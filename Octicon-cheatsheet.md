@@ -1,4 +1,5 @@
-> <img alt="Checklist" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/checklist.svg" height="50" width="50" align="bottom"> A cheat-sheet for `image/svg+xml` [GitHub Octicons ![External link][octicon-link-external]](https://octicons.github.com/).
+> <img alt="Checklist"
+>    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/checklist.svg" height="50" width="50" align="bottom"> A cheat-sheet for `image/svg+xml` [GitHub Octicons _<sup>(v8.1.3)</sup>_ ![External link][octicon-link-external]](https://octicons.github.com/).
 
 ## Table of contents
 
@@ -182,3775 +183,4289 @@
 
    _Image:_
 
-   > <img alt="alert" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/alert.svg" width="30">
+   > <img alt="alert" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/alert.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![alert][octicon-alert]
+   > [octicon-alert]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/alert.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="alert" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/alert.svg">
+   > <img alt="alert" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/alert.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### arrow-down
 
    _Image:_
 
-   > <img alt="arrow-down" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-down.svg" width="30">
+   > <img alt="arrow-down" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-down.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![arrow-down][octicon-arrow-down]
+   > [octicon-arrow-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-down.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="arrow-down" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-down.svg">
+   > <img alt="arrow-down" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-down.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### arrow-left
 
    _Image:_
 
-   > <img alt="arrow-left" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-left.svg" width="30">
+   > <img alt="arrow-left" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-left.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![arrow-left][octicon-arrow-left]
+   > [octicon-arrow-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-left.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="arrow-left" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-left.svg">
+   > <img alt="arrow-left" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-left.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### arrow-right
 
    _Image:_
 
-   > <img alt="arrow-right" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-right.svg" width="30">
+   > <img alt="arrow-right" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-right.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![arrow-right][octicon-arrow-right]
+   > [octicon-arrow-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-right.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="arrow-right" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-right.svg">
+   > <img alt="arrow-right" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-right.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### arrow-small-down
 
    _Image:_
 
-   > <img alt="arrow-small-down" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-down.svg" width="30">
+   > <img alt="arrow-small-down" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-small-down.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![arrow-small-down][octicon-arrow-small-down]
+   > [octicon-arrow-small-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-small-down.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="arrow-small-down" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-down.svg">
+   > <img alt="arrow-small-down" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-small-down.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### arrow-small-left
 
    _Image:_
 
-   > <img alt="arrow-small-left" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-left.svg" width="30">
+   > <img alt="arrow-small-left" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-small-left.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![arrow-small-left][octicon-arrow-small-left]
+   > [octicon-arrow-small-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-small-left.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="arrow-small-left" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-left.svg">
+   > <img alt="arrow-small-left" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-small-left.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### arrow-small-right
 
    _Image:_
 
-   > <img alt="arrow-small-right" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-right.svg" width="30">
+   > <img alt="arrow-small-right" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-small-right.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![arrow-small-right][octicon-arrow-small-right]
+   > [octicon-arrow-small-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-small-right.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="arrow-small-right" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-right.svg">
+   > <img alt="arrow-small-right" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-small-right.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### arrow-small-up
 
    _Image:_
 
-   > <img alt="arrow-small-up" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-up.svg" width="30">
+   > <img alt="arrow-small-up" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-small-up.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![arrow-small-up][octicon-arrow-small-up]
+   > [octicon-arrow-small-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-small-up.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="arrow-small-up" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-up.svg">
+   > <img alt="arrow-small-up" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-small-up.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### arrow-up
 
    _Image:_
 
-   > <img alt="arrow-up" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-up.svg" width="30">
+   > <img alt="arrow-up" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-up.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![arrow-up][octicon-arrow-up]
+   > [octicon-arrow-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-up.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="arrow-up" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-up.svg">
+   > <img alt="arrow-up" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-up.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### beaker
 
    _Image:_
 
-   > <img alt="beaker" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/beaker.svg" width="30">
+   > <img alt="beaker" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/beaker.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![beaker][octicon-beaker]
+   > [octicon-beaker]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/beaker.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="beaker" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/beaker.svg">
+   > <img alt="beaker" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/beaker.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### bell
 
    _Image:_
 
-   > <img alt="bell" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bell.svg" width="30">
+   > <img alt="bell" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/bell.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![bell][octicon-bell]
+   > [octicon-bell]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/bell.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="bell" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bell.svg">
+   > <img alt="bell" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/bell.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### bold
 
    _Image:_
 
-   > <img alt="bold" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bold.svg" width="30">
+   > <img alt="bold" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/bold.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![bold][octicon-bold]
+   > [octicon-bold]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/bold.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="bold" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bold.svg">
+   > <img alt="bold" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/bold.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### book
 
    _Image:_
 
-   > <img alt="book" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/book.svg" width="30">
+   > <img alt="book" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/book.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![book][octicon-book]
+   > [octicon-book]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/book.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="book" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/book.svg">
+   > <img alt="book" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/book.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### bookmark
 
    _Image:_
 
-   > <img alt="bookmark" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bookmark.svg" width="30">
+   > <img alt="bookmark" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/bookmark.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![bookmark][octicon-bookmark]
+   > [octicon-bookmark]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/bookmark.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="bookmark" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bookmark.svg">
+   > <img alt="bookmark" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/bookmark.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### briefcase
 
    _Image:_
 
-   > <img alt="briefcase" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/briefcase.svg" width="30">
+   > <img alt="briefcase" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/briefcase.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![briefcase][octicon-briefcase]
+   > [octicon-briefcase]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/briefcase.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="briefcase" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/briefcase.svg">
+   > <img alt="briefcase" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/briefcase.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### broadcast
 
    _Image:_
 
-   > <img alt="broadcast" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/broadcast.svg" width="30">
+   > <img alt="broadcast" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/broadcast.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![broadcast][octicon-broadcast]
+   > [octicon-broadcast]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/broadcast.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="broadcast" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/broadcast.svg">
+   > <img alt="broadcast" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/broadcast.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### browser
 
    _Image:_
 
-   > <img alt="browser" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/browser.svg" width="30">
+   > <img alt="browser" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/browser.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![browser][octicon-browser]
+   > [octicon-browser]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/browser.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="browser" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/browser.svg">
+   > <img alt="browser" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/browser.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### bug
 
    _Image:_
 
-   > <img alt="bug" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bug.svg" width="30">
+   > <img alt="bug" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/bug.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![bug][octicon-bug]
+   > [octicon-bug]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/bug.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="bug" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bug.svg">
+   > <img alt="bug" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/bug.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### calendar
 
    _Image:_
 
-   > <img alt="calendar" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/calendar.svg" width="30">
+   > <img alt="calendar" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/calendar.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![calendar][octicon-calendar]
+   > [octicon-calendar]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/calendar.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="calendar" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/calendar.svg">
+   > <img alt="calendar" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/calendar.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### check
 
    _Image:_
 
-   > <img alt="check" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/check.svg" width="30">
+   > <img alt="check" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/check.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![check][octicon-check]
+   > [octicon-check]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/check.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="check" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/check.svg">
+   > <img alt="check" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/check.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### checklist
 
    _Image:_
 
-   > <img alt="checklist" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/checklist.svg" width="30">
+   > <img alt="checklist" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/checklist.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![checklist][octicon-checklist]
+   > [octicon-checklist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/checklist.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="checklist" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/checklist.svg">
+   > <img alt="checklist" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/checklist.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### chevron-down
 
    _Image:_
 
-   > <img alt="chevron-down" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-down.svg" width="30">
+   > <img alt="chevron-down" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/chevron-down.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![chevron-down][octicon-chevron-down]
+   > [octicon-chevron-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/chevron-down.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="chevron-down" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-down.svg">
+   > <img alt="chevron-down" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/chevron-down.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### chevron-left
 
    _Image:_
 
-   > <img alt="chevron-left" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-left.svg" width="30">
+   > <img alt="chevron-left" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/chevron-left.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![chevron-left][octicon-chevron-left]
+   > [octicon-chevron-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/chevron-left.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="chevron-left" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-left.svg">
+   > <img alt="chevron-left" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/chevron-left.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### chevron-right
 
    _Image:_
 
-   > <img alt="chevron-right" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-right.svg" width="30">
+   > <img alt="chevron-right" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/chevron-right.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![chevron-right][octicon-chevron-right]
+   > [octicon-chevron-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/chevron-right.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="chevron-right" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-right.svg">
+   > <img alt="chevron-right" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/chevron-right.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### chevron-up
 
    _Image:_
 
-   > <img alt="chevron-up" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-up.svg" width="30">
+   > <img alt="chevron-up" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/chevron-up.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![chevron-up][octicon-chevron-up]
+   > [octicon-chevron-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/chevron-up.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="chevron-up" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-up.svg">
+   > <img alt="chevron-up" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/chevron-up.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### circle-slash
 
    _Image:_
 
-   > <img alt="circle-slash" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/circle-slash.svg" width="30">
+   > <img alt="circle-slash" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/circle-slash.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![circle-slash][octicon-circle-slash]
+   > [octicon-circle-slash]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/circle-slash.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="circle-slash" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/circle-slash.svg">
+   > <img alt="circle-slash" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/circle-slash.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### circuit-board
 
    _Image:_
 
-   > <img alt="circuit-board" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/circuit-board.svg" width="30">
+   > <img alt="circuit-board" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/circuit-board.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![circuit-board][octicon-circuit-board]
+   > [octicon-circuit-board]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/circuit-board.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="circuit-board" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/circuit-board.svg">
+   > <img alt="circuit-board" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/circuit-board.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### clippy
 
    _Image:_
 
-   > <img alt="clippy" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/clippy.svg" width="30">
+   > <img alt="clippy" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/clippy.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![clippy][octicon-clippy]
+   > [octicon-clippy]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/clippy.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="clippy" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/clippy.svg">
+   > <img alt="clippy" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/clippy.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### clock
 
    _Image:_
 
-   > <img alt="clock" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/clock.svg" width="30">
+   > <img alt="clock" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/clock.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![clock][octicon-clock]
+   > [octicon-clock]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/clock.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="clock" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/clock.svg">
+   > <img alt="clock" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/clock.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### cloud-download
 
    _Image:_
 
-   > <img alt="cloud-download" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/cloud-download.svg" width="30">
+   > <img alt="cloud-download" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/cloud-download.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![cloud-download][octicon-cloud-download]
+   > [octicon-cloud-download]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/cloud-download.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="cloud-download" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/cloud-download.svg">
+   > <img alt="cloud-download" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/cloud-download.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### cloud-upload
 
    _Image:_
 
-   > <img alt="cloud-upload" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/cloud-upload.svg" width="30">
+   > <img alt="cloud-upload" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/cloud-upload.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![cloud-upload][octicon-cloud-upload]
+   > [octicon-cloud-upload]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/cloud-upload.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="cloud-upload" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/cloud-upload.svg">
+   > <img alt="cloud-upload" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/cloud-upload.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### code
 
    _Image:_
 
-   > <img alt="code" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/code.svg" width="30">
+   > <img alt="code" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/code.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![code][octicon-code]
+   > [octicon-code]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/code.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="code" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/code.svg">
+   > <img alt="code" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/code.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### comment-discussion
 
    _Image:_
 
-   > <img alt="comment-discussion" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/comment-discussion.svg" width="30">
+   > <img alt="comment-discussion" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/comment-discussion.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![comment-discussion][octicon-comment-discussion]
+   > [octicon-comment-discussion]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/comment-discussion.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="comment-discussion" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/comment-discussion.svg">
+   > <img alt="comment-discussion" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/comment-discussion.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### comment
 
    _Image:_
 
-   > <img alt="comment" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/comment.svg" width="30">
+   > <img alt="comment" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/comment.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![comment][octicon-comment]
+   > [octicon-comment]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/comment.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="comment" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/comment.svg">
+   > <img alt="comment" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/comment.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### credit-card
 
    _Image:_
 
-   > <img alt="credit-card" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/credit-card.svg" width="30">
+   > <img alt="credit-card" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/credit-card.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![credit-card][octicon-credit-card]
+   > [octicon-credit-card]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/credit-card.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="credit-card" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/credit-card.svg">
+   > <img alt="credit-card" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/credit-card.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### dash
 
    _Image:_
 
-   > <img alt="dash" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/dash.svg" width="30">
+   > <img alt="dash" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/dash.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![dash][octicon-dash]
+   > [octicon-dash]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/dash.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="dash" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/dash.svg">
+   > <img alt="dash" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/dash.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### dashboard
 
    _Image:_
 
-   > <img alt="dashboard" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/dashboard.svg" width="30">
+   > <img alt="dashboard" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/dashboard.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![dashboard][octicon-dashboard]
+   > [octicon-dashboard]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/dashboard.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="dashboard" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/dashboard.svg">
+   > <img alt="dashboard" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/dashboard.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### database
 
    _Image:_
 
-   > <img alt="database" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/database.svg" width="30">
+   > <img alt="database" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/database.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![database][octicon-database]
+   > [octicon-database]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/database.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="database" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/database.svg">
+   > <img alt="database" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/database.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### desktop-download
 
    _Image:_
 
-   > <img alt="desktop-download" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/desktop-download.svg" width="30">
+   > <img alt="desktop-download" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/desktop-download.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![desktop-download][octicon-desktop-download]
+   > [octicon-desktop-download]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/desktop-download.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="desktop-download" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/desktop-download.svg">
+   > <img alt="desktop-download" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/desktop-download.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### device-camera-video
 
    _Image:_
 
-   > <img alt="device-camera-video" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-camera-video.svg" width="30">
+   > <img alt="device-camera-video" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/device-camera-video.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![device-camera-video][octicon-device-camera-video]
+   > [octicon-device-camera-video]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/device-camera-video.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="device-camera-video" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-camera-video.svg">
+   > <img alt="device-camera-video" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/device-camera-video.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### device-camera
 
    _Image:_
 
-   > <img alt="device-camera" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-camera.svg" width="30">
+   > <img alt="device-camera" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/device-camera.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![device-camera][octicon-device-camera]
+   > [octicon-device-camera]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/device-camera.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="device-camera" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-camera.svg">
+   > <img alt="device-camera" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/device-camera.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### device-desktop
 
    _Image:_
 
-   > <img alt="device-desktop" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-desktop.svg" width="30">
+   > <img alt="device-desktop" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/device-desktop.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![device-desktop][octicon-device-desktop]
+   > [octicon-device-desktop]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/device-desktop.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="device-desktop" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-desktop.svg">
+   > <img alt="device-desktop" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/device-desktop.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### device-mobile
 
    _Image:_
 
-   > <img alt="device-mobile" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-mobile.svg" width="30">
+   > <img alt="device-mobile" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/device-mobile.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![device-mobile][octicon-device-mobile]
+   > [octicon-device-mobile]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/device-mobile.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="device-mobile" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-mobile.svg">
+   > <img alt="device-mobile" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/device-mobile.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### diff-added
 
    _Image:_
 
-   > <img alt="diff-added" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-added.svg" width="30">
+   > <img alt="diff-added" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/diff-added.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![diff-added][octicon-diff-added]
+   > [octicon-diff-added]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/diff-added.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="diff-added" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-added.svg">
+   > <img alt="diff-added" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/diff-added.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### diff-ignored
 
    _Image:_
 
-   > <img alt="diff-ignored" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-ignored.svg" width="30">
+   > <img alt="diff-ignored" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/diff-ignored.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![diff-ignored][octicon-diff-ignored]
+   > [octicon-diff-ignored]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/diff-ignored.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="diff-ignored" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-ignored.svg">
+   > <img alt="diff-ignored" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/diff-ignored.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### diff-modified
 
    _Image:_
 
-   > <img alt="diff-modified" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-modified.svg" width="30">
+   > <img alt="diff-modified" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/diff-modified.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![diff-modified][octicon-diff-modified]
+   > [octicon-diff-modified]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/diff-modified.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="diff-modified" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-modified.svg">
+   > <img alt="diff-modified" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/diff-modified.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### diff-removed
 
    _Image:_
 
-   > <img alt="diff-removed" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-removed.svg" width="30">
+   > <img alt="diff-removed" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/diff-removed.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![diff-removed][octicon-diff-removed]
+   > [octicon-diff-removed]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/diff-removed.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="diff-removed" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-removed.svg">
+   > <img alt="diff-removed" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/diff-removed.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### diff-renamed
 
    _Image:_
 
-   > <img alt="diff-renamed" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-renamed.svg" width="30">
+   > <img alt="diff-renamed" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/diff-renamed.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![diff-renamed][octicon-diff-renamed]
+   > [octicon-diff-renamed]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/diff-renamed.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="diff-renamed" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-renamed.svg">
+   > <img alt="diff-renamed" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/diff-renamed.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### diff
 
    _Image:_
 
-   > <img alt="diff" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff.svg" width="30">
+   > <img alt="diff" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/diff.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![diff][octicon-diff]
+   > [octicon-diff]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/diff.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="diff" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff.svg">
+   > <img alt="diff" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/diff.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### ellipses
 
    _Image:_
 
-   > <img alt="ellipses" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/ellipses.svg" width="30">
+   > <img alt="ellipses" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/ellipses.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![ellipses][octicon-ellipses]
+   > [octicon-ellipses]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/ellipses.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="ellipses" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/ellipses.svg">
+   > <img alt="ellipses" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/ellipses.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### ellipsis
 
    _Image:_
 
-   > <img alt="ellipsis" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/ellipsis.svg" width="30">
+   > <img alt="ellipsis" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/ellipsis.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![ellipsis][octicon-ellipsis]
+   > [octicon-ellipsis]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/ellipsis.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="ellipsis" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/ellipsis.svg">
+   > <img alt="ellipsis" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/ellipsis.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### eye
 
    _Image:_
 
-   > <img alt="eye" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/eye.svg" width="30">
+   > <img alt="eye" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/eye.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![eye][octicon-eye]
+   > [octicon-eye]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/eye.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="eye" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/eye.svg">
+   > <img alt="eye" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/eye.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### file-binary
 
    _Image:_
 
-   > <img alt="file-binary" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-binary.svg" width="30">
+   > <img alt="file-binary" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-binary.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![file-binary][octicon-file-binary]
+   > [octicon-file-binary]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-binary.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="file-binary" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-binary.svg">
+   > <img alt="file-binary" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-binary.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### file-code
 
    _Image:_
 
-   > <img alt="file-code" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-code.svg" width="30">
+   > <img alt="file-code" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-code.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![file-code][octicon-file-code]
+   > [octicon-file-code]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-code.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="file-code" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-code.svg">
+   > <img alt="file-code" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-code.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### file-directory
 
    _Image:_
 
-   > <img alt="file-directory" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-directory.svg" width="30">
+   > <img alt="file-directory" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-directory.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![file-directory][octicon-file-directory]
+   > [octicon-file-directory]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-directory.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="file-directory" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-directory.svg">
+   > <img alt="file-directory" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-directory.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### file-media
 
    _Image:_
 
-   > <img alt="file-media" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-media.svg" width="30">
+   > <img alt="file-media" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-media.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![file-media][octicon-file-media]
+   > [octicon-file-media]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-media.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="file-media" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-media.svg">
+   > <img alt="file-media" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-media.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### file-pdf
 
    _Image:_
 
-   > <img alt="file-pdf" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-pdf.svg" width="30">
+   > <img alt="file-pdf" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-pdf.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![file-pdf][octicon-file-pdf]
+   > [octicon-file-pdf]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-pdf.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="file-pdf" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-pdf.svg">
+   > <img alt="file-pdf" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-pdf.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### file-submodule
 
    _Image:_
 
-   > <img alt="file-submodule" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-submodule.svg" width="30">
+   > <img alt="file-submodule" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-submodule.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![file-submodule][octicon-file-submodule]
+   > [octicon-file-submodule]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-submodule.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="file-submodule" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-submodule.svg">
+   > <img alt="file-submodule" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-submodule.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### file-symlink-directory
 
    _Image:_
 
-   > <img alt="file-symlink-directory" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-symlink-directory.svg" width="30">
+   > <img alt="file-symlink-directory" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-symlink-directory.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![file-symlink-directory][octicon-file-symlink-directory]
+   > [octicon-file-symlink-directory]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-symlink-directory.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="file-symlink-directory" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-symlink-directory.svg">
+   > <img alt="file-symlink-directory" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-symlink-directory.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### file-symlink-file
 
    _Image:_
 
-   > <img alt="file-symlink-file" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-symlink-file.svg" width="30">
+   > <img alt="file-symlink-file" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-symlink-file.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![file-symlink-file][octicon-file-symlink-file]
+   > [octicon-file-symlink-file]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-symlink-file.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="file-symlink-file" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-symlink-file.svg">
+   > <img alt="file-symlink-file" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-symlink-file.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### file-text
 
    _Image:_
 
-   > <img alt="file-text" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-text.svg" width="30">
+   > <img alt="file-text" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-text.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![file-text][octicon-file-text]
+   > [octicon-file-text]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-text.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="file-text" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-text.svg">
+   > <img alt="file-text" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-text.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### file-zip
 
    _Image:_
 
-   > <img alt="file-zip" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-zip.svg" width="30">
+   > <img alt="file-zip" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-zip.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![file-zip][octicon-file-zip]
+   > [octicon-file-zip]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-zip.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="file-zip" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-zip.svg">
+   > <img alt="file-zip" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-zip.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### file
 
    _Image:_
 
-   > <img alt="file" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file.svg" width="30">
+   > <img alt="file" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![file][octicon-file]
+   > [octicon-file]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="file" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file.svg">
+   > <img alt="file" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### flame
 
    _Image:_
 
-   > <img alt="flame" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/flame.svg" width="30">
+   > <img alt="flame" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/flame.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![flame][octicon-flame]
+   > [octicon-flame]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/flame.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="flame" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/flame.svg">
+   > <img alt="flame" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/flame.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### fold
 
    _Image:_
 
-   > <img alt="fold" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/fold.svg" width="30">
+   > <img alt="fold" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/fold.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![fold][octicon-fold]
+   > [octicon-fold]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/fold.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="fold" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/fold.svg">
+   > <img alt="fold" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/fold.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### gear
 
    _Image:_
 
-   > <img alt="gear" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gear.svg" width="30">
+   > <img alt="gear" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/gear.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![gear][octicon-gear]
+   > [octicon-gear]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/gear.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="gear" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gear.svg">
+   > <img alt="gear" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/gear.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### gift
 
    _Image:_
 
-   > <img alt="gift" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gift.svg" width="30">
+   > <img alt="gift" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/gift.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![gift][octicon-gift]
+   > [octicon-gift]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/gift.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="gift" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gift.svg">
+   > <img alt="gift" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/gift.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### gist-secret
 
    _Image:_
 
-   > <img alt="gist-secret" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gist-secret.svg" width="30">
+   > <img alt="gist-secret" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/gist-secret.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![gist-secret][octicon-gist-secret]
+   > [octicon-gist-secret]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/gist-secret.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="gist-secret" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gist-secret.svg">
+   > <img alt="gist-secret" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/gist-secret.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### gist
 
    _Image:_
 
-   > <img alt="gist" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gist.svg" width="30">
+   > <img alt="gist" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/gist.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![gist][octicon-gist]
+   > [octicon-gist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/gist.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="gist" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gist.svg">
+   > <img alt="gist" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/gist.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### git-branch
 
    _Image:_
 
-   > <img alt="git-branch" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-branch.svg" width="30">
+   > <img alt="git-branch" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/git-branch.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![git-branch][octicon-git-branch]
+   > [octicon-git-branch]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/git-branch.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="git-branch" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-branch.svg">
+   > <img alt="git-branch" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/git-branch.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### git-commit
 
    _Image:_
 
-   > <img alt="git-commit" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-commit.svg" width="30">
+   > <img alt="git-commit" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/git-commit.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![git-commit][octicon-git-commit]
+   > [octicon-git-commit]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/git-commit.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="git-commit" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-commit.svg">
+   > <img alt="git-commit" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/git-commit.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### git-compare
 
    _Image:_
 
-   > <img alt="git-compare" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-compare.svg" width="30">
+   > <img alt="git-compare" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/git-compare.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![git-compare][octicon-git-compare]
+   > [octicon-git-compare]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/git-compare.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="git-compare" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-compare.svg">
+   > <img alt="git-compare" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/git-compare.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### git-merge
 
    _Image:_
 
-   > <img alt="git-merge" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-merge.svg" width="30">
+   > <img alt="git-merge" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/git-merge.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![git-merge][octicon-git-merge]
+   > [octicon-git-merge]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/git-merge.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="git-merge" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-merge.svg">
+   > <img alt="git-merge" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/git-merge.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### git-pull-request
 
    _Image:_
 
-   > <img alt="git-pull-request" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-pull-request.svg" width="30">
+   > <img alt="git-pull-request" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/git-pull-request.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![git-pull-request][octicon-git-pull-request]
+   > [octicon-git-pull-request]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/git-pull-request.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="git-pull-request" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-pull-request.svg">
+   > <img alt="git-pull-request" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/git-pull-request.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### globe
 
    _Image:_
 
-   > <img alt="globe" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/globe.svg" width="30">
+   > <img alt="globe" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/globe.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![globe][octicon-globe]
+   > [octicon-globe]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/globe.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="globe" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/globe.svg">
+   > <img alt="globe" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/globe.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### grabber
 
    _Image:_
 
-   > <img alt="grabber" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/grabber.svg" width="30">
+   > <img alt="grabber" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/grabber.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![grabber][octicon-grabber]
+   > [octicon-grabber]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/grabber.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="grabber" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/grabber.svg">
+   > <img alt="grabber" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/grabber.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### graph
 
    _Image:_
 
-   > <img alt="graph" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/graph.svg" width="30">
+   > <img alt="graph" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/graph.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![graph][octicon-graph]
+   > [octicon-graph]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/graph.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="graph" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/graph.svg">
+   > <img alt="graph" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/graph.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### heart
 
    _Image:_
 
-   > <img alt="heart" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/heart.svg" width="30">
+   > <img alt="heart" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/heart.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![heart][octicon-heart]
+   > [octicon-heart]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/heart.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="heart" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/heart.svg">
+   > <img alt="heart" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/heart.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### history
 
    _Image:_
 
-   > <img alt="history" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/history.svg" width="30">
+   > <img alt="history" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/history.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![history][octicon-history]
+   > [octicon-history]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/history.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="history" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/history.svg">
+   > <img alt="history" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/history.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### home
 
    _Image:_
 
-   > <img alt="home" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/home.svg" width="30">
+   > <img alt="home" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/home.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![home][octicon-home]
+   > [octicon-home]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/home.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="home" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/home.svg">
+   > <img alt="home" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/home.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### horizontal-rule
 
    _Image:_
 
-   > <img alt="horizontal-rule" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/horizontal-rule.svg" width="30">
+   > <img alt="horizontal-rule" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/horizontal-rule.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![horizontal-rule][octicon-horizontal-rule]
+   > [octicon-horizontal-rule]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/horizontal-rule.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="horizontal-rule" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/horizontal-rule.svg">
+   > <img alt="horizontal-rule" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/horizontal-rule.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### hubot
 
    _Image:_
 
-   > <img alt="hubot" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/hubot.svg" width="30">
+   > <img alt="hubot" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/hubot.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![hubot][octicon-hubot]
+   > [octicon-hubot]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/hubot.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="hubot" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/hubot.svg">
+   > <img alt="hubot" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/hubot.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### inbox
 
    _Image:_
 
-   > <img alt="inbox" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/inbox.svg" width="30">
+   > <img alt="inbox" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/inbox.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![inbox][octicon-inbox]
+   > [octicon-inbox]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/inbox.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="inbox" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/inbox.svg">
+   > <img alt="inbox" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/inbox.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### info
 
    _Image:_
 
-   > <img alt="info" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/info.svg" width="30">
+   > <img alt="info" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/info.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![info][octicon-info]
+   > [octicon-info]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/info.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="info" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/info.svg">
+   > <img alt="info" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/info.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### issue-closed
 
    _Image:_
 
-   > <img alt="issue-closed" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/issue-closed.svg" width="30">
+   > <img alt="issue-closed" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/issue-closed.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![issue-closed][octicon-issue-closed]
+   > [octicon-issue-closed]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/issue-closed.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="issue-closed" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/issue-closed.svg">
+   > <img alt="issue-closed" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/issue-closed.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### issue-opened
 
    _Image:_
 
-   > <img alt="issue-opened" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/issue-opened.svg" width="30">
+   > <img alt="issue-opened" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/issue-opened.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![issue-opened][octicon-issue-opened]
+   > [octicon-issue-opened]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/issue-opened.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="issue-opened" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/issue-opened.svg">
+   > <img alt="issue-opened" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/issue-opened.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### issue-reopened
 
    _Image:_
 
-   > <img alt="issue-reopened" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/issue-reopened.svg" width="30">
+   > <img alt="issue-reopened" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/issue-reopened.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![issue-reopened][octicon-issue-reopened]
+   > [octicon-issue-reopened]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/issue-reopened.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="issue-reopened" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/issue-reopened.svg">
+   > <img alt="issue-reopened" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/issue-reopened.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### italic
 
    _Image:_
 
-   > <img alt="italic" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/italic.svg" width="30">
+   > <img alt="italic" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/italic.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![italic][octicon-italic]
+   > [octicon-italic]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/italic.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="italic" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/italic.svg">
+   > <img alt="italic" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/italic.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### jersey
 
    _Image:_
 
-   > <img alt="jersey" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/jersey.svg" width="30">
+   > <img alt="jersey" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/jersey.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![jersey][octicon-jersey]
+   > [octicon-jersey]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/jersey.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="jersey" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/jersey.svg">
+   > <img alt="jersey" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/jersey.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### key
 
    _Image:_
 
-   > <img alt="key" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/key.svg" width="30">
+   > <img alt="key" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/key.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![key][octicon-key]
+   > [octicon-key]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/key.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="key" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/key.svg">
+   > <img alt="key" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/key.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### keyboard
 
    _Image:_
 
-   > <img alt="keyboard" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/keyboard.svg" width="30">
+   > <img alt="keyboard" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/keyboard.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![keyboard][octicon-keyboard]
+   > [octicon-keyboard]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/keyboard.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="keyboard" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/keyboard.svg">
+   > <img alt="keyboard" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/keyboard.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### law
 
    _Image:_
 
-   > <img alt="law" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/law.svg" width="30">
+   > <img alt="law" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/law.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![law][octicon-law]
+   > [octicon-law]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/law.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="law" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/law.svg">
+   > <img alt="law" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/law.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### light-bulb
 
    _Image:_
 
-   > <img alt="light-bulb" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/light-bulb.svg" width="30">
+   > <img alt="light-bulb" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/light-bulb.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![light-bulb][octicon-light-bulb]
+   > [octicon-light-bulb]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/light-bulb.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="light-bulb" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/light-bulb.svg">
+   > <img alt="light-bulb" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/light-bulb.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### link-external
 
    _Image:_
 
-   > <img alt="link-external" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/link-external.svg" width="30">
+   > <img alt="link-external" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/link-external.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![link-external][octicon-link-external]
+   > [octicon-link-external]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/link-external.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="link-external" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/link-external.svg">
+   > <img alt="link-external" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/link-external.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### link
 
    _Image:_
 
-   > <img alt="link" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/link.svg" width="30">
+   > <img alt="link" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/link.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![link][octicon-link]
+   > [octicon-link]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/link.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="link" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/link.svg">
+   > <img alt="link" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/link.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### list-ordered
 
    _Image:_
 
-   > <img alt="list-ordered" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/list-ordered.svg" width="30">
+   > <img alt="list-ordered" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/list-ordered.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![list-ordered][octicon-list-ordered]
+   > [octicon-list-ordered]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/list-ordered.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="list-ordered" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/list-ordered.svg">
+   > <img alt="list-ordered" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/list-ordered.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### list-unordered
 
    _Image:_
 
-   > <img alt="list-unordered" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/list-unordered.svg" width="30">
+   > <img alt="list-unordered" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/list-unordered.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![list-unordered][octicon-list-unordered]
+   > [octicon-list-unordered]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/list-unordered.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="list-unordered" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/list-unordered.svg">
+   > <img alt="list-unordered" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/list-unordered.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### location
 
    _Image:_
 
-   > <img alt="location" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/location.svg" width="30">
+   > <img alt="location" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/location.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![location][octicon-location]
+   > [octicon-location]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/location.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="location" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/location.svg">
+   > <img alt="location" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/location.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### lock
 
    _Image:_
 
-   > <img alt="lock" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/lock.svg" width="30">
+   > <img alt="lock" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/lock.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![lock][octicon-lock]
+   > [octicon-lock]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/lock.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="lock" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/lock.svg">
+   > <img alt="lock" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/lock.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### logo-gist
 
    _Image:_
 
-   > <img alt="logo-gist" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/logo-gist.svg" width="30">
+   > <img alt="logo-gist" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/logo-gist.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![logo-gist][octicon-logo-gist]
+   > [octicon-logo-gist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/logo-gist.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="logo-gist" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/logo-gist.svg">
+   > <img alt="logo-gist" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/logo-gist.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### logo-github
 
    _Image:_
 
-   > <img alt="logo-github" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/logo-github.svg" width="30">
+   > <img alt="logo-github" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/logo-github.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![logo-github][octicon-logo-github]
+   > [octicon-logo-github]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/logo-github.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="logo-github" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/logo-github.svg">
+   > <img alt="logo-github" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/logo-github.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### mail-read
 
    _Image:_
 
-   > <img alt="mail-read" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mail-read.svg" width="30">
+   > <img alt="mail-read" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mail-read.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![mail-read][octicon-mail-read]
+   > [octicon-mail-read]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mail-read.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="mail-read" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mail-read.svg">
+   > <img alt="mail-read" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mail-read.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### mail-reply
 
    _Image:_
 
-   > <img alt="mail-reply" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mail-reply.svg" width="30">
+   > <img alt="mail-reply" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mail-reply.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![mail-reply][octicon-mail-reply]
+   > [octicon-mail-reply]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mail-reply.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="mail-reply" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mail-reply.svg">
+   > <img alt="mail-reply" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mail-reply.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### mail
 
    _Image:_
 
-   > <img alt="mail" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mail.svg" width="30">
+   > <img alt="mail" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mail.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![mail][octicon-mail]
+   > [octicon-mail]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mail.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="mail" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mail.svg">
+   > <img alt="mail" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mail.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### mark-github
 
    _Image:_
 
-   > <img alt="mark-github" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mark-github.svg" width="30">
+   > <img alt="mark-github" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mark-github.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![mark-github][octicon-mark-github]
+   > [octicon-mark-github]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mark-github.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="mark-github" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mark-github.svg">
+   > <img alt="mark-github" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mark-github.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### markdown
 
    _Image:_
 
-   > <img alt="markdown" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/markdown.svg" width="30">
+   > <img alt="markdown" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/markdown.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![markdown][octicon-markdown]
+   > [octicon-markdown]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/markdown.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="markdown" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/markdown.svg">
+   > <img alt="markdown" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/markdown.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### megaphone
 
    _Image:_
 
-   > <img alt="megaphone" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/megaphone.svg" width="30">
+   > <img alt="megaphone" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/megaphone.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![megaphone][octicon-megaphone]
+   > [octicon-megaphone]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/megaphone.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="megaphone" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/megaphone.svg">
+   > <img alt="megaphone" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/megaphone.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### mention
 
    _Image:_
 
-   > <img alt="mention" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mention.svg" width="30">
+   > <img alt="mention" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mention.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![mention][octicon-mention]
+   > [octicon-mention]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mention.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="mention" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mention.svg">
+   > <img alt="mention" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mention.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### milestone
 
    _Image:_
 
-   > <img alt="milestone" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/milestone.svg" width="30">
+   > <img alt="milestone" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/milestone.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![milestone][octicon-milestone]
+   > [octicon-milestone]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/milestone.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="milestone" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/milestone.svg">
+   > <img alt="milestone" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/milestone.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### mirror
 
    _Image:_
 
-   > <img alt="mirror" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mirror.svg" width="30">
+   > <img alt="mirror" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mirror.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![mirror][octicon-mirror]
+   > [octicon-mirror]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mirror.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="mirror" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mirror.svg">
+   > <img alt="mirror" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mirror.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### mortar-board
 
    _Image:_
 
-   > <img alt="mortar-board" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mortar-board.svg" width="30">
+   > <img alt="mortar-board" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mortar-board.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![mortar-board][octicon-mortar-board]
+   > [octicon-mortar-board]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mortar-board.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="mortar-board" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mortar-board.svg">
+   > <img alt="mortar-board" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mortar-board.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### mute
 
    _Image:_
 
-   > <img alt="mute" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mute.svg" width="30">
+   > <img alt="mute" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mute.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![mute][octicon-mute]
+   > [octicon-mute]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mute.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="mute" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mute.svg">
+   > <img alt="mute" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mute.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### no-newline
 
    _Image:_
 
-   > <img alt="no-newline" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/no-newline.svg" width="30">
+   > <img alt="no-newline" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/no-newline.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![no-newline][octicon-no-newline]
+   > [octicon-no-newline]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/no-newline.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="no-newline" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/no-newline.svg">
+   > <img alt="no-newline" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/no-newline.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### octoface
 
    _Image:_
 
-   > <img alt="octoface" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/octoface.svg" width="30">
+   > <img alt="octoface" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/octoface.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![octoface][octicon-octoface]
+   > [octicon-octoface]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/octoface.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="octoface" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/octoface.svg">
+   > <img alt="octoface" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/octoface.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### organization
 
    _Image:_
 
-   > <img alt="organization" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/organization.svg" width="30">
+   > <img alt="organization" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/organization.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![organization][octicon-organization]
+   > [octicon-organization]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/organization.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="organization" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/organization.svg">
+   > <img alt="organization" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/organization.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### package
 
    _Image:_
 
-   > <img alt="package" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/package.svg" width="30">
+   > <img alt="package" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/package.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![package][octicon-package]
+   > [octicon-package]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/package.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="package" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/package.svg">
+   > <img alt="package" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/package.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### paintcan
 
    _Image:_
 
-   > <img alt="paintcan" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/paintcan.svg" width="30">
+   > <img alt="paintcan" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/paintcan.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![paintcan][octicon-paintcan]
+   > [octicon-paintcan]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/paintcan.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="paintcan" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/paintcan.svg">
+   > <img alt="paintcan" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/paintcan.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### pencil
 
    _Image:_
 
-   > <img alt="pencil" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/pencil.svg" width="30">
+   > <img alt="pencil" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/pencil.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![pencil][octicon-pencil]
+   > [octicon-pencil]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/pencil.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="pencil" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/pencil.svg">
+   > <img alt="pencil" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/pencil.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### person
 
    _Image:_
 
-   > <img alt="person" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/person.svg" width="30">
+   > <img alt="person" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/person.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![person][octicon-person]
+   > [octicon-person]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/person.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="person" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/person.svg">
+   > <img alt="person" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/person.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### pin
 
    _Image:_
 
-   > <img alt="pin" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/pin.svg" width="30">
+   > <img alt="pin" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/pin.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![pin][octicon-pin]
+   > [octicon-pin]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/pin.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="pin" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/pin.svg">
+   > <img alt="pin" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/pin.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### plug
 
    _Image:_
 
-   > <img alt="plug" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/plug.svg" width="30">
+   > <img alt="plug" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/plug.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![plug][octicon-plug]
+   > [octicon-plug]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/plug.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="plug" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/plug.svg">
+   > <img alt="plug" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/plug.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### plus-small
 
    _Image:_
 
-   > <img alt="plus-small" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/plus-small.svg" width="30">
+   > <img alt="plus-small" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/plus-small.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![plus-small][octicon-plus-small]
+   > [octicon-plus-small]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/plus-small.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="plus-small" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/plus-small.svg">
+   > <img alt="plus-small" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/plus-small.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### plus
 
    _Image:_
 
-   > <img alt="plus" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/plus.svg" width="30">
+   > <img alt="plus" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/plus.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![plus][octicon-plus]
+   > [octicon-plus]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/plus.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="plus" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/plus.svg">
+   > <img alt="plus" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/plus.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### primitive-dot
 
    _Image:_
 
-   > <img alt="primitive-dot" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/primitive-dot.svg" width="30">
+   > <img alt="primitive-dot" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/primitive-dot.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![primitive-dot][octicon-primitive-dot]
+   > [octicon-primitive-dot]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/primitive-dot.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="primitive-dot" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/primitive-dot.svg">
+   > <img alt="primitive-dot" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/primitive-dot.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### primitive-square
 
    _Image:_
 
-   > <img alt="primitive-square" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/primitive-square.svg" width="30">
+   > <img alt="primitive-square" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/primitive-square.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![primitive-square][octicon-primitive-square]
+   > [octicon-primitive-square]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/primitive-square.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="primitive-square" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/primitive-square.svg">
+   > <img alt="primitive-square" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/primitive-square.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### pulse
 
    _Image:_
 
-   > <img alt="pulse" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/pulse.svg" width="30">
+   > <img alt="pulse" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/pulse.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![pulse][octicon-pulse]
+   > [octicon-pulse]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/pulse.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="pulse" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/pulse.svg">
+   > <img alt="pulse" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/pulse.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### question
 
    _Image:_
 
-   > <img alt="question" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/question.svg" width="30">
+   > <img alt="question" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/question.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![question][octicon-question]
+   > [octicon-question]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/question.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="question" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/question.svg">
+   > <img alt="question" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/question.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### quote
 
    _Image:_
 
-   > <img alt="quote" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/quote.svg" width="30">
+   > <img alt="quote" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/quote.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![quote][octicon-quote]
+   > [octicon-quote]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/quote.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="quote" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/quote.svg">
+   > <img alt="quote" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/quote.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### radio-tower
 
    _Image:_
 
-   > <img alt="radio-tower" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/radio-tower.svg" width="30">
+   > <img alt="radio-tower" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/radio-tower.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![radio-tower][octicon-radio-tower]
+   > [octicon-radio-tower]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/radio-tower.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="radio-tower" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/radio-tower.svg">
+   > <img alt="radio-tower" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/radio-tower.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### reply
 
    _Image:_
 
-   > <img alt="reply" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/reply.svg" width="30">
+   > <img alt="reply" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/reply.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![reply][octicon-reply]
+   > [octicon-reply]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/reply.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="reply" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/reply.svg">
+   > <img alt="reply" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/reply.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### repo-clone
 
    _Image:_
 
-   > <img alt="repo-clone" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-clone.svg" width="30">
+   > <img alt="repo-clone" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/repo-clone.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![repo-clone][octicon-repo-clone]
+   > [octicon-repo-clone]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/repo-clone.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="repo-clone" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-clone.svg">
+   > <img alt="repo-clone" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/repo-clone.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### repo-force-push
 
    _Image:_
 
-   > <img alt="repo-force-push" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-force-push.svg" width="30">
+   > <img alt="repo-force-push" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/repo-force-push.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![repo-force-push][octicon-repo-force-push]
+   > [octicon-repo-force-push]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/repo-force-push.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="repo-force-push" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-force-push.svg">
+   > <img alt="repo-force-push" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/repo-force-push.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### repo-forked
 
    _Image:_
 
-   > <img alt="repo-forked" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-forked.svg" width="30">
+   > <img alt="repo-forked" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/repo-forked.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![repo-forked][octicon-repo-forked]
+   > [octicon-repo-forked]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/repo-forked.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="repo-forked" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-forked.svg">
+   > <img alt="repo-forked" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/repo-forked.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### repo-pull
 
    _Image:_
 
-   > <img alt="repo-pull" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-pull.svg" width="30">
+   > <img alt="repo-pull" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/repo-pull.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![repo-pull][octicon-repo-pull]
+   > [octicon-repo-pull]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/repo-pull.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="repo-pull" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-pull.svg">
+   > <img alt="repo-pull" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/repo-pull.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### repo-push
 
    _Image:_
 
-   > <img alt="repo-push" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-push.svg" width="30">
+   > <img alt="repo-push" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/repo-push.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![repo-push][octicon-repo-push]
+   > [octicon-repo-push]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/repo-push.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="repo-push" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-push.svg">
+   > <img alt="repo-push" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/repo-push.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### repo
 
    _Image:_
 
-   > <img alt="repo" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo.svg" width="30">
+   > <img alt="repo" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/repo.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![repo][octicon-repo]
+   > [octicon-repo]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/repo.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="repo" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo.svg">
+   > <img alt="repo" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/repo.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### rocket
 
    _Image:_
 
-   > <img alt="rocket" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/rocket.svg" width="30">
+   > <img alt="rocket" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/rocket.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![rocket][octicon-rocket]
+   > [octicon-rocket]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/rocket.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="rocket" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/rocket.svg">
+   > <img alt="rocket" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/rocket.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### rss
 
    _Image:_
 
-   > <img alt="rss" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/rss.svg" width="30">
+   > <img alt="rss" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/rss.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![rss][octicon-rss]
+   > [octicon-rss]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/rss.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="rss" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/rss.svg">
+   > <img alt="rss" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/rss.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### ruby
 
    _Image:_
 
-   > <img alt="ruby" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/ruby.svg" width="30">
+   > <img alt="ruby" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/ruby.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![ruby][octicon-ruby]
+   > [octicon-ruby]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/ruby.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="ruby" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/ruby.svg">
+   > <img alt="ruby" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/ruby.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### search
 
    _Image:_
 
-   > <img alt="search" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/search.svg" width="30">
+   > <img alt="search" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/search.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![search][octicon-search]
+   > [octicon-search]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/search.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="search" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/search.svg">
+   > <img alt="search" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/search.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### server
 
    _Image:_
 
-   > <img alt="server" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/server.svg" width="30">
+   > <img alt="server" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/server.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![server][octicon-server]
+   > [octicon-server]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/server.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="server" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/server.svg">
+   > <img alt="server" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/server.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### settings
 
    _Image:_
 
-   > <img alt="settings" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/settings.svg" width="30">
+   > <img alt="settings" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/settings.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![settings][octicon-settings]
+   > [octicon-settings]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/settings.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="settings" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/settings.svg">
+   > <img alt="settings" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/settings.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### shield
 
    _Image:_
 
-   > <img alt="shield" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/shield.svg" width="30">
+   > <img alt="shield" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/shield.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![shield][octicon-shield]
+   > [octicon-shield]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/shield.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="shield" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/shield.svg">
+   > <img alt="shield" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/shield.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### sign-in
 
    _Image:_
 
-   > <img alt="sign-in" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/sign-in.svg" width="30">
+   > <img alt="sign-in" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/sign-in.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![sign-in][octicon-sign-in]
+   > [octicon-sign-in]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/sign-in.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="sign-in" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/sign-in.svg">
+   > <img alt="sign-in" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/sign-in.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### sign-out
 
    _Image:_
 
-   > <img alt="sign-out" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/sign-out.svg" width="30">
+   > <img alt="sign-out" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/sign-out.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![sign-out][octicon-sign-out]
+   > [octicon-sign-out]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/sign-out.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="sign-out" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/sign-out.svg">
+   > <img alt="sign-out" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/sign-out.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### smiley
 
    _Image:_
 
-   > <img alt="smiley" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/smiley.svg" width="30">
+   > <img alt="smiley" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/smiley.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![smiley][octicon-smiley]
+   > [octicon-smiley]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/smiley.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="smiley" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/smiley.svg">
+   > <img alt="smiley" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/smiley.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### squirrel
 
    _Image:_
 
-   > <img alt="squirrel" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/squirrel.svg" width="30">
+   > <img alt="squirrel" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/squirrel.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![squirrel][octicon-squirrel]
+   > [octicon-squirrel]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/squirrel.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="squirrel" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/squirrel.svg">
+   > <img alt="squirrel" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/squirrel.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### star
 
    _Image:_
 
-   > <img alt="star" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/star.svg" width="30">
+   > <img alt="star" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/star.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![star][octicon-star]
+   > [octicon-star]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/star.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="star" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/star.svg">
+   > <img alt="star" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/star.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### stop
 
    _Image:_
 
-   > <img alt="stop" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/stop.svg" width="30">
+   > <img alt="stop" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/stop.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![stop][octicon-stop]
+   > [octicon-stop]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/stop.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="stop" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/stop.svg">
+   > <img alt="stop" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/stop.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### sync
 
    _Image:_
 
-   > <img alt="sync" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/sync.svg" width="30">
+   > <img alt="sync" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/sync.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![sync][octicon-sync]
+   > [octicon-sync]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/sync.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="sync" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/sync.svg">
+   > <img alt="sync" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/sync.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### tag
 
    _Image:_
 
-   > <img alt="tag" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/tag.svg" width="30">
+   > <img alt="tag" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/tag.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![tag][octicon-tag]
+   > [octicon-tag]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/tag.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="tag" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/tag.svg">
+   > <img alt="tag" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/tag.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### tasklist
 
    _Image:_
 
-   > <img alt="tasklist" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/tasklist.svg" width="30">
+   > <img alt="tasklist" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/tasklist.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![tasklist][octicon-tasklist]
+   > [octicon-tasklist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/tasklist.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="tasklist" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/tasklist.svg">
+   > <img alt="tasklist" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/tasklist.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### telescope
 
    _Image:_
 
-   > <img alt="telescope" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/telescope.svg" width="30">
+   > <img alt="telescope" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/telescope.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![telescope][octicon-telescope]
+   > [octicon-telescope]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/telescope.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="telescope" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/telescope.svg">
+   > <img alt="telescope" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/telescope.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### terminal
 
    _Image:_
 
-   > <img alt="terminal" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/terminal.svg" width="30">
+   > <img alt="terminal" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/terminal.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![terminal][octicon-terminal]
+   > [octicon-terminal]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/terminal.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="terminal" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/terminal.svg">
+   > <img alt="terminal" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/terminal.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### text-size
 
    _Image:_
 
-   > <img alt="text-size" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/text-size.svg" width="30">
+   > <img alt="text-size" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/text-size.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![text-size][octicon-text-size]
+   > [octicon-text-size]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/text-size.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="text-size" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/text-size.svg">
+   > <img alt="text-size" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/text-size.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### three-bars
 
    _Image:_
 
-   > <img alt="three-bars" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/three-bars.svg" width="30">
+   > <img alt="three-bars" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/three-bars.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![three-bars][octicon-three-bars]
+   > [octicon-three-bars]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/three-bars.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="three-bars" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/three-bars.svg">
+   > <img alt="three-bars" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/three-bars.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### thumbsdown
 
    _Image:_
 
-   > <img alt="thumbsdown" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/thumbsdown.svg" width="30">
+   > <img alt="thumbsdown" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/thumbsdown.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![thumbsdown][octicon-thumbsdown]
+   > [octicon-thumbsdown]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/thumbsdown.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="thumbsdown" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/thumbsdown.svg">
+   > <img alt="thumbsdown" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/thumbsdown.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### thumbsup
 
    _Image:_
 
-   > <img alt="thumbsup" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/thumbsup.svg" width="30">
+   > <img alt="thumbsup" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/thumbsup.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![thumbsup][octicon-thumbsup]
+   > [octicon-thumbsup]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/thumbsup.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="thumbsup" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/thumbsup.svg">
+   > <img alt="thumbsup" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/thumbsup.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### tools
 
    _Image:_
 
-   > <img alt="tools" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/tools.svg" width="30">
+   > <img alt="tools" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/tools.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![tools][octicon-tools]
+   > [octicon-tools]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/tools.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="tools" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/tools.svg">
+   > <img alt="tools" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/tools.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### trashcan
 
    _Image:_
 
-   > <img alt="trashcan" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/trashcan.svg" width="30">
+   > <img alt="trashcan" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/trashcan.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![trashcan][octicon-trashcan]
+   > [octicon-trashcan]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/trashcan.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="trashcan" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/trashcan.svg">
+   > <img alt="trashcan" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/trashcan.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### triangle-down
 
    _Image:_
 
-   > <img alt="triangle-down" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-down.svg" width="30">
+   > <img alt="triangle-down" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/triangle-down.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![triangle-down][octicon-triangle-down]
+   > [octicon-triangle-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/triangle-down.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="triangle-down" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-down.svg">
+   > <img alt="triangle-down" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/triangle-down.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### triangle-left
 
    _Image:_
 
-   > <img alt="triangle-left" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-left.svg" width="30">
+   > <img alt="triangle-left" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/triangle-left.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![triangle-left][octicon-triangle-left]
+   > [octicon-triangle-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/triangle-left.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="triangle-left" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-left.svg">
+   > <img alt="triangle-left" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/triangle-left.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### triangle-right
 
    _Image:_
 
-   > <img alt="triangle-right" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-right.svg" width="30">
+   > <img alt="triangle-right" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/triangle-right.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![triangle-right][octicon-triangle-right]
+   > [octicon-triangle-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/triangle-right.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="triangle-right" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-right.svg">
+   > <img alt="triangle-right" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/triangle-right.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### triangle-up
 
    _Image:_
 
-   > <img alt="triangle-up" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-up.svg" width="30">
+   > <img alt="triangle-up" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/triangle-up.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![triangle-up][octicon-triangle-up]
+   > [octicon-triangle-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/triangle-up.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="triangle-up" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-up.svg">
+   > <img alt="triangle-up" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/triangle-up.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### unfold
 
    _Image:_
 
-   > <img alt="unfold" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/unfold.svg" width="30">
+   > <img alt="unfold" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/unfold.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![unfold][octicon-unfold]
+   > [octicon-unfold]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/unfold.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="unfold" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/unfold.svg">
+   > <img alt="unfold" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/unfold.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### unmute
 
    _Image:_
 
-   > <img alt="unmute" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/unmute.svg" width="30">
+   > <img alt="unmute" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/unmute.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![unmute][octicon-unmute]
+   > [octicon-unmute]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/unmute.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="unmute" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/unmute.svg">
+   > <img alt="unmute" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/unmute.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### unverified
 
    _Image:_
 
-   > <img alt="unverified" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/unverified.svg" width="30">
+   > <img alt="unverified" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/unverified.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![unverified][octicon-unverified]
+   > [octicon-unverified]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/unverified.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="unverified" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/unverified.svg">
+   > <img alt="unverified" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/unverified.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### verified
 
    _Image:_
 
-   > <img alt="verified" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/verified.svg" width="30">
+   > <img alt="verified" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/verified.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![verified][octicon-verified]
+   > [octicon-verified]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/verified.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="verified" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/verified.svg">
+   > <img alt="verified" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/verified.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### versions
 
    _Image:_
 
-   > <img alt="versions" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/versions.svg" width="30">
+   > <img alt="versions" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/versions.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![versions][octicon-versions]
+   > [octicon-versions]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/versions.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="versions" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/versions.svg">
+   > <img alt="versions" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/versions.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### watch
 
    _Image:_
 
-   > <img alt="watch" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/watch.svg" width="30">
+   > <img alt="watch" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/watch.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![watch][octicon-watch]
+   > [octicon-watch]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/watch.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="watch" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/watch.svg">
+   > <img alt="watch" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/watch.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 - ### x
 
    _Image:_
 
-   > <img alt="x" height="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/x.svg" width="30">
+   > <img alt="x" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/x.svg">
 
-   _Markdown:_
+   _Markdown <sup>(with img ref)</sup>:_
 
    > ```markdown
    > ![x][octicon-x]
+   > [octicon-x]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/x.svg
    > ```
 
    _HTML:_
 
    > ```html
-   > <img align="left" alt="x" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/x.svg">
+   > <img alt="x" height="30" width="30"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/x.svg">
    > ```
 
-[:top: Back to TOC][toc]
+[:top: toc][toc]
 
 ## **Image references**
 
-> <img alt="Clipboard" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/clippy.svg" height="25" width="25" align="left"> Copy and paste the following markdown to the bottom of your page.
+> <img alt="Clipboard"
+   >    src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/clippy.svg" height="25" width="25" align="left"> Copy and paste the following markdown to the bottom of your page.
 
 ```markdown
-<!-- ⛔️ Octicon img references ⛔️  -->
+<!-- ⛔️ Octicon (v8.1.3) img references ⛔️  -->
 
-[octicon-alert]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/alert.svg
-[octicon-arrow-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-down.svg
-[octicon-arrow-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-left.svg
-[octicon-arrow-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-right.svg
-[octicon-arrow-small-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-down.svg
-[octicon-arrow-small-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-left.svg
-[octicon-arrow-small-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-right.svg
-[octicon-arrow-small-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-up.svg
-[octicon-arrow-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-up.svg
-[octicon-beaker]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/beaker.svg
-[octicon-bell]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bell.svg
-[octicon-bold]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bold.svg
-[octicon-book]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/book.svg
-[octicon-bookmark]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bookmark.svg
-[octicon-briefcase]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/briefcase.svg
-[octicon-broadcast]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/broadcast.svg
-[octicon-browser]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/browser.svg
-[octicon-bug]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bug.svg
-[octicon-calendar]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/calendar.svg
-[octicon-check]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/check.svg
-[octicon-checklist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/checklist.svg
-[octicon-chevron-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-down.svg
-[octicon-chevron-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-left.svg
-[octicon-chevron-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-right.svg
-[octicon-chevron-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-up.svg
-[octicon-circle-slash]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/circle-slash.svg
-[octicon-circuit-board]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/circuit-board.svg
-[octicon-clippy]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/clippy.svg
-[octicon-clock]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/clock.svg
-[octicon-cloud-download]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/cloud-download.svg
-[octicon-cloud-upload]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/cloud-upload.svg
-[octicon-code]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/code.svg
-[octicon-comment-discussion]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/comment-discussion.svg
-[octicon-comment]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/comment.svg
-[octicon-credit-card]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/credit-card.svg
-[octicon-dash]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/dash.svg
-[octicon-dashboard]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/dashboard.svg
-[octicon-database]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/database.svg
-[octicon-desktop-download]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/desktop-download.svg
-[octicon-device-camera-video]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-camera-video.svg
-[octicon-device-camera]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-camera.svg
-[octicon-device-desktop]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-desktop.svg
-[octicon-device-mobile]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-mobile.svg
-[octicon-diff-added]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-added.svg
-[octicon-diff-ignored]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-ignored.svg
-[octicon-diff-modified]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-modified.svg
-[octicon-diff-removed]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-removed.svg
-[octicon-diff-renamed]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-renamed.svg
-[octicon-diff]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff.svg
-[octicon-ellipses]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/ellipses.svg
-[octicon-ellipsis]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/ellipsis.svg
-[octicon-eye]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/eye.svg
-[octicon-file-binary]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-binary.svg
-[octicon-file-code]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-code.svg
-[octicon-file-directory]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-directory.svg
-[octicon-file-media]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-media.svg
-[octicon-file-pdf]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-pdf.svg
-[octicon-file-submodule]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-submodule.svg
-[octicon-file-symlink-directory]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-symlink-directory.svg
-[octicon-file-symlink-file]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-symlink-file.svg
-[octicon-file-text]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-text.svg
-[octicon-file-zip]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-zip.svg
-[octicon-file]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file.svg
-[octicon-flame]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/flame.svg
-[octicon-fold]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/fold.svg
-[octicon-gear]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gear.svg
-[octicon-gift]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gift.svg
-[octicon-gist-secret]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gist-secret.svg
-[octicon-gist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gist.svg
-[octicon-git-branch]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-branch.svg
-[octicon-git-commit]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-commit.svg
-[octicon-git-compare]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-compare.svg
-[octicon-git-merge]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-merge.svg
-[octicon-git-pull-request]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-pull-request.svg
-[octicon-globe]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/globe.svg
-[octicon-grabber]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/grabber.svg
-[octicon-graph]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/graph.svg
-[octicon-heart]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/heart.svg
-[octicon-history]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/history.svg
-[octicon-home]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/home.svg
-[octicon-horizontal-rule]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/horizontal-rule.svg
-[octicon-hubot]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/hubot.svg
-[octicon-inbox]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/inbox.svg
-[octicon-info]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/info.svg
-[octicon-issue-closed]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/issue-closed.svg
-[octicon-issue-opened]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/issue-opened.svg
-[octicon-issue-reopened]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/issue-reopened.svg
-[octicon-italic]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/italic.svg
-[octicon-jersey]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/jersey.svg
-[octicon-key]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/key.svg
-[octicon-keyboard]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/keyboard.svg
-[octicon-law]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/law.svg
-[octicon-light-bulb]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/light-bulb.svg
-[octicon-link-external]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/link-external.svg
-[octicon-link]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/link.svg
-[octicon-list-ordered]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/list-ordered.svg
-[octicon-list-unordered]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/list-unordered.svg
-[octicon-location]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/location.svg
-[octicon-lock]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/lock.svg
-[octicon-logo-gist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/logo-gist.svg
-[octicon-logo-github]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/logo-github.svg
-[octicon-mail-read]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mail-read.svg
-[octicon-mail-reply]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mail-reply.svg
-[octicon-mail]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mail.svg
-[octicon-mark-github]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mark-github.svg
-[octicon-markdown]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/markdown.svg
-[octicon-megaphone]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/megaphone.svg
-[octicon-mention]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mention.svg
-[octicon-milestone]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/milestone.svg
-[octicon-mirror]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mirror.svg
-[octicon-mortar-board]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mortar-board.svg
-[octicon-mute]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mute.svg
-[octicon-no-newline]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/no-newline.svg
-[octicon-octoface]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/octoface.svg
-[octicon-organization]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/organization.svg
-[octicon-package]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/package.svg
-[octicon-paintcan]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/paintcan.svg
-[octicon-pencil]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/pencil.svg
-[octicon-person]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/person.svg
-[octicon-pin]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/pin.svg
-[octicon-plug]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/plug.svg
-[octicon-plus-small]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/plus-small.svg
-[octicon-plus]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/plus.svg
-[octicon-primitive-dot]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/primitive-dot.svg
-[octicon-primitive-square]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/primitive-square.svg
-[octicon-pulse]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/pulse.svg
-[octicon-question]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/question.svg
-[octicon-quote]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/quote.svg
-[octicon-radio-tower]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/radio-tower.svg
-[octicon-reply]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/reply.svg
-[octicon-repo-clone]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-clone.svg
-[octicon-repo-force-push]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-force-push.svg
-[octicon-repo-forked]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-forked.svg
-[octicon-repo-pull]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-pull.svg
-[octicon-repo-push]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-push.svg
-[octicon-repo]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo.svg
-[octicon-rocket]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/rocket.svg
-[octicon-rss]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/rss.svg
-[octicon-ruby]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/ruby.svg
-[octicon-search]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/search.svg
-[octicon-server]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/server.svg
-[octicon-settings]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/settings.svg
-[octicon-shield]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/shield.svg
-[octicon-sign-in]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/sign-in.svg
-[octicon-sign-out]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/sign-out.svg
-[octicon-smiley]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/smiley.svg
-[octicon-squirrel]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/squirrel.svg
-[octicon-star]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/star.svg
-[octicon-stop]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/stop.svg
-[octicon-sync]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/sync.svg
-[octicon-tag]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/tag.svg
-[octicon-tasklist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/tasklist.svg
-[octicon-telescope]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/telescope.svg
-[octicon-terminal]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/terminal.svg
-[octicon-text-size]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/text-size.svg
-[octicon-three-bars]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/three-bars.svg
-[octicon-thumbsdown]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/thumbsdown.svg
-[octicon-thumbsup]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/thumbsup.svg
-[octicon-tools]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/tools.svg
-[octicon-trashcan]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/trashcan.svg
-[octicon-triangle-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-down.svg
-[octicon-triangle-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-left.svg
-[octicon-triangle-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-right.svg
-[octicon-triangle-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-up.svg
-[octicon-unfold]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/unfold.svg
-[octicon-unmute]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/unmute.svg
-[octicon-unverified]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/unverified.svg
-[octicon-verified]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/verified.svg
-[octicon-versions]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/versions.svg
-[octicon-watch]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/watch.svg
-[octicon-x]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/x.svg
+[octicon-alert]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/alert.svg
+[octicon-arrow-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-down.svg
+[octicon-arrow-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-left.svg
+[octicon-arrow-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-right.svg
+[octicon-arrow-small-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-small-down.svg
+[octicon-arrow-small-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-small-left.svg
+[octicon-arrow-small-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-small-right.svg
+[octicon-arrow-small-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-small-up.svg
+[octicon-arrow-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-up.svg
+[octicon-beaker]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/beaker.svg
+[octicon-bell]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/bell.svg
+[octicon-bold]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/bold.svg
+[octicon-book]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/book.svg
+[octicon-bookmark]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/bookmark.svg
+[octicon-briefcase]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/briefcase.svg
+[octicon-broadcast]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/broadcast.svg
+[octicon-browser]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/browser.svg
+[octicon-bug]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/bug.svg
+[octicon-calendar]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/calendar.svg
+[octicon-check]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/check.svg
+[octicon-checklist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/checklist.svg
+[octicon-chevron-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/chevron-down.svg
+[octicon-chevron-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/chevron-left.svg
+[octicon-chevron-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/chevron-right.svg
+[octicon-chevron-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/chevron-up.svg
+[octicon-circle-slash]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/circle-slash.svg
+[octicon-circuit-board]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/circuit-board.svg
+[octicon-clippy]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/clippy.svg
+[octicon-clock]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/clock.svg
+[octicon-cloud-download]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/cloud-download.svg
+[octicon-cloud-upload]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/cloud-upload.svg
+[octicon-code]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/code.svg
+[octicon-comment-discussion]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/comment-discussion.svg
+[octicon-comment]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/comment.svg
+[octicon-credit-card]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/credit-card.svg
+[octicon-dash]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/dash.svg
+[octicon-dashboard]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/dashboard.svg
+[octicon-database]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/database.svg
+[octicon-desktop-download]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/desktop-download.svg
+[octicon-device-camera-video]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/device-camera-video.svg
+[octicon-device-camera]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/device-camera.svg
+[octicon-device-desktop]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/device-desktop.svg
+[octicon-device-mobile]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/device-mobile.svg
+[octicon-diff-added]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/diff-added.svg
+[octicon-diff-ignored]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/diff-ignored.svg
+[octicon-diff-modified]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/diff-modified.svg
+[octicon-diff-removed]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/diff-removed.svg
+[octicon-diff-renamed]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/diff-renamed.svg
+[octicon-diff]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/diff.svg
+[octicon-ellipses]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/ellipses.svg
+[octicon-ellipsis]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/ellipsis.svg
+[octicon-eye]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/eye.svg
+[octicon-file-binary]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-binary.svg
+[octicon-file-code]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-code.svg
+[octicon-file-directory]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-directory.svg
+[octicon-file-media]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-media.svg
+[octicon-file-pdf]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-pdf.svg
+[octicon-file-submodule]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-submodule.svg
+[octicon-file-symlink-directory]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-symlink-directory.svg
+[octicon-file-symlink-file]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-symlink-file.svg
+[octicon-file-text]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-text.svg
+[octicon-file-zip]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-zip.svg
+[octicon-file]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file.svg
+[octicon-flame]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/flame.svg
+[octicon-fold]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/fold.svg
+[octicon-gear]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/gear.svg
+[octicon-gift]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/gift.svg
+[octicon-gist-secret]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/gist-secret.svg
+[octicon-gist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/gist.svg
+[octicon-git-branch]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/git-branch.svg
+[octicon-git-commit]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/git-commit.svg
+[octicon-git-compare]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/git-compare.svg
+[octicon-git-merge]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/git-merge.svg
+[octicon-git-pull-request]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/git-pull-request.svg
+[octicon-globe]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/globe.svg
+[octicon-grabber]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/grabber.svg
+[octicon-graph]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/graph.svg
+[octicon-heart]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/heart.svg
+[octicon-history]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/history.svg
+[octicon-home]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/home.svg
+[octicon-horizontal-rule]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/horizontal-rule.svg
+[octicon-hubot]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/hubot.svg
+[octicon-inbox]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/inbox.svg
+[octicon-info]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/info.svg
+[octicon-issue-closed]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/issue-closed.svg
+[octicon-issue-opened]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/issue-opened.svg
+[octicon-issue-reopened]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/issue-reopened.svg
+[octicon-italic]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/italic.svg
+[octicon-jersey]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/jersey.svg
+[octicon-key]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/key.svg
+[octicon-keyboard]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/keyboard.svg
+[octicon-law]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/law.svg
+[octicon-light-bulb]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/light-bulb.svg
+[octicon-link-external]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/link-external.svg
+[octicon-link]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/link.svg
+[octicon-list-ordered]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/list-ordered.svg
+[octicon-list-unordered]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/list-unordered.svg
+[octicon-location]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/location.svg
+[octicon-lock]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/lock.svg
+[octicon-logo-gist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/logo-gist.svg
+[octicon-logo-github]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/logo-github.svg
+[octicon-mail-read]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mail-read.svg
+[octicon-mail-reply]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mail-reply.svg
+[octicon-mail]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mail.svg
+[octicon-mark-github]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mark-github.svg
+[octicon-markdown]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/markdown.svg
+[octicon-megaphone]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/megaphone.svg
+[octicon-mention]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mention.svg
+[octicon-milestone]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/milestone.svg
+[octicon-mirror]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mirror.svg
+[octicon-mortar-board]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mortar-board.svg
+[octicon-mute]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mute.svg
+[octicon-no-newline]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/no-newline.svg
+[octicon-octoface]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/octoface.svg
+[octicon-organization]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/organization.svg
+[octicon-package]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/package.svg
+[octicon-paintcan]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/paintcan.svg
+[octicon-pencil]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/pencil.svg
+[octicon-person]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/person.svg
+[octicon-pin]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/pin.svg
+[octicon-plug]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/plug.svg
+[octicon-plus-small]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/plus-small.svg
+[octicon-plus]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/plus.svg
+[octicon-primitive-dot]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/primitive-dot.svg
+[octicon-primitive-square]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/primitive-square.svg
+[octicon-pulse]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/pulse.svg
+[octicon-question]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/question.svg
+[octicon-quote]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/quote.svg
+[octicon-radio-tower]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/radio-tower.svg
+[octicon-reply]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/reply.svg
+[octicon-repo-clone]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/repo-clone.svg
+[octicon-repo-force-push]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/repo-force-push.svg
+[octicon-repo-forked]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/repo-forked.svg
+[octicon-repo-pull]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/repo-pull.svg
+[octicon-repo-push]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/repo-push.svg
+[octicon-repo]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/repo.svg
+[octicon-rocket]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/rocket.svg
+[octicon-rss]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/rss.svg
+[octicon-ruby]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/ruby.svg
+[octicon-search]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/search.svg
+[octicon-server]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/server.svg
+[octicon-settings]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/settings.svg
+[octicon-shield]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/shield.svg
+[octicon-sign-in]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/sign-in.svg
+[octicon-sign-out]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/sign-out.svg
+[octicon-smiley]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/smiley.svg
+[octicon-squirrel]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/squirrel.svg
+[octicon-star]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/star.svg
+[octicon-stop]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/stop.svg
+[octicon-sync]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/sync.svg
+[octicon-tag]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/tag.svg
+[octicon-tasklist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/tasklist.svg
+[octicon-telescope]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/telescope.svg
+[octicon-terminal]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/terminal.svg
+[octicon-text-size]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/text-size.svg
+[octicon-three-bars]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/three-bars.svg
+[octicon-thumbsdown]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/thumbsdown.svg
+[octicon-thumbsup]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/thumbsup.svg
+[octicon-tools]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/tools.svg
+[octicon-trashcan]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/trashcan.svg
+[octicon-triangle-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/triangle-down.svg
+[octicon-triangle-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/triangle-left.svg
+[octicon-triangle-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/triangle-right.svg
+[octicon-triangle-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/triangle-up.svg
+[octicon-unfold]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/unfold.svg
+[octicon-unmute]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/unmute.svg
+[octicon-unverified]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/unverified.svg
+[octicon-verified]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/verified.svg
+[octicon-versions]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/versions.svg
+[octicon-watch]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/watch.svg
+[octicon-x]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/x.svg
 ```
 
 <!-- ⛔️ LINK REFERENCES(Begin) ⛔️  -->
 
-[octicon-alert]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/alert.svg
-[octicon-arrow-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-down.svg
-[octicon-arrow-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-left.svg
-[octicon-arrow-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-right.svg
-[octicon-arrow-small-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-down.svg
-[octicon-arrow-small-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-left.svg
-[octicon-arrow-small-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-right.svg
-[octicon-arrow-small-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-small-up.svg
-[octicon-arrow-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/arrow-up.svg
-[octicon-beaker]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/beaker.svg
-[octicon-bell]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bell.svg
-[octicon-bold]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bold.svg
-[octicon-book]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/book.svg
-[octicon-bookmark]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bookmark.svg
-[octicon-briefcase]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/briefcase.svg
-[octicon-broadcast]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/broadcast.svg
-[octicon-browser]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/browser.svg
-[octicon-bug]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/bug.svg
-[octicon-calendar]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/calendar.svg
-[octicon-check]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/check.svg
-[octicon-checklist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/checklist.svg
-[octicon-chevron-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-down.svg
-[octicon-chevron-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-left.svg
-[octicon-chevron-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-right.svg
-[octicon-chevron-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/chevron-up.svg
-[octicon-circle-slash]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/circle-slash.svg
-[octicon-circuit-board]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/circuit-board.svg
-[octicon-clippy]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/clippy.svg
-[octicon-clock]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/clock.svg
-[octicon-cloud-download]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/cloud-download.svg
-[octicon-cloud-upload]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/cloud-upload.svg
-[octicon-code]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/code.svg
-[octicon-comment-discussion]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/comment-discussion.svg
-[octicon-comment]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/comment.svg
-[octicon-credit-card]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/credit-card.svg
-[octicon-dash]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/dash.svg
-[octicon-dashboard]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/dashboard.svg
-[octicon-database]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/database.svg
-[octicon-desktop-download]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/desktop-download.svg
-[octicon-device-camera-video]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-camera-video.svg
-[octicon-device-camera]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-camera.svg
-[octicon-device-desktop]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-desktop.svg
-[octicon-device-mobile]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/device-mobile.svg
-[octicon-diff-added]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-added.svg
-[octicon-diff-ignored]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-ignored.svg
-[octicon-diff-modified]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-modified.svg
-[octicon-diff-removed]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-removed.svg
-[octicon-diff-renamed]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff-renamed.svg
-[octicon-diff]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/diff.svg
-[octicon-ellipses]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/ellipses.svg
-[octicon-ellipsis]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/ellipsis.svg
-[octicon-eye]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/eye.svg
-[octicon-file-binary]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-binary.svg
-[octicon-file-code]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-code.svg
-[octicon-file-directory]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-directory.svg
-[octicon-file-media]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-media.svg
-[octicon-file-pdf]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-pdf.svg
-[octicon-file-submodule]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-submodule.svg
-[octicon-file-symlink-directory]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-symlink-directory.svg
-[octicon-file-symlink-file]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-symlink-file.svg
-[octicon-file-text]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-text.svg
-[octicon-file-zip]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file-zip.svg
-[octicon-file]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/file.svg
-[octicon-flame]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/flame.svg
-[octicon-fold]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/fold.svg
-[octicon-gear]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gear.svg
-[octicon-gift]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gift.svg
-[octicon-gist-secret]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gist-secret.svg
-[octicon-gist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/gist.svg
-[octicon-git-branch]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-branch.svg
-[octicon-git-commit]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-commit.svg
-[octicon-git-compare]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-compare.svg
-[octicon-git-merge]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-merge.svg
-[octicon-git-pull-request]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/git-pull-request.svg
-[octicon-globe]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/globe.svg
-[octicon-grabber]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/grabber.svg
-[octicon-graph]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/graph.svg
-[octicon-heart]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/heart.svg
-[octicon-history]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/history.svg
-[octicon-home]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/home.svg
-[octicon-horizontal-rule]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/horizontal-rule.svg
-[octicon-hubot]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/hubot.svg
-[octicon-inbox]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/inbox.svg
-[octicon-info]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/info.svg
-[octicon-issue-closed]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/issue-closed.svg
-[octicon-issue-opened]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/issue-opened.svg
-[octicon-issue-reopened]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/issue-reopened.svg
-[octicon-italic]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/italic.svg
-[octicon-jersey]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/jersey.svg
-[octicon-key]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/key.svg
-[octicon-keyboard]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/keyboard.svg
-[octicon-law]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/law.svg
-[octicon-light-bulb]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/light-bulb.svg
-[octicon-link-external]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/link-external.svg
-[octicon-link]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/link.svg
-[octicon-list-ordered]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/list-ordered.svg
-[octicon-list-unordered]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/list-unordered.svg
-[octicon-location]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/location.svg
-[octicon-lock]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/lock.svg
-[octicon-logo-gist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/logo-gist.svg
-[octicon-logo-github]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/logo-github.svg
-[octicon-mail-read]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mail-read.svg
-[octicon-mail-reply]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mail-reply.svg
-[octicon-mail]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mail.svg
-[octicon-mark-github]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mark-github.svg
-[octicon-markdown]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/markdown.svg
-[octicon-megaphone]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/megaphone.svg
-[octicon-mention]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mention.svg
-[octicon-milestone]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/milestone.svg
-[octicon-mirror]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mirror.svg
-[octicon-mortar-board]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mortar-board.svg
-[octicon-mute]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/mute.svg
-[octicon-no-newline]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/no-newline.svg
-[octicon-octoface]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/octoface.svg
-[octicon-organization]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/organization.svg
-[octicon-package]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/package.svg
-[octicon-paintcan]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/paintcan.svg
-[octicon-pencil]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/pencil.svg
-[octicon-person]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/person.svg
-[octicon-pin]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/pin.svg
-[octicon-plug]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/plug.svg
-[octicon-plus-small]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/plus-small.svg
-[octicon-plus]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/plus.svg
-[octicon-primitive-dot]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/primitive-dot.svg
-[octicon-primitive-square]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/primitive-square.svg
-[octicon-pulse]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/pulse.svg
-[octicon-question]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/question.svg
-[octicon-quote]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/quote.svg
-[octicon-radio-tower]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/radio-tower.svg
-[octicon-reply]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/reply.svg
-[octicon-repo-clone]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-clone.svg
-[octicon-repo-force-push]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-force-push.svg
-[octicon-repo-forked]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-forked.svg
-[octicon-repo-pull]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-pull.svg
-[octicon-repo-push]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo-push.svg
-[octicon-repo]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/repo.svg
-[octicon-rocket]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/rocket.svg
-[octicon-rss]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/rss.svg
-[octicon-ruby]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/ruby.svg
-[octicon-search]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/search.svg
-[octicon-server]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/server.svg
-[octicon-settings]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/settings.svg
-[octicon-shield]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/shield.svg
-[octicon-sign-in]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/sign-in.svg
-[octicon-sign-out]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/sign-out.svg
-[octicon-smiley]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/smiley.svg
-[octicon-squirrel]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/squirrel.svg
-[octicon-star]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/star.svg
-[octicon-stop]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/stop.svg
-[octicon-sync]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/sync.svg
-[octicon-tag]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/tag.svg
-[octicon-tasklist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/tasklist.svg
-[octicon-telescope]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/telescope.svg
-[octicon-terminal]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/terminal.svg
-[octicon-text-size]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/text-size.svg
-[octicon-three-bars]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/three-bars.svg
-[octicon-thumbsdown]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/thumbsdown.svg
-[octicon-thumbsup]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/thumbsup.svg
-[octicon-tools]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/tools.svg
-[octicon-trashcan]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/trashcan.svg
-[octicon-triangle-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-down.svg
-[octicon-triangle-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-left.svg
-[octicon-triangle-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-right.svg
-[octicon-triangle-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/triangle-up.svg
-[octicon-unfold]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/unfold.svg
-[octicon-unmute]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/unmute.svg
-[octicon-unverified]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/unverified.svg
-[octicon-verified]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/verified.svg
-[octicon-versions]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/versions.svg
-[octicon-watch]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/watch.svg
-[octicon-x]: https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/x.svg
+[octicon-alert]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/alert.svg
+[octicon-arrow-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-down.svg
+[octicon-arrow-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-left.svg
+[octicon-arrow-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-right.svg
+[octicon-arrow-small-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-small-down.svg
+[octicon-arrow-small-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-small-left.svg
+[octicon-arrow-small-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-small-right.svg
+[octicon-arrow-small-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-small-up.svg
+[octicon-arrow-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/arrow-up.svg
+[octicon-beaker]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/beaker.svg
+[octicon-bell]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/bell.svg
+[octicon-bold]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/bold.svg
+[octicon-book]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/book.svg
+[octicon-bookmark]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/bookmark.svg
+[octicon-briefcase]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/briefcase.svg
+[octicon-broadcast]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/broadcast.svg
+[octicon-browser]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/browser.svg
+[octicon-bug]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/bug.svg
+[octicon-calendar]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/calendar.svg
+[octicon-check]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/check.svg
+[octicon-checklist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/checklist.svg
+[octicon-chevron-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/chevron-down.svg
+[octicon-chevron-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/chevron-left.svg
+[octicon-chevron-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/chevron-right.svg
+[octicon-chevron-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/chevron-up.svg
+[octicon-circle-slash]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/circle-slash.svg
+[octicon-circuit-board]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/circuit-board.svg
+[octicon-clippy]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/clippy.svg
+[octicon-clock]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/clock.svg
+[octicon-cloud-download]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/cloud-download.svg
+[octicon-cloud-upload]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/cloud-upload.svg
+[octicon-code]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/code.svg
+[octicon-comment-discussion]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/comment-discussion.svg
+[octicon-comment]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/comment.svg
+[octicon-credit-card]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/credit-card.svg
+[octicon-dash]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/dash.svg
+[octicon-dashboard]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/dashboard.svg
+[octicon-database]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/database.svg
+[octicon-desktop-download]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/desktop-download.svg
+[octicon-device-camera-video]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/device-camera-video.svg
+[octicon-device-camera]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/device-camera.svg
+[octicon-device-desktop]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/device-desktop.svg
+[octicon-device-mobile]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/device-mobile.svg
+[octicon-diff-added]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/diff-added.svg
+[octicon-diff-ignored]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/diff-ignored.svg
+[octicon-diff-modified]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/diff-modified.svg
+[octicon-diff-removed]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/diff-removed.svg
+[octicon-diff-renamed]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/diff-renamed.svg
+[octicon-diff]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/diff.svg
+[octicon-ellipses]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/ellipses.svg
+[octicon-ellipsis]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/ellipsis.svg
+[octicon-eye]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/eye.svg
+[octicon-file-binary]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-binary.svg
+[octicon-file-code]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-code.svg
+[octicon-file-directory]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-directory.svg
+[octicon-file-media]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-media.svg
+[octicon-file-pdf]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-pdf.svg
+[octicon-file-submodule]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-submodule.svg
+[octicon-file-symlink-directory]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-symlink-directory.svg
+[octicon-file-symlink-file]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-symlink-file.svg
+[octicon-file-text]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-text.svg
+[octicon-file-zip]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file-zip.svg
+[octicon-file]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/file.svg
+[octicon-flame]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/flame.svg
+[octicon-fold]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/fold.svg
+[octicon-gear]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/gear.svg
+[octicon-gift]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/gift.svg
+[octicon-gist-secret]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/gist-secret.svg
+[octicon-gist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/gist.svg
+[octicon-git-branch]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/git-branch.svg
+[octicon-git-commit]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/git-commit.svg
+[octicon-git-compare]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/git-compare.svg
+[octicon-git-merge]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/git-merge.svg
+[octicon-git-pull-request]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/git-pull-request.svg
+[octicon-globe]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/globe.svg
+[octicon-grabber]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/grabber.svg
+[octicon-graph]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/graph.svg
+[octicon-heart]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/heart.svg
+[octicon-history]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/history.svg
+[octicon-home]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/home.svg
+[octicon-horizontal-rule]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/horizontal-rule.svg
+[octicon-hubot]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/hubot.svg
+[octicon-inbox]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/inbox.svg
+[octicon-info]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/info.svg
+[octicon-issue-closed]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/issue-closed.svg
+[octicon-issue-opened]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/issue-opened.svg
+[octicon-issue-reopened]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/issue-reopened.svg
+[octicon-italic]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/italic.svg
+[octicon-jersey]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/jersey.svg
+[octicon-key]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/key.svg
+[octicon-keyboard]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/keyboard.svg
+[octicon-law]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/law.svg
+[octicon-light-bulb]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/light-bulb.svg
+[octicon-link-external]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/link-external.svg
+[octicon-link]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/link.svg
+[octicon-list-ordered]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/list-ordered.svg
+[octicon-list-unordered]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/list-unordered.svg
+[octicon-location]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/location.svg
+[octicon-lock]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/lock.svg
+[octicon-logo-gist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/logo-gist.svg
+[octicon-logo-github]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/logo-github.svg
+[octicon-mail-read]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mail-read.svg
+[octicon-mail-reply]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mail-reply.svg
+[octicon-mail]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mail.svg
+[octicon-mark-github]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mark-github.svg
+[octicon-markdown]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/markdown.svg
+[octicon-megaphone]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/megaphone.svg
+[octicon-mention]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mention.svg
+[octicon-milestone]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/milestone.svg
+[octicon-mirror]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mirror.svg
+[octicon-mortar-board]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mortar-board.svg
+[octicon-mute]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/mute.svg
+[octicon-no-newline]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/no-newline.svg
+[octicon-octoface]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/octoface.svg
+[octicon-organization]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/organization.svg
+[octicon-package]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/package.svg
+[octicon-paintcan]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/paintcan.svg
+[octicon-pencil]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/pencil.svg
+[octicon-person]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/person.svg
+[octicon-pin]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/pin.svg
+[octicon-plug]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/plug.svg
+[octicon-plus-small]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/plus-small.svg
+[octicon-plus]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/plus.svg
+[octicon-primitive-dot]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/primitive-dot.svg
+[octicon-primitive-square]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/primitive-square.svg
+[octicon-pulse]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/pulse.svg
+[octicon-question]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/question.svg
+[octicon-quote]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/quote.svg
+[octicon-radio-tower]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/radio-tower.svg
+[octicon-reply]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/reply.svg
+[octicon-repo-clone]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/repo-clone.svg
+[octicon-repo-force-push]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/repo-force-push.svg
+[octicon-repo-forked]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/repo-forked.svg
+[octicon-repo-pull]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/repo-pull.svg
+[octicon-repo-push]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/repo-push.svg
+[octicon-repo]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/repo.svg
+[octicon-rocket]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/rocket.svg
+[octicon-rss]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/rss.svg
+[octicon-ruby]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/ruby.svg
+[octicon-search]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/search.svg
+[octicon-server]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/server.svg
+[octicon-settings]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/settings.svg
+[octicon-shield]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/shield.svg
+[octicon-sign-in]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/sign-in.svg
+[octicon-sign-out]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/sign-out.svg
+[octicon-smiley]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/smiley.svg
+[octicon-squirrel]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/squirrel.svg
+[octicon-star]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/star.svg
+[octicon-stop]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/stop.svg
+[octicon-sync]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/sync.svg
+[octicon-tag]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/tag.svg
+[octicon-tasklist]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/tasklist.svg
+[octicon-telescope]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/telescope.svg
+[octicon-terminal]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/terminal.svg
+[octicon-text-size]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/text-size.svg
+[octicon-three-bars]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/three-bars.svg
+[octicon-thumbsdown]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/thumbsdown.svg
+[octicon-thumbsup]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/thumbsup.svg
+[octicon-tools]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/tools.svg
+[octicon-trashcan]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/trashcan.svg
+[octicon-triangle-down]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/triangle-down.svg
+[octicon-triangle-left]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/triangle-left.svg
+[octicon-triangle-right]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/triangle-right.svg
+[octicon-triangle-up]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/triangle-up.svg
+[octicon-unfold]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/unfold.svg
+[octicon-unmute]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/unmute.svg
+[octicon-unverified]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/unverified.svg
+[octicon-verified]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/verified.svg
+[octicon-versions]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/versions.svg
+[octicon-watch]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/watch.svg
+[octicon-x]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.1.3/svg/x.svg
 
 [toc]: #table-of-contents
 
