@@ -577,3 +577,6 @@ Neither Bitbucket nor Gitlab projects are supported.
   https://cdnjs.cloudflare.com/ajax/libs/octicons/8.3.0/svg/watch.svg
 [octicon-x]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.3.0/svg/x.svg
 ```
+
+[octicon-mark-github]:
+  https://cdnjs.cloudflare.com/ajax/libs/octicons/8.3.0/svg/mark-github.svg
